@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"receber_entrada",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"receber_entrada",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,3 @@
+is_selecionado = false;
+is_destacado = false;
+indice = undefined

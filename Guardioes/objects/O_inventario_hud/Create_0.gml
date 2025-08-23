@@ -1,0 +1,18 @@
+slots = array_create(TAMANHO_MAXIMO_INVENTARIO); 
+inventario = undefined;
+
+gui_w = display_get_gui_width();
+inventario_w = sprite_get_width(S_Inventario);
+inventario_h = sprite_get_height(S_Inventario)
+inventario_y = display_get_gui_height();
+inventario_target_y = inventario_y - inventario_h;
+slot_w = sprite_get_width(S_Slot_Inventario);
+slot_h = sprite_get_width(S_Slot_Inventario);
+espaco_entre_slots = 16;
+espaco_total_slots =  array_length(slots) * slot_w+ (  array_length(slots) - 1) * espaco_entre_slots;
+is_aberto = false;
+is_transicao = false;
+velocidade_de_trasicao = 3;
+camada_de_instancia = "inventario";
+
+// o tamanho é 32x32, então não precisa saber o comprimento e largura separadamente

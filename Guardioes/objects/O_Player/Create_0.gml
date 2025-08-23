@@ -1,0 +1,5 @@
+vel_move = 3.5;
+cima = 0;
+baixo = 0;
+esquerda = 0;
+direita = 0;
