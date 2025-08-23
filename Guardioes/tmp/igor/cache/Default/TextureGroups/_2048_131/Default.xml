@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureGroup>
+  <texture scale="1" mipsToGenerate="0" texwidth="512" texheight="256">default_0.bz2</texture>
+  <tpe x="2" y="2" tpage="default_0.bz2">F_Item_show_Guardioes_F_Item_show.tpe</tpe>
+  <tpe x="2" y="134" tpage="default_0.bz2">S_Inventario_Guardioes_017eabe9-cd14-481a-a768-06c94c018e26.tpe</tpe>
+  <tpe x="262" y="2" tpage="default_0.bz2">S_Player_Guardioes_d0cc0eb3-872c-4932-a80e-d16e678f5faa.tpe</tpe>
+  <tpe x="298" y="2" tpage="default_0.bz2">S_Caixa_Guardioes_de54c4f2-f7a7-46ea-8f0f-b3b35ca11eab.tpe</tpe>
+  <tpe x="262" y="70" tpage="default_0.bz2">s_slot_inventario_hover_Guardioes_cfef036e-2867-402d-8993-8b5236684cb7.tpe</tpe>
+  <tpe x="334" y="2" tpage="default_0.bz2">S_Solido_Guardioes_569ba371-b675-4ce4-8cad-0459fd486bec.tpe</tpe>
+  <tpe x="298" y="38" tpage="default_0.bz2">S_Slot_Inventario_Guardioes_66ce0bc4-7e2e-4094-a98a-f12dc1b9fda1.tpe</tpe>
+  <tpe x="262" y="106" tpage="default_0.bz2">S_Mouse_Guardioes_d7e7fcbd-a8c9-4a80-adc4-a366900b204c.tpe</tpe>
+  <tpe x="370" y="2" tpage="default_0.bz2">S_Caixa_Pedaco_Guardioes_07b2b4db-c55d-4381-abe2-f7860df5e093.tpe</tpe>
+</TextureGroup>
