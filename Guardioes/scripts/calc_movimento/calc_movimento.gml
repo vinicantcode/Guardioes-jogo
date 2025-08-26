@@ -1,6 +1,9 @@
 function calc_movimento() 
 {
 	var _hmove = direita - esquerda;
+	if(_hmove != 0){
+		ultima_direcao_horizontal = sign(_hmove);
+	}
 	var _vmove = baixo - cima;
 
 	if((_hmove != 0) or (_vmove != 0)){

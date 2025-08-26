@@ -1,26 +1,34 @@
+var _pos_items_x = 0;
+var _pos_item_y = 0;
 if(is_aberto){
-	with(O_Gerencia_Itens){
-		for(var i = 0; i < array_length(inventario.items_inventario); i++){
-			if(inventario.items_inventario[i] != 0){
+		for(var i = 0; i < array_length(O_Gerencia_Itens.inventario.items_inventario); i++){
+			if(O_Gerencia_Itens.inventario.items_inventario[i] != 0){
+				if(slots[i].is_arrastado){
+					slot_arrastado = slots[i];
+					_pos_items_x = mouse_x;
+					_pos_item_y = mouse_y;
+				} else{
+					_pos_items_x = slots[i].x;
+					_pos_item_y = slots[i].y
+				}
 				draw_sprite(
-					inventario.items_inventario[i].sprite,
+					O_Gerencia_Itens.inventario.items_inventario[i].sprite,
 					0,
-					O_inventario_hud.slots[i].x,
-					O_inventario_hud.slots[i].y
+					_pos_items_x,
+					_pos_item_y
 				);
 			}
 		}
 	
 
-		for(var i = 0; i < array_length(inventario.items_inventario); i++){
-			if(O_inventario_hud.slots[i].is_selecionado and inventario.items_inventario[i] != 0){
+		for(var i = 0; i < array_length(O_Gerencia_Itens.inventario.items_inventario); i++){
+			if(slots[i].is_selecionado and O_Gerencia_Itens.inventario.items_inventario[i] != 0){
 				draw_sprite(
-					inventario.items_inventario[i].sprite,
+					O_Gerencia_Itens.inventario.items_inventario[i].sprite,
 					0,
 					O_Player.x,
-					O_Player.y - (O_Player.sprite_height + sprite_get_height(inventario.items_inventario[i].sprite))/2
+					O_Player.y - (O_Player.sprite_height + sprite_get_height(O_Gerencia_Itens.inventario.items_inventario[i].sprite))/2
 				);
 			}
 		}
-	}
 }

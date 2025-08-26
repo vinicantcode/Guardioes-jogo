@@ -1,5 +1,5 @@
 function Inventario() constructor{
-	items_inventario = [];
+	items_inventario = array_create(TAMANHO_MAXIMO_INVENTARIO, 0);
 	
 	
 	//retorna o primeiro indice com item validono inventario
@@ -65,6 +65,23 @@ function Inventario() constructor{
 		array_push(items_inventario,item);
 	}
 	
+	adicionar_item_com_indice = function(item, indice){
+		if(indice < 0 or indice >= TAMANHO_MAXIMO_INVENTARIO or items_inventario[indice] != 0){
+			return -1;
+		}
+		items_inventario[indice] = item;
+		return 1;
+	}
+	
+	trocar_item = function(indice1, indice2){
+		if(indice1 < 0 or indice1 >= TAMANHO_MAXIMO_INVENTARIO or indice2 < 0 or indice2 >= TAMANHO_MAXIMO_INVENTARIO){
+			return -1;
+		}
+		var _temp = items_inventario[indice1];
+		items_inventario[indice1] = items_inventario[indice2];
+		items_inventario[indice2] = _temp;
+		return 1;
+	}
 	
 	//retira uma array de itens em ua lapada só
 	retirar_item_array = function(_array_items_retirados){
@@ -81,6 +98,27 @@ function Inventario() constructor{
 				items_inventario[i] = 0;
 			}
 		}
+	}
+	
+	dropar_item = function(_objeto_que_dropa,_direcao_horizontal ,_slots){
+		for(var i = 0; i < array_length(items_inventario); i++){
+			var item = items_inventario[i];
+			if (item != 0 and instance_exists(_slots[i]) and _slots[i].is_selecionado){
+				if(!layer_exists("items")){
+					layer_create(2, "items");
+				}
+				_objeto_dropado = instance_create_layer(
+				(_objeto_que_dropa.x + _objeto_que_dropa.sprite_width * _direcao_horizontal),
+				_objeto_que_dropa.y,
+				"items",
+				ds_map_find_value(global.mapa_item_objeto, items_inventario[i])
+				);
+			items_inventario[i] = 0;
+			return _objeto_dropado;
+			}
+		}
+		return -1;
+		
 	}
 
 }

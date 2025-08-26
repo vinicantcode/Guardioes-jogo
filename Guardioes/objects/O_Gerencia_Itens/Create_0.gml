@@ -1,6 +1,6 @@
 #macro TAMANHO_MAXIMO_INVENTARIO 4
 inventario = new Receita()
-items_restauracao = ds_list_create();
+//items_restauracao = ds_list_create();
 depth = -9999;
 
 global.lista_item = {

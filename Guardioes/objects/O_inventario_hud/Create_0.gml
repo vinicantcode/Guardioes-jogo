@@ -1,5 +1,6 @@
 slots = array_create(TAMANHO_MAXIMO_INVENTARIO); 
 inventario = undefined;
+slot_arrastado = 0;
 
 gui_w = display_get_gui_width();
 inventario_w = sprite_get_width(S_Inventario);

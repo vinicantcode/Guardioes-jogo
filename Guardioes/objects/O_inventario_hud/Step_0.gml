@@ -34,3 +34,17 @@ if(is_transicao){
 		
 	}
 }
+
+if(variable_instance_exists(slot_arrastado, "indice") and mouse_check_button_released(mb_left)){
+	show_debug_message("the left mouse button was released");
+	if(!point_in_rectangle(mouse_x, mouse_y, inventario.bbox_left, inventario.bbox_top, inventario.bbox_right, inventario.bbox_bottom)){
+		O_Gerencia_Itens.inventario.dropar_item(O_Player,O_Player.ultima_direcao_horizontal, slots);
+	}
+	
+	for(var i = 0; i < array_length(O_Gerencia_Itens.inventario.items_inventario); i++){
+		if(point_in_rectangle(mouse_x, mouse_y, slots[i].bbox_left, slots[i].bbox_top, slots[i].bbox_right, slots[i].bbox_bottom)){
+			O_Gerencia_Itens.inventario.trocar_item(slot_arrastado.indice, i);
+		}
+	}
+	slots[slot_arrastado.indice].is_arrastado = false;
+}
