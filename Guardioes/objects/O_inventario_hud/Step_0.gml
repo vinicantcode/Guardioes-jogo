@@ -1,3 +1,7 @@
+var is_mouse_sobre_slot_arrastado = false;
+if(variable_instance_exists(slot_arrastado, "click_flag")){
+	is_mouse_sobre_slot_arrastado = point_in_rectangle(mouse_x, mouse_y, slot_arrastado.bbox_left, slot_arrastado.bbox_top, slot_arrastado.bbox_right, slot_arrastado.bbox_bottom);
+}
 if(is_transicao){
 	if(is_aberto){
 		if(inventario.y >= inventario_target_y){
@@ -47,4 +51,8 @@ if(variable_instance_exists(slot_arrastado, "indice") and mouse_check_button_rel
 		}
 	}
 	slots[slot_arrastado.indice].is_arrastado = false;
+}
+
+if( is_mouse_sobre_slot_arrastado and slot_arrastado.click_flag and mouse_check_button_pressed(mb_left)){
+	draw_sprite_especial_flag = true;
 }

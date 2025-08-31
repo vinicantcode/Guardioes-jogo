@@ -15,5 +15,7 @@ is_aberto = false;
 is_transicao = false;
 velocidade_de_trasicao = 3;
 camada_de_instancia = "inventario";
+draw_sprite_especial_flag = false;
+tempo_animacao = 0;
 
 // o tamanho é 32x32, então não precisa saber o comprimento e largura separadamente

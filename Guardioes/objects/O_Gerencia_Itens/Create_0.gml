@@ -1,11 +1,13 @@
 #macro TAMANHO_MAXIMO_INVENTARIO 4
 inventario = new Receita()
+limite_restaurcao = 4;
 //items_restauracao = ds_list_create();
 depth = -9999;
 
 global.lista_item = {
 	pedaco_de_caixa : new Item("Pedaco de caixa", S_Caixa_Pedaco),
-	caixa_de_madeira : new Item("Caixa de madeira", S_Caixa)
+	caixa_de_madeira : new Item("Caixa de madeira", S_Caixa),
+	pedaco_papel1 : new Item("Pedaco de papel", s_pedaco_papel, s_pedaco_papel1_close_up)
 }
 
 global.mapa_item_objeto = ds_map_create()

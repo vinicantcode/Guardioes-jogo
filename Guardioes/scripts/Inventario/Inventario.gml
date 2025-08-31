@@ -101,6 +101,9 @@ function Inventario() constructor{
 	}
 	
 	dropar_item = function(_objeto_que_dropa,_direcao_horizontal ,_slots){
+		if(_objeto_que_dropa.pontos_restauracao <= 0){
+			return
+		}
 		for(var i = 0; i < array_length(items_inventario); i++){
 			var item = items_inventario[i];
 			if (item != 0 and instance_exists(_slots[i]) and _slots[i].is_selecionado){
@@ -114,6 +117,7 @@ function Inventario() constructor{
 				ds_map_find_value(global.mapa_item_objeto, items_inventario[i])
 				);
 			items_inventario[i] = 0;
+			_objeto_que_dropa.pontos_restauracao--;
 			return _objeto_dropado;
 			}
 		}

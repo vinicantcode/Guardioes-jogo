@@ -1,1 +1,0 @@
-O_Gerencia_Itens.inventario.dropar_item(self, ultima_direcao_horizontal, O_inventario_hud.slots);
