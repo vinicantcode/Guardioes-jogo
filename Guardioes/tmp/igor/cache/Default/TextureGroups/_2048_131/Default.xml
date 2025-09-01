@@ -1,13 +1,28 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <TextureGroup>
-  <texture scale="1" mipsToGenerate="0" texwidth="512" texheight="256">default_0.bz2</texture>
-  <tpe x="2" y="2" tpage="default_0.bz2">F_Item_show_Guardioes_F_Item_show.tpe</tpe>
-  <tpe x="2" y="134" tpage="default_0.bz2">S_Inventario_Guardioes_017eabe9-cd14-481a-a768-06c94c018e26.tpe</tpe>
-  <tpe x="262" y="2" tpage="default_0.bz2">S_Player_Guardioes_d0cc0eb3-872c-4932-a80e-d16e678f5faa.tpe</tpe>
-  <tpe x="298" y="2" tpage="default_0.bz2">S_Caixa_Guardioes_de54c4f2-f7a7-46ea-8f0f-b3b35ca11eab.tpe</tpe>
-  <tpe x="262" y="70" tpage="default_0.bz2">s_slot_inventario_hover_Guardioes_cfef036e-2867-402d-8993-8b5236684cb7.tpe</tpe>
-  <tpe x="334" y="2" tpage="default_0.bz2">S_Solido_Guardioes_569ba371-b675-4ce4-8cad-0459fd486bec.tpe</tpe>
-  <tpe x="298" y="38" tpage="default_0.bz2">S_Slot_Inventario_Guardioes_66ce0bc4-7e2e-4094-a98a-f12dc1b9fda1.tpe</tpe>
-  <tpe x="262" y="106" tpage="default_0.bz2">S_Mouse_Guardioes_d7e7fcbd-a8c9-4a80-adc4-a366900b204c.tpe</tpe>
-  <tpe x="370" y="2" tpage="default_0.bz2">S_Caixa_Pedaco_Guardioes_07b2b4db-c55d-4381-abe2-f7860df5e093.tpe</tpe>
+  <texture scale="1" mipsToGenerate="0" texwidth="2048" texheight="2048">default_0.bz2</texture>
+  <tpe x="4" y="4" tpage="default_0.bz2">ts_cidade_Guardioes_output_tileset.tpe</tpe>
+  <tpe x="2" y="1830" tpage="default_0.bz2">F_Item_show_Guardioes_F_Item_show.tpe</tpe>
+  <tpe x="262" y="1830" tpage="default_0.bz2">s_tileset_cidade_Guardioes_a729b80b-acc4-4107-a55c-ff9d72de7f64.tpe</tpe>
+  <tpe x="262" y="1946" tpage="default_0.bz2">S_Inventario_Guardioes_017eabe9-cd14-481a-a768-06c94c018e26.tpe</tpe>
+  <tpe x="2" y="1962" tpage="default_0.bz2">s_pedaco_papel1_close_up_Guardioes_95d1d428-979a-4a31-9e64-645fb2acaa59.tpe</tpe>
+  <tpe x="745" y="1830" tpage="default_0.bz2">S_Player_Guardioes_d0cc0eb3-872c-4932-a80e-d16e678f5faa.tpe</tpe>
+  <tpe x="127" y="1962" tpage="default_0.bz2">S_Caixa_Guardioes_de54c4f2-f7a7-46ea-8f0f-b3b35ca11eab.tpe</tpe>
+  <tpe x="127" y="2014" tpage="default_0.bz2">s_slot_inventario_hover_Guardioes_cfef036e-2867-402d-8993-8b5236684cb7.tpe</tpe>
+  <tpe x="781" y="1830" tpage="default_0.bz2">S_Solido_Guardioes_569ba371-b675-4ce4-8cad-0459fd486bec.tpe</tpe>
+  <tpe x="745" y="1898" tpage="default_0.bz2">S_Slot_Inventario_Guardioes_66ce0bc4-7e2e-4094-a98a-f12dc1b9fda1.tpe</tpe>
+  <tpe x="551" y="1830" tpage="default_0.bz2">S_Mouse_Guardioes_d7e7fcbd-a8c9-4a80-adc4-a366900b204c.tpe</tpe>
+  <tpe x="163" y="1962" tpage="default_0.bz2">s_prototipo_ponto_restauracao_Guardioes_187a6226-3420-473e-b8ce-bf9e2b55ace5.tpe</tpe>
+  <tpe x="163" y="2014" tpage="default_0.bz2">s_prototipo_ponto_restauracao_Guardioes_1cff1495-9079-4155-b7ef-bdadbad26a78.tpe</tpe>
+  <tpe x="817" y="1830" tpage="default_0.bz2">s_prototipo_ponto_restauracao_Guardioes_29842729-1229-478d-beb6-cddd111fac97.tpe</tpe>
+  <tpe x="579" y="1830" tpage="default_0.bz2">s_prototipo_ponto_restauracao_Guardioes_32fc5b45-4bfe-467b-b4d0-9de3a54928bc.tpe</tpe>
+  <tpe x="781" y="1866" tpage="default_0.bz2">s_prototipo_ponto_restauracao_Guardioes_35dad300-1320-4950-8943-df42fa5eef7e.tpe</tpe>
+  <tpe x="779" y="1898" tpage="default_0.bz2">s_prototipo_ponto_restauracao_Guardioes_3e8e9d9d-561e-40f8-aa5e-a0fcad08d502.tpe</tpe>
+  <tpe x="745" y="1932" tpage="default_0.bz2">s_prototipo_ponto_restauracao_Guardioes_9cda16aa-98ce-4f0d-9d7d-8b0bb910d654.tpe</tpe>
+  <tpe x="579" y="1830" tpage="default_0.bz2">s_prototipo_ponto_restauracao_Guardioes_a63fcc34-6368-4f35-9719-026b2d4af4fc.tpe</tpe>
+  <tpe x="551" y="1858" tpage="default_0.bz2">s_prototipo_ponto_restauracao_Guardioes_b68ba6fc-2b03-4569-9f59-061f46913b4b.tpe</tpe>
+  <tpe x="183" y="1962" tpage="default_0.bz2">s_prototipo_ponto_restauracao_Guardioes_ba098df5-4992-41a7-bcd6-35dc99767803.tpe</tpe>
+  <tpe x="183" y="2014" tpage="default_0.bz2">s_prototipo_ponto_restauracao_Guardioes_fad51b42-ce66-4f03-8738-6d47e6440c2f.tpe</tpe>
+  <tpe x="163" y="1982" tpage="default_0.bz2">s_pedaco_papel_Guardioes_45b5bf9f-3467-4b07-98f5-cd76af7de01a.tpe</tpe>
+  <tpe x="163" y="2034" tpage="default_0.bz2">S_Caixa_Pedaco_Guardioes_07b2b4db-c55d-4381-abe2-f7860df5e093.tpe</tpe>
 </TextureGroup>

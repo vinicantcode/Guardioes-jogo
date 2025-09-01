@@ -13,7 +13,6 @@ for(var i = 0; i < _num_pontos_restauracao; i++){
 }
 
 if(draw_sprite_especial_flag and variable_instance_exists(O_Gerencia_Itens.inventario.items_inventario[slot_arrastado.indice], "item_close_up")){
-	alarm[0] = 5 * game_get_speed(gamespeed_fps);
 	draw_sprite(
 	O_Gerencia_Itens.inventario.items_inventario[slot_arrastado.indice].item_close_up,
 	0,

@@ -12,8 +12,9 @@ global.lista_item = {
 
 global.mapa_item_objeto = ds_map_create()
 
-global.item_objeto = ds_map_add(global.mapa_item_objeto, global.lista_item.caixa_de_madeira, o_caixa_de_madeira)
-global.item_objeto = ds_map_add(global.mapa_item_objeto, global.lista_item.pedaco_de_caixa, o_pedaco_caixa)
+ds_map_add(global.mapa_item_objeto, global.lista_item.caixa_de_madeira, o_caixa_de_madeira);
+ds_map_add(global.mapa_item_objeto, global.lista_item.pedaco_de_caixa, o_pedaco_caixa);
+ds_map_add(global.mapa_item_objeto, global.lista_item.pedaco_papel1, o_pedaco_papel); 
 
 inventario.adicionar_receita("Caixa de madeira",
 	[global.lista_item.pedaco_de_caixa,
