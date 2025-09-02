@@ -79,6 +79,7 @@
     {"id":{"name":"S_Slot_Inventario","path":"sprites/S_Slot_Inventario/S_Slot_Inventario.yy",},},
     {"id":{"name":"S_Solido","path":"sprites/S_Solido/S_Solido.yy",},},
     {"id":{"name":"s_tileset_cidade","path":"sprites/s_tileset_cidade/s_tileset_cidade.yy",},},
+    {"id":{"name":"TileSet2","path":"tilesets/TileSet2/TileSet2.yy",},},
     {"id":{"name":"ts_cidade","path":"tilesets/ts_cidade/ts_cidade.yy",},},
   ],
   "resourceType":"GMProject",

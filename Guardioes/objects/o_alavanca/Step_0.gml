@@ -1,5 +1,5 @@
 clicked = false;
-sprite_index = ativada ? alavanca_ligada : s_alavanca_desligada;
+sprite_index = ativada ? s_alavanca_ligada : s_alavanca_desligada;
 function checar_vitoria() {
     var todas_ativadas = true;
     
