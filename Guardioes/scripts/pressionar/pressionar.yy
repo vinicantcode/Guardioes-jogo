@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"Script13",
+  "%Name":"pressionar",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"Script13",
+  "name":"pressionar",
   "parent":{
     "name":"Scripts",
     "path":"folders/Scripts.yy",

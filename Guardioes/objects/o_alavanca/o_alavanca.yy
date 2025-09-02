@@ -1,6 +1,6 @@
 {
   "$GMObject":"",
-  "%Name":"alavanca",
+  "%Name":"o_alavanca",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
@@ -8,7 +8,7 @@
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"alavanca",
+  "name":"o_alavanca",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"alavanca_desligada",
-    "path":"sprites/alavanca_desligada/alavanca_desligada.yy",
+    "name":"s_alavanca_desligada",
+    "path":"sprites/s_alavanca_desligada/s_alavanca_desligada.yy",
   },
   "spriteMaskId":null,
   "visible":true,

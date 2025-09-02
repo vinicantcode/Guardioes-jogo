@@ -9,7 +9,7 @@ if (is_aberto and !is_transicao){
 		S_Slot_Inventario,
 		o_slot,
 		(gui_w - espaco_total_slots)/2,
-		inventario_y + slot_h,
+		gui_h + slot_h,
 		array_length(slots),
 		espaco_entre_slots,
 		camada_de_instancia
@@ -17,7 +17,7 @@ if (is_aberto and !is_transicao){
 	
 	inventario = instance_create_layer( 
 		gui_w/2,  
-		inventario_y, 
+		gui_h, 
 		camada_de_instancia ,
 		o_inventario
 	);

@@ -1,11 +1,11 @@
 {
   "$GMObject":"",
-  "%Name":"porta",
+  "%Name":"o_porta",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"O_Player","path":"objects/O_Player/O_Player.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"porta",
+  "name":"o_porta",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":true,
   "spriteId":{
-    "name":"portaaa",
-    "path":"sprites/portaaa/portaaa.yy",
+    "name":"s_porta",
+    "path":"sprites/s_porta/s_porta.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -19,17 +19,17 @@ if(is_transicao){
 		}
 		
 	} else{
-		if(inventario.y <= inventario_y){
+		if(inventario.y <= gui_h){
 			inventario.y += velocidade_de_trasicao;
 			for(var i = 0; i < array_length(slots); i++){
 				slots[i].y += velocidade_de_trasicao;
 			}
 		}
 	
-		if(inventario.y >= inventario_y){
-			inventario.y = inventario_y;
+		if(inventario.y >= gui_h){
+			inventario.y = gui_h;
 			for(var i = 0; i < array_length(slots); i++){
-				slots[i].y = inventario_y + inventario_h;
+				slots[i].y = gui_h + inventario_h;
 			}
 			instance_destroy(inventario);
 			slots_destruir(slots);
