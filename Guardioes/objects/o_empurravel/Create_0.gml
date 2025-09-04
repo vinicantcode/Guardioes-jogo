@@ -1,5 +1,9 @@
+camada_tileset = layer_get_id("tile_limite");
+tile_id = layer_tilemap_get_id(camada_tileset);
 vel_move = 2 
 cima = 0;
 baixo = 0;
 esquerda = 0;
 direita = 0;
+hmove = 0;
+vmove = 0;

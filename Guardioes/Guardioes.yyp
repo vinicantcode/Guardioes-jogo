@@ -55,7 +55,6 @@
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"array_equals_deep","path":"scripts/array_equals_deep/array_equals_deep.yy",},},
     {"id":{"name":"calc_movimento","path":"scripts/calc_movimento/calc_movimento.yy",},},
-    {"id":{"name":"colisao","path":"scripts/colisao/colisao.yy",},},
     {"id":{"name":"Inventario","path":"scripts/Inventario/Inventario.yy",},},
     {"id":{"name":"Item","path":"scripts/Item/Item.yy",},},
     {"id":{"name":"pressionar","path":"scripts/pressionar/pressionar.yy",},},
