@@ -6,8 +6,8 @@
   "name":"o_caixa_de_madeira",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"items_objetos",
+    "path":"folders/Objects/items_objetos.yy",
   },
   "parentObjectId":{
     "name":"o_empurravel",

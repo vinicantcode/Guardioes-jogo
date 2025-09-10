@@ -38,8 +38,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"S_Player",
-    "path":"sprites/S_Player/S_Player.yy",
+    "name":"s_player_idle_baixo",
+    "path":"sprites/s_player_idle_baixo/s_player_idle_baixo.yy",
   },
   "spriteMaskId":null,
   "visible":true,

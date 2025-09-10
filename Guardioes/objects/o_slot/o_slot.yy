@@ -12,8 +12,8 @@
   "name":"o_slot",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"inventario",
+    "path":"folders/Objects/inventario.yy",
   },
   "parentObjectId":null,
   "persistent":false,

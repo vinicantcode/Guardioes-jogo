@@ -6,8 +6,8 @@
   "name":"o_inventario",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"inventario",
+    "path":"folders/Objects/inventario.yy",
   },
   "parentObjectId":null,
   "persistent":false,

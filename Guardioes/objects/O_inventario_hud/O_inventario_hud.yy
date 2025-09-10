@@ -12,8 +12,8 @@
   "name":"O_inventario_hud",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"inventario",
+    "path":"folders/Objects/inventario.yy",
   },
   "parentObjectId":null,
   "persistent":true,
