@@ -1,0 +1,1 @@
+O_Gerencia_Itens.inventario.receita_restaurar_generico();

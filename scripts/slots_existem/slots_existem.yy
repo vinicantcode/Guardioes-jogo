@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"slots_existem",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"slots_existem",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

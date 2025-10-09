@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Receita",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Receita",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
