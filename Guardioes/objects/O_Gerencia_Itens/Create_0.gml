@@ -1,4 +1,6 @@
 #macro TAMANHO_MAXIMO_INVENTARIO 4
+inventario = new Inventario(); // ou qualquer forma que você use
+
 inventario = new Receita()
 limite_restaurcao = 4;
 //items_restauracao = ds_list_create();

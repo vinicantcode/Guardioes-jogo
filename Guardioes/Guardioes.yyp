@@ -57,6 +57,9 @@
     {"id":{"name":"o_porta","path":"objects/o_porta/o_porta.yy",},},
     {"id":{"name":"o_slot","path":"objects/o_slot/o_slot.yy",},},
     {"id":{"name":"O_Solido","path":"objects/O_Solido/O_Solido.yy",},},
+    {"id":{"name":"Obj_controller","path":"objects/Obj_controller/Obj_controller.yy",},},
+    {"id":{"name":"Obj_menu_pause","path":"objects/Obj_menu_pause/Obj_menu_pause.yy",},},
+    {"id":{"name":"rm_fabricasa","path":"rooms/rm_fabricasa/rm_fabricasa.yy",},},
     {"id":{"name":"rm_puzzle","path":"rooms/rm_puzzle/rm_puzzle.yy",},},
     {"id":{"name":"rm_start_menu","path":"rooms/rm_start_menu/rm_start_menu.yy",},},
     {"id":{"name":"Room_init","path":"rooms/Room_init/Room_init.yy",},},
@@ -106,6 +109,7 @@
     {"roomId":{"name":"Room_init","path":"rooms/Room_init/Room_init.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"roomId":{"name":"rm_puzzle","path":"rooms/rm_puzzle/rm_puzzle.yy",},},
+    {"roomId":{"name":"rm_fabricasa","path":"rooms/rm_fabricasa/rm_fabricasa.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

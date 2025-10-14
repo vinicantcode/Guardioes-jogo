@@ -1,3 +1,7 @@
+if (!variable_global_exists("paused")) {
+    global.paused = false;
+}
+
 camada_tileset = layer_get_id("tile_limite");
 tile_id = layer_tilemap_get_id(camada_tileset);
 pontos_restauracao = 4;
@@ -10,3 +14,4 @@ ultima_direcao_horizontal = 1;
 ultima_direcao_vertical = 1;
 hmove = 0;
 vmove = 0;
+

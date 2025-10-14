@@ -1,1 +1,0 @@
-draw_sprite_especial_flag = false;
