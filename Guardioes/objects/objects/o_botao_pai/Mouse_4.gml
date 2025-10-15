@@ -1,1 +1,0 @@
-audio_play_sound(sou_botao_menu, 1, false);

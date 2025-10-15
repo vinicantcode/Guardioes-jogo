@@ -5,7 +5,7 @@ if (!variable_global_exists("paused")) {
 camada_tileset = layer_get_id("tile_limite");
 tile_id = layer_tilemap_get_id(camada_tileset);
 pontos_restauracao = 4;
-vel_move = 3.5;
+vel_move = 3;
 cima = 0;
 baixo = 0;
 esquerda = 0;
