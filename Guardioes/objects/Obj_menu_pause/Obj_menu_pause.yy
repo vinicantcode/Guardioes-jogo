@@ -10,8 +10,8 @@
   "name":"Obj_menu_pause",
   "overriddenProperties":[],
   "parent":{
-    "name":"Sequences",
-    "path":"folders/Sequences.yy",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"checa_overlap",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"checa_overlap",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

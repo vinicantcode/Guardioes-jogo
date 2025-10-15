@@ -2,7 +2,7 @@
 if (keyboard_check_pressed(vk_escape)) {
     if (!global.paused) {
         global.paused = true;
-        instance_create_layer(0, 0, "Instances_1", Obj_menu_pause);
+        instance_create_layer(0, 0, "Menu", Obj_menu_pause);
 
     } else {
         global.paused = false;

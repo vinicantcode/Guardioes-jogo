@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"retangulo_instance_overlap",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"retangulo_instance_overlap",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
