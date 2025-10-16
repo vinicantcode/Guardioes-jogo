@@ -54,6 +54,9 @@ if(variable_instance_exists(slot_arrastado, "indice") and mouse_check_button_rel
 }
 
 if( is_mouse_sobre_slot_arrastado and slot_arrastado.click_flag and mouse_check_button_pressed(mb_left)){
-	alarm[0] = 5 * game_get_speed(gamespeed_fps);
+	global.paused = true;
 	draw_sprite_especial_flag = true;
+} else if(mouse_check_button_pressed(mb_left)){
+	global.paused = false;
+	draw_sprite_especial_flag = false;
 }

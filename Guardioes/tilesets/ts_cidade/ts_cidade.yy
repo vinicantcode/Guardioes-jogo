@@ -1,7 +1,11 @@
 {
   "$GMTileSet":"v1",
   "%Name":"ts_cidade",
-  "autoTileSets":[],
+  "autoTileSets":[
+    {"$GMAutoTileSet":"","%Name":"autotile_1","closed_edge":false,"name":"autotile_1","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[620,621,622,623,624,625,626,627,743,744,745,746,747,748,749,750,],},
+    {"$GMAutoTileSet":"","%Name":"autotile_2","closed_edge":false,"name":"autotile_2","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[989,990,991,992,993,994,995,996,1112,1113,1114,1115,1116,1117,1118,1119,],},
+    {"$GMAutoTileSet":"","%Name":"autotile_3","closed_edge":false,"name":"autotile_3","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[1358,1359,1360,1361,1362,1363,1364,1365,1481,1482,1483,1484,1485,1486,1487,1488,],},
+  ],
   "macroPageTiles":{
     "SerialiseHeight":0,
     "SerialiseWidth":0,

@@ -1,6 +1,8 @@
+/*
 if (!variable_global_exists("paused")) {
     global.paused = false;
 }
+*/
 
 camada_tileset = layer_get_id("tile_limite");
 tile_id = layer_tilemap_get_id(camada_tileset);

@@ -120,7 +120,7 @@ adicionar_item = function (item) {
 					layer_create(2, "items");
 				}
 				_objeto_dropado = instance_create_layer(
-				(_objeto_que_dropa.x + _objeto_que_dropa.sprite_width * _direcao_horizontal),
+				(_objeto_que_dropa.x + _objeto_que_dropa.sprite_width * _direcao_horizontal*1.5),
 				_objeto_que_dropa.y,
 				"items",
 				ds_map_find_value(global.mapa_item_objeto, items_inventario[i])
