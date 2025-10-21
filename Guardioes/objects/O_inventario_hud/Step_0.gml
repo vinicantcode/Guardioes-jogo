@@ -1,3 +1,7 @@
+if(instance_exists(inventario)){
+	inventario.x = camera.x;
+	inventario.y = camera.y;
+}
 var is_mouse_sobre_slot_arrastado = false;
 if(variable_instance_exists(slot_arrastado, "click_flag")){
 	is_mouse_sobre_slot_arrastado = point_in_rectangle(mouse_x, mouse_y, slot_arrastado.bbox_left, slot_arrastado.bbox_top, slot_arrastado.bbox_right, slot_arrastado.bbox_bottom);

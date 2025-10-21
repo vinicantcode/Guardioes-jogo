@@ -2,6 +2,8 @@
 if (keyboard_check_pressed(vk_escape)) {
     if (!global.paused) {
         global.paused = true;
+		
+		//instance_cre
         instance_create_layer(0, 0, "Menu", Obj_menu_pause);
 
     } else {

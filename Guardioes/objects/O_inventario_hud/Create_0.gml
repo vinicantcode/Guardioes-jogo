@@ -2,10 +2,11 @@ slots = array_create(TAMANHO_MAXIMO_INVENTARIO);
 inventario = undefined;
 slot_arrastado = 0;
 
-gui_w = display_get_gui_width();
+camera = room_get_camera(room, 0);
+gui_w = camera_get_view_x(camera);
 inventario_w = sprite_get_width(S_Inventario);
 inventario_h = sprite_get_height(S_Inventario)
-gui_h = display_get_gui_height();
+gui_h = camera_get_view_y(camera)
 inventario_target_y = gui_h - inventario_h;
 slot_w = sprite_get_width(S_Slot_Inventario);
 slot_h = sprite_get_width(S_Slot_Inventario);

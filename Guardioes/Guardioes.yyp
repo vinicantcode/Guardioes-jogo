@@ -68,6 +68,7 @@
     {"id":{"name":"rm_start_menu","path":"rooms/rm_start_menu/rm_start_menu.yy",},},
     {"id":{"name":"Room_init","path":"rooms/Room_init/Room_init.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"RoomUI","path":"roomui/RoomUI/RoomUI.yy",},},
     {"id":{"name":"array_equals_deep","path":"scripts/array_equals_deep/array_equals_deep.yy",},},
     {"id":{"name":"calc_movimento","path":"scripts/calc_movimento/calc_movimento.yy",},},
     {"id":{"name":"checa_overlap","path":"scripts/checa_overlap/checa_overlap.yy",},},

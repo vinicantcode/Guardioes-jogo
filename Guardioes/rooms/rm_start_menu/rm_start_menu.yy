@@ -8,6 +8,7 @@
   "instanceCreationOrder":[
     {"name":"inst_6C46F951","path":"rooms/rm_start_menu/rm_start_menu.yy",},
     {"name":"inst_7198643E","path":"rooms/rm_start_menu/rm_start_menu.yy",},
+    {"name":"inst_54870E4A","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[
