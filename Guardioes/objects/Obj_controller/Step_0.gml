@@ -1,3 +1,7 @@
+//if(winw != window_get_width() || winh != window_get_height()){
+// display_set_gui_size( window_get_width(),  window_get_height())
+//}
+
 // Alterna o pause com ESC
 if (keyboard_check_pressed(vk_escape)) {
     if (!global.paused) {
