@@ -2,6 +2,8 @@ slots = array_create(TAMANHO_MAXIMO_INVENTARIO);
 inventario = undefined;
 slot_arrastado = 0;
 
+conteiner = undefined;
+
 camera = view_camera[0];
 
 gui_w = camera_get_view_width(camera);

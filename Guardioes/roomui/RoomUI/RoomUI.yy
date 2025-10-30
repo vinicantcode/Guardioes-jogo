@@ -11,11 +11,9 @@
   "resourceType":"GMRoomUI",
   "resourceVersion":"2.0",
   "viewspaceChildren":[
+    {"$GMRUILayer":"v1","%Name":"Menu","alignItems":2,"children":[],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"Menu","nodeColour":4294098504,"resourceType":"GMRUILayer","resourceVersion":"2.0",},
     {"$GMRUILayer":"v1","%Name":"mouse","alignItems":2,"children":[],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"mouse","nodeColour":4284565746,"resourceType":"GMRUILayer","resourceVersion":"2.0",},
     {"$GMRUILayer":"v1","%Name":"Inventario","alignItems":2,"children":[],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"Inventario","nodeColour":4294110792,"resourceType":"GMRUILayer","resourceVersion":"2.0",},
-    {"$GMRUILayer":"v1","%Name":"Menu","alignItems":2,"children":[
-        {"$GMRFlexPanel":"","%Name":"FlexPanel","alignItems":2,"children":[],"flexDirection":0,"height":{"unit":3,"value":16.0,},"justifyContent":1,"name":"FlexPanel","nodeColour":4282970863,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":16.0,},},
-      ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"Menu","nodeColour":4294098504,"resourceType":"GMRUILayer","resourceVersion":"2.0",},
   ],
   "visible":true,
 }

@@ -9,7 +9,7 @@ if (is_aberto and !is_transicao){
 	inventario = instance_create_layer( 
 		gui_w/2,  
 		gui_h - gui_y, 
-		camada_de_instancia ,
+		camada_de_instancia,
 		o_inventario
 
 	);

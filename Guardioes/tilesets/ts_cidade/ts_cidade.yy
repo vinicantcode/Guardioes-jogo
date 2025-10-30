@@ -2,9 +2,11 @@
   "$GMTileSet":"v1",
   "%Name":"ts_cidade",
   "autoTileSets":[
-    {"$GMAutoTileSet":"","%Name":"autotile_1","closed_edge":false,"name":"autotile_1","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[620,621,622,623,624,625,626,627,743,744,745,746,747,748,749,750,],},
+    {"$GMAutoTileSet":"","%Name":"autotile_1","closed_edge":true,"name":"autotile_1","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[620,621,622,623,624,625,626,627,743,744,745,746,747,748,749,750,],},
     {"$GMAutoTileSet":"","%Name":"autotile_2","closed_edge":false,"name":"autotile_2","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[989,990,991,992,993,994,995,996,1112,1113,1114,1115,1116,1117,1118,1119,],},
     {"$GMAutoTileSet":"","%Name":"autotile_3","closed_edge":false,"name":"autotile_3","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[1358,1359,1360,1361,1362,1363,1364,1365,1481,1482,1483,1484,1485,1486,1487,1488,],},
+    {"$GMAutoTileSet":"","%Name":"autotile_4","closed_edge":true,"name":"autotile_4","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[2220,2346,2344,2345,2100,2223,2101,2224,2098,2102,2221,2225,2099,2347,2348,2222,],},
+    {"$GMAutoTileSet":"","%Name":"autotile_5","closed_edge":false,"name":"autotile_5","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[2222,2348,2347,2099,2225,2221,2349,2098,2224,2226,2223,2100,2345,2344,2346,2220,],},
   ],
   "macroPageTiles":{
     "SerialiseHeight":0,

@@ -1,8 +1,15 @@
-var _is_mouse_sobre_slot =  point_in_rectangle(mouse_x, mouse_y, bbox_left, bbox_top, bbox_right, bbox_bottom);
+var _is_mouse_sobre_slot =  point_in_rectangle(O_mouse.x, O_mouse.y, bbox_left, bbox_top, bbox_right, bbox_bottom);
 
-if(mouse_check_button_pressed(mb_left)){
+if(_is_mouse_sobre_slot){
+	is_destacado = true;
+} else {
+	is_destacado = false;
+}
+
+if(mouse_check_button_pressed(mb_left) and _is_mouse_sobre_slot){
 	alarm[0] = 0.5 * game_get_speed(gamespeed_fps);
 	click_flag = true;
+	show_debug_message("CLICOU");
 }
 
 if(mouse_check_button_pressed(mb_left) and _is_mouse_sobre_slot){

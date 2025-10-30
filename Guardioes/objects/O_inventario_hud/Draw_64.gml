@@ -14,22 +14,15 @@ if(instance_exists(O_Player)){
 	}
 }
 
-if(draw_sprite_especial_flag and variable_instance_exists(O_Gerencia_Itens.inventario.items_inventario[slot_arrastado.indice], "sprite_close_up")){
-	draw_sprite(
-	O_Gerencia_Itens.inventario.items_inventario[slot_arrastado.indice].sprite_close_up,
-	0,
-	gui_w/2,
-	gui_h/2
-	);
-}
+
 
 if(is_aberto){
 		for(var i = 0; i < array_length(O_Gerencia_Itens.inventario.items_inventario); i++){
 			if(O_Gerencia_Itens.inventario.items_inventario[i] != 0){
 				if(slots[i].is_arrastado){
 					slot_arrastado = slots[i];
-					_pos_items_x = mouse_x;
-					_pos_item_y = mouse_y;
+					_pos_items_x = O_mouse.x;
+					_pos_item_y = O_mouse.y;
 				} else{
 					_pos_items_x = slots[i].x;
 					_pos_item_y = slots[i].y
@@ -44,15 +37,6 @@ if(is_aberto){
 		}
 	
 
-		for(var i = 0; i < array_length(O_Gerencia_Itens.inventario.items_inventario); i++){
-			if(slots[i].is_selecionado and O_Gerencia_Itens.inventario.items_inventario[i] != 0){
-				draw_sprite(
-					O_Gerencia_Itens.inventario.items_inventario[i].sprite,
-					0,
-					O_Player.x,
-					O_Player.y - (O_Player.sprite_height + sprite_get_height(O_Gerencia_Itens.inventario.items_inventario[i].sprite))/2
-				);
-			}
-		}
 }
+
 tempo_animacao++;
