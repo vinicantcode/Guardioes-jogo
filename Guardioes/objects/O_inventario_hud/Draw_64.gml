@@ -14,8 +14,6 @@ if(instance_exists(O_Player)){
 	}
 }
 
-
-
 if(is_aberto){
 		for(var i = 0; i < array_length(O_Gerencia_Itens.inventario.items_inventario); i++){
 			if(O_Gerencia_Itens.inventario.items_inventario[i] != 0){
@@ -35,8 +33,8 @@ if(is_aberto){
 				);
 			}
 		}
-	
-
 }
+
+
 
 tempo_animacao++;

@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"S_Mouse",
   "bboxMode":0,
   "bbox_bottom":14,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"d7e7fcbd-a8c9-4a80-adc4-a366900b204c","name":"d7e7fcbd-a8c9-4a80-adc4-a366900b204c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"d7e7fcbd-a8c9-4a80-adc4-a366900b204c","name":"d7e7fcbd-a8c9-4a80-adc4-a366900b204c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

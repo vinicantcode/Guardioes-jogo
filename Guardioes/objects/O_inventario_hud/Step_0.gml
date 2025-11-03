@@ -71,18 +71,13 @@ if( is_mouse_sobre_slot_arrastado and slot_arrastado.click_flag and mouse_check_
 }else if(mouse_check_button_pressed(mb_left) and instance_exists(o_conteiner_papel)){
 	global.paused = false;
 	draw_sprite_especial_flag = false;
-	instance_destroy(o_conteiner_papel, false);
+	o_conteiner_papel.sprite_index = -1;
+	o_conteiner_papel.texto = "";
 }
 
-if(draw_sprite_especial_flag and !instance_exists(o_conteiner_papel)){
+if(draw_sprite_especial_flag ){
 	var item = O_Gerencia_Itens.inventario.items_inventario[slot_arrastado.indice];
 	var sprite = item.sprite_close_up;
-	conteiner = instance_create_layer(
-		gui_w/2,
-		gui_h/2,
-		"Inventario",
-		o_conteiner_papel
-	);
-	conteiner.sprite_index = sprite;
-	conteiner.texto = item.texto;
+    o_conteiner_papel.sprite_index = sprite;
+	o_conteiner_papel.texto = item.texto;
 }

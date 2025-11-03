@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"s_alavanca_ligada",
   "bboxMode":0,
   "bbox_bottom":15,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"ccd91a08-d62e-4bb0-a57b-331a0753e8f4","name":"ccd91a08-d62e-4bb0-a57b-331a0753e8f4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"ccd91a08-d62e-4bb0-a57b-331a0753e8f4","name":"ccd91a08-d62e-4bb0-a57b-331a0753e8f4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

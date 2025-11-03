@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"s_botao",
   "bboxMode":0,
   "bbox_bottom":79,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"0b2e3bde-ccad-4e7e-97cf-e5c28b3ced25","name":"0b2e3bde-ccad-4e7e-97cf-e5c28b3ced25","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"0b2e3bde-ccad-4e7e-97cf-e5c28b3ced25","name":"0b2e3bde-ccad-4e7e-97cf-e5c28b3ced25","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
