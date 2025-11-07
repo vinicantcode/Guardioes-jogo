@@ -31,3 +31,5 @@ if(fburaco == noone || fburaco.is_preenchido){
 	    }
 	}
 }
+
+show_debug_message(instance_exists(o_jornal_UI));

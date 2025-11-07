@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"S_Caixa",
-    "path":"sprites/S_Caixa/S_Caixa.yy",
+    "name":"S_Caixa1",
+    "path":"sprites/S_Caixa1/S_Caixa1.yy",
   },
   "spriteMaskId":null,
   "visible":true,

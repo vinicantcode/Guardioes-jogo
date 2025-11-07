@@ -5,15 +5,18 @@ obj_linkado = o_parede_quebravel_alavanca;
 
 function checar_vitoria(destroyed_obj) {
     var todas_ativadas = true;
-
+    
     with (o_alavanca) {
-        if (!ativada) todas_ativadas = false;
-    }
-
-    if (todas_ativadas) {
-        with (destroyed_obj) {
-            instance_destroy();
+        if (!ativada) {
+            todas_ativadas = false;
+			
         }
+		
+		if (todas_ativadas) {
+			with(destroyed_obj) {
+                instance_destroy(self);
+			}
+		}
     }
 }
 

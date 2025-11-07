@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"S_Caixa_Pedaco",
-    "path":"sprites/S_Caixa_Pedaco/S_Caixa_Pedaco.yy",
+    "name":"S_Caixa_Pedaco1",
+    "path":"sprites/S_Caixa_Pedaco1/S_Caixa_Pedaco1.yy",
   },
   "spriteMaskId":null,
   "visible":true,

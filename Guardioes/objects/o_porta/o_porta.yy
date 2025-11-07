@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":true,
   "spriteId":{
-    "name":"s_porta",
-    "path":"sprites/s_porta/s_porta.yy",
+    "name":"s_porta1",
+    "path":"sprites/s_porta1/s_porta1.yy",
   },
   "spriteMaskId":null,
   "visible":true,

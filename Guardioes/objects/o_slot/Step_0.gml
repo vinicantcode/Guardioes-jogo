@@ -6,11 +6,12 @@ if(_is_mouse_sobre_slot){
 	is_destacado = false;
 }
 
+/*
 if(mouse_check_button_pressed(mb_left) and _is_mouse_sobre_slot){
 	alarm[0] = 0.5 * game_get_speed(gamespeed_fps);
 	click_flag = true;
-	show_debug_message("CLICOU");
 }
+*/
 
 if(mouse_check_button_pressed(mb_left) and _is_mouse_sobre_slot){
 	is_selecionado = true;

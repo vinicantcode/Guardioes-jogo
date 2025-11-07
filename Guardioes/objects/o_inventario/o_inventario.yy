@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"S_Inventario",
-    "path":"sprites/S_Inventario/S_Inventario.yy",
+    "name":"S_Inventario1",
+    "path":"sprites/S_Inventario1/S_Inventario1.yy",
   },
   "spriteMaskId":null,
   "visible":true,

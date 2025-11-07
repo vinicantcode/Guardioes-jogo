@@ -1,6 +1,7 @@
 slots = array_create(TAMANHO_MAXIMO_INVENTARIO); 
 inventario = undefined;
-slot_arrastado = 0;
+slot_arrastado = -1;
+temp_item = 0;
 
 conteiner = undefined;
 

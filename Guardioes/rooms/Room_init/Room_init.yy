@@ -13,6 +13,7 @@
     {"name":"inst_3C41CD94","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_63A77436","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_275997","path":"rooms/Room_init/Room_init.yy",},
+    {"name":"inst_74764F0F","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[

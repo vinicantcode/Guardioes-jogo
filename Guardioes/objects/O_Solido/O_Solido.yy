@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"S_Solido",
-    "path":"sprites/S_Solido/S_Solido.yy",
+    "name":"S_Solido1",
+    "path":"sprites/S_Solido1/S_Solido1.yy",
   },
   "spriteMaskId":null,
   "visible":true,

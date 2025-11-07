@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"s_pedaco_papel",
-    "path":"sprites/s_pedaco_papel/s_pedaco_papel.yy",
+    "name":"s_pedaco_papel1",
+    "path":"sprites/s_pedaco_papel1/s_pedaco_papel1.yy",
   },
   "spriteMaskId":null,
   "visible":true,

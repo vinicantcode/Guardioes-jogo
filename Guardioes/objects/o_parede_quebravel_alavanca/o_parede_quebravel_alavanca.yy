@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"s_parede_e",
-    "path":"sprites/s_parede_e/s_parede_e.yy",
+    "name":"s_parede_e1",
+    "path":"sprites/s_parede_e1/s_parede_e1.yy",
   },
   "spriteMaskId":null,
   "visible":true,

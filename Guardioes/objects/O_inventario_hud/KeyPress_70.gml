@@ -1,6 +1,6 @@
 is_aberto = !is_aberto;
 
-if (is_aberto and !is_transicao){
+if (is_aberto and !is_transicao and !draw_sprite_especial_flag){
 	
 	if(layer_get_id(camada_de_instancia) == -1){
 		layer_create(-9999, camada_de_instancia);

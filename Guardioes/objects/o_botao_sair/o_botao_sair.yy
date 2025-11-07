@@ -35,8 +35,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"s_botao",
-    "path":"sprites/s_botao/s_botao.yy",
+    "name":"s_botao1",
+    "path":"sprites/s_botao1/s_botao1.yy",
   },
   "spriteMaskId":null,
   "visible":true,
