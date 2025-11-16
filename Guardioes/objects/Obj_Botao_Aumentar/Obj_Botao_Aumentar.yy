@@ -35,8 +35,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_Aumentar1",
-    "path":"sprites/spr_Aumentar1/spr_Aumentar1.yy",
+    "name":"spr_Aumentar",
+    "path":"sprites/spr_Aumentar/spr_Aumentar.yy",
   },
   "spriteMaskId":null,
   "visible":true,

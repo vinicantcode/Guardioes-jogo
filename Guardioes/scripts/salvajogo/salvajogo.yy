@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"salvajogo",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"salvajogo",
+  "parent":{
+    "name":"Guardioes",
+    "path":"Guardioes.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

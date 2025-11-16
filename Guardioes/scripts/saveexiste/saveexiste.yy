@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"saveexiste",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"saveexiste",
+  "parent":{
+    "name":"Guardioes",
+    "path":"Guardioes.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

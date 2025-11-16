@@ -1,7 +1,7 @@
 
-if (global.paused) exit;
-
-// scripts de movimento
+if(global.pause){
+exit;	
+}
 script_execute(resetar_movimento);
 script_execute(receber_entrada);
 script_execute(calc_movimento);
@@ -31,4 +31,3 @@ if(fburaco == noone || fburaco.is_preenchido){
 	    }
 	}
 }
-

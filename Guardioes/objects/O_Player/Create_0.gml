@@ -1,8 +1,9 @@
-/*
-if (!variable_global_exists("paused")) {
-    global.paused = false;
+
+if (global.deve_carregar) {
+    x = global.carregado_x;
+    y = global.carregado_y;
+    global.deve_carregar = false;
 }
-*/
 
 camada_tileset = layer_get_id("tile_limite");
 tile_id = layer_tilemap_get_id(camada_tileset);
