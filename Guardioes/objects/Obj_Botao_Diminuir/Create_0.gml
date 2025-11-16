@@ -1,0 +1,1 @@
+instance_activate_object(Obj_Botao_Diminuir);

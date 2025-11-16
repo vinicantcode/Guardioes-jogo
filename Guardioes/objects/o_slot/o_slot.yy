@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"S_Slot_Inventario1",
-    "path":"sprites/S_Slot_Inventario1/S_Slot_Inventario1.yy",
+    "name":"S_Slot_Inventario",
+    "path":"sprites/S_Slot_Inventario/S_Slot_Inventario.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -1,7 +1,7 @@
 {
   "$GMFont":"",
   "%Name":"f_basica",
-  "AntiAlias":1,
+  "AntiAlias":0,
   "applyKerning":0,
   "ascender":12,
   "ascenderOffset":0,
@@ -107,7 +107,7 @@
     "124":{"character":124,"h":16,"offset":0,"shift":4,"w":2,"x":236,"y":2,},
     "125":{"character":125,"h":16,"offset":0,"shift":8,"w":6,"x":228,"y":2,},
     "126":{"character":126,"h":16,"offset":0,"shift":10,"w":8,"x":104,"y":56,},
-    "9647":{"character":9647,"h":16,"offset":3,"shift":16,"w":10,"x":114,"y":56,},
+    "9647":{"character":9647,"h":16,"offset":3,"shift":16,"w":9,"x":114,"y":56,},
   },
   "hinting":0,
   "includeTTF":false,

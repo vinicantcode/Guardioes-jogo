@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"s_botao_idle1",
-    "path":"sprites/s_botao_idle1/s_botao_idle1.yy",
+    "name":"s_botao_idle",
+    "path":"sprites/s_botao_idle/s_botao_idle.yy",
   },
   "spriteMaskId":null,
   "visible":true,

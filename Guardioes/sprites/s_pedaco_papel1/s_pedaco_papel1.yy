@@ -33,7 +33,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"s_pedaco_papel",
+    "%Name":"s_pedaco_papel1",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -57,7 +57,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"s_pedaco_papel",
+    "name":"s_pedaco_papel1",
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,

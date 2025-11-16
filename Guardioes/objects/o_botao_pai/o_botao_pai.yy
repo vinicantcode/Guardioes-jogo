@@ -32,7 +32,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"s_botao",
+    "path":"sprites/s_botao/s_botao.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

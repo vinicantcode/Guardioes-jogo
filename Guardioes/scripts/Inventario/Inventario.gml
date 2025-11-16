@@ -92,29 +92,19 @@ adicionar_item = function (item) {
 		return 1;
 	}
 	
-	//retira uma array de itens em uma lapada só
+	//retira uma array de itens em ua lapada só
 	retirar_item_array = function(_array_items_retirados){
-		var items_retirados = [];
-		if(is_array(_array_items_retirados)){
-			items_retirados = array_concat(items_retirados, _array_items_retirados);
-		} else {
-			items_retirados = array_concat(items_retirados, [_array_items_retirados]);
-		}
-		var qtd_itens_retirados = array_length(_array_items_retirados) < 1 ? 1 : array_length(_array_items_retirados);
 		var iniciou = false;
-		for(var i = 0; i < qtd_itens_retirados; i++){
-			
-		for(var j = 0; j <  array_length(items_inventario); j++){
-			if(variable_instance_exists(items_inventario[j], "nome")){
+		for(var i = 0; i < array_length(items_inventario); i++){
+			if(variable_instance_exists(items_inventario[i], "nome")){
 				iniciou = true;
 			}
 			
 			if(iniciou){
-				if(variable_instance_exists(items_inventario[j], "nome") and items_inventario[j].nome == items_retirados[i].nome){
-					items_inventario[j] = 0;
+				if(!variable_instance_exists(items_inventario[i], "nome") ){
 					break;
 				}
-			}
+				items_inventario[i] = 0;
 			}
 		}
 	}

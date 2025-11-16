@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"criar_caixa_dialogo",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"criar_caixa_dialogo",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

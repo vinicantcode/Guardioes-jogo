@@ -1,1 +1,1 @@
-room_proximo = rm_fabricasa;
+room_proximo = rm_fabricasa

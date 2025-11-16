@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"s_alavanca_desligada1",
-    "path":"sprites/s_alavanca_desligada1/s_alavanca_desligada1.yy",
+    "name":"s_alavanca_desligada",
+    "path":"sprites/s_alavanca_desligada/s_alavanca_desligada.yy",
   },
   "spriteMaskId":null,
   "visible":true,

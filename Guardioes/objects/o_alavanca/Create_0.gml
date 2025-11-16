@@ -1,7 +1,7 @@
 ativada = false;
 clicked = false;
 id_alavanca = 0;
-obj_linkado = o_parede_quebravel_alavanca;
+obj_linkado = o_parede_desativavel_lateral;
 
 function checar_vitoria(destroyed_obj) {
     var todas_ativadas = true;
