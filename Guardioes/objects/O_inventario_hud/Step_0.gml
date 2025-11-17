@@ -65,18 +65,20 @@ if(slot_arrastado != -1 and mouse_check_button_released(mb_left)){
 	slots[slot_arrastado.indice].is_arrastado = false;
 }
 
+/*
 if( is_mouse_sobre_slot_arrastado and O_mouse.click_flag and mouse_check_button_pressed(mb_left) and !is_undefined(O_Gerencia_Itens.inventario.items_inventario[slot_arrastado.indice].sprite_close_up)){
 	global.paused = true;
 	draw_sprite_especial_flag = true;
 }else if(mouse_check_button_pressed(mb_left) and !(point_in_rectangle(O_mouse.x, O_mouse.y, o_conteiner_papel.bbox_left, o_conteiner_papel.bbox_top, o_conteiner_papel.bbox_right, o_conteiner_papel.bbox_bottom) or is_mouse_sobre_slot_arrastado)){
 	global.paused = false;
 	draw_sprite_especial_flag = false;
-	o_conteiner_papel.sprite_index = -1;
-	o_conteiner_papel.texto = "";
+	o_conteiner_papel.limpar();
+	//o_conteiner_papel.texto =;
 }
 
 if(draw_sprite_especial_flag){
 	temp_item = O_Gerencia_Itens.inventario.items_inventario[slot_arrastado.indice];
     o_conteiner_papel.sprite_index = temp_item.sprite_close_up;
-	o_conteiner_papel.texto = temp_item.texto;
+	//o_conteiner_papel.texto = temp_item.texto;
 }
+*/

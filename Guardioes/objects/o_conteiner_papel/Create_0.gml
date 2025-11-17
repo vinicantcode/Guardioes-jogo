@@ -1,2 +1,27 @@
-texto = "";
+texto = [];
+sprites = [];
+objetos = [];
+instancias_objetos = []
+padding = 0;
 
+function limpar(){
+	sprite_index = -1;
+	var arrays_limpadas = [texto, sprites, objetos];
+	for(var i = 0; i <= array_length(texto); i++){
+		array_pop(texto)
+	}
+
+	for(var i = 0; i <= array_length(sprites); i++){
+		array_pop(sprites)
+	}
+	
+	for(var i = 0; i <= array_length(objetos); i++){
+		array_pop(objetos)
+	}
+
+	for(var i = 0; i <= array_length(instancias_objetos); i++){
+		instance_destroy(array_pop(instancias_objetos));
+	}
+
+	padding = 0;
+}

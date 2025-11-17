@@ -8,8 +8,8 @@
   "name":"Obj_Informacao_opcoes",
   "overriddenProperties":[],
   "parent":{
-    "name":"Guardioes",
-    "path":"Guardioes.yyp",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

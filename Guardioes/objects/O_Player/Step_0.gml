@@ -15,6 +15,7 @@ var fburaco = instance_position(player_prox_dir.fhmove, player_prox_dir.fvmove, 
 
 if(fburaco == noone || fburaco.is_preenchido){
 	var objetos_colididos = move_and_collide(hmove, vmove, [O_Solido, tile_id]);
+	show_debug_message(objetos_colididos);
 	// percorre todos os objetos colididos
 	for (var i = 0; i < array_length(objetos_colididos); i++) {
 	    var inst = objetos_colididos[i];

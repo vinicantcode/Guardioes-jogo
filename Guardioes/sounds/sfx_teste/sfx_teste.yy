@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"sfx_teste",
   "parent":{
-    "name":"Guardioes",
-    "path":"Guardioes.yyp",
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

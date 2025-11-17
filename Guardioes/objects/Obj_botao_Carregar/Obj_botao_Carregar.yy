@@ -10,8 +10,8 @@
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"o_botao_pai","path":"objects/o_botao_pai/o_botao_pai.yy",},"propertyId":{"name":"texto_botao","path":"objects/o_botao_pai/o_botao_pai.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Carregar",},
   ],
   "parent":{
-    "name":"Guardioes",
-    "path":"Guardioes.yyp",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":{
     "name":"o_botao_pai",

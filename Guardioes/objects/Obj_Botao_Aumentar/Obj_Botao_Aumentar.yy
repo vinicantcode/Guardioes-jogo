@@ -11,8 +11,8 @@
   "name":"Obj_Botao_Aumentar",
   "overriddenProperties":[],
   "parent":{
-    "name":"Guardioes",
-    "path":"Guardioes.yyp",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

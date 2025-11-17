@@ -3,8 +3,8 @@
   "%Name":"s_tileset_cidade",
   "bboxMode":0,
   "bbox_bottom":383,
-  "bbox_left":16,
-  "bbox_right":447,
+  "bbox_left":0,
+  "bbox_right":415,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"43d84604-2d14-418d-a9ba-eab4b1494051","name":"43d84604-2d14-418d-a9ba-eab4b1494051","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1b4b964d-d210-4055-8a72-6e0a9ea9caf2","name":"1b4b964d-d210-4055-8a72-6e0a9ea9caf2","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":16,
   "gridY":16,
   "height":1080,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"b54ff2af-488b-49f7-a703-6a90ca38deca","blendMode":0,"displayName":"default","isLocked":false,"name":"b54ff2af-488b-49f7-a703-6a90ca38deca","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"e832238b-a38f-4de4-aee5-d295f808f3a2","blendMode":0,"displayName":"default","isLocked":false,"name":"e832238b-a38f-4de4-aee5-d295f808f3a2","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"s_tileset_cidade",
   "nineSlice":null,
@@ -71,8 +71,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"43d84604-2d14-418d-a9ba-eab4b1494051","path":"sprites/s_tileset_cidade/s_tileset_cidade.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"b356005c-e50c-4ba9-aa63-c60fedfe9bf4","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1b4b964d-d210-4055-8a72-6e0a9ea9caf2","path":"sprites/s_tileset_cidade/s_tileset_cidade.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"b03b1ac4-3d7b-445c-9cb9-bdca69109f3b","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
