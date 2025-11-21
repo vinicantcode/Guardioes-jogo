@@ -10,7 +10,8 @@ var padding = 4;
 
 
 var largura_max = (width - padding*3);
-var lines = wrap_lines(texto, largura_max);
+var lines = largura_max / string_width(texto
+) //wrap_lines(texto, largura_max);
 var line_qty = array_length(lines);
 
 var letter_height = string_height("A");
@@ -27,25 +28,16 @@ var texto_y = origem_y + padding * 2;
 
 //draw_set_valign(fa_bottom)
 //draw_set_halign(fa_right)
-draw_set_font(f_basica);
+draw_set_font(f_bonita);
 draw_set_colour(c_black);
 //draw_set_halign(fa_center);
 //draw_set_valign(fa_middle);
 
-// draw manually line by line (this avoids GM's hidden bugs)
-for (var i = 0; i < line_qty; i++) {
-    draw_text_transformed(
-        texto_x,
-        texto_y + (i * letter_height * texto_scale_y),
-        lines[i],
-        texto_scale_y,
-        texto_scale_y,
-        0
-    );
-}
 
 
-//draw_text_ext_transformed(texto_x, texto_y, texto, letter_height, largura_max, texto_scale_x, texto_scale_y, 0);
+
+
+draw_text_ext_transformed(texto_x, texto_y, texto, letter_height, largura_max, 1, 1, 0);
 
 draw_set_valign(fa_top)
 draw_set_halign(fa_left)

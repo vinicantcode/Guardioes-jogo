@@ -9,12 +9,17 @@
   ],
   "managed":true,
   "name":"o_alavanca",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_interagivel_puzzle","path":"objects/obj_interagivel_puzzle/obj_interagivel_puzzle.yy",},"propertyId":{"name":"puzzle_id","path":"objects/obj_interagivel_puzzle/obj_interagivel_puzzle.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"-1",},
+  ],
   "parent":{
     "name":"Objects",
     "path":"folders/Objects.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_interagivel_puzzle",
+    "path":"objects/obj_interagivel_puzzle/obj_interagivel_puzzle.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -28,7 +33,9 @@
   "physicsShape":1,
   "physicsShapePoints":[],
   "physicsStartAwake":true,
-  "properties":[],
+  "properties":[
+    {"$GMObjectProperty":"v2","%Name":"id_alavanca","filters":[],"listItems":[],"multiselect":false,"name":"id_alavanca","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":0,},
+  ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,

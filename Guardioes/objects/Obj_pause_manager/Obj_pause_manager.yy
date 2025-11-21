@@ -9,8 +9,8 @@
   "name":"Obj_pause_manager",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"persistente",
+    "path":"folders/Objects/controladores/persistente.yy",
   },
   "parentObjectId":null,
   "persistent":true,

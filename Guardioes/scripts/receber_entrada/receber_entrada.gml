@@ -1,30 +1,22 @@
-function receber_entrada() 
-{
-	var l48401C94_0;
-l48401C94_0 = keyboard_check(ord("A"));
-if (l48401C94_0)
-{
-	esquerda = 1;
-}
+function receber_entrada() {
+	var is_esquerda;
+	is_esquerda = keyboard_check(ord("A")) || keyboard_check(vk_left);
+	if (is_esquerda){
+		esquerda = 1;
+	}
 
-	var l460BBA2D_0;
-l460BBA2D_0 = keyboard_check(ord("D"));
-if (l460BBA2D_0)
-{
-	direita = 1;
-}
+	var is_direita = keyboard_check(ord("D")) || keyboard_check(vk_right);
+	if (is_direita){
+		direita = 1;
+	}
 
-	var l21056C16_0;
-l21056C16_0 = keyboard_check(ord("W"));
-if (l21056C16_0)
-{
-	cima = 1;
-}
+	var is_cima = keyboard_check(ord("W")) || keyboard_check(vk_up);
+	if (is_cima){
+		cima = 1;
+	}
 
-	var l36232789_0;
-l36232789_0 = keyboard_check(ord("S"));
-if (l36232789_0)
-{
-	baixo = 1;
-}
+	var is_baixo = keyboard_check(ord("S")) || keyboard_check(vk_down);
+	if (is_baixo){
+		baixo = 1;
+	}
 }
