@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"saveexiste",
   "parent":{
-    "name":"Scripts",
-    "path":"folders/Scripts.yy",
+    "name":"Guardioes",
+    "path":"Guardioes.yyp",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

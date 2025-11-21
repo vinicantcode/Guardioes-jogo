@@ -9,6 +9,7 @@
     {"name":"inst_1E258401","path":"rooms/rm_cidade/rm_cidade.yy",},
     {"name":"inst_3488266B","path":"rooms/rm_cidade/rm_cidade.yy",},
     {"name":"inst_40D77632","path":"rooms/rm_cidade/rm_cidade.yy",},
+    {"name":"inst_45E356C7","path":"rooms/rm_cidade/rm_cidade.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -70,6 +71,7 @@
         {"$GMRInstance":"v4","%Name":"inst_1E258401","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1E258401","objectId":{"name":"O_Player","path":"objects/O_Player/O_Player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":144.0,"y":992.0,},
         {"$GMRInstance":"v4","%Name":"inst_3488266B","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3488266B","objectId":{"name":"o_porta","path":"objects/o_porta/o_porta.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":352.0,"y":1160.0,},
         {"$GMRInstance":"v4","%Name":"inst_40D77632","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_40D77632","objectId":{"name":"o_npc_rua1","path":"objects/o_npc_rua1/o_npc_rua1.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":176.0,"y":1240.0,},
+        {"$GMRInstance":"v4","%Name":"inst_45E356C7","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_45E356C7","objectId":{"name":"Obj_porta","path":"objects/Obj_porta/Obj_porta.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":0.6875,"x":80.0,"y":1140.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"chao_areia","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"chao_areia","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":86,"SerialiseWidth":48,"TileCompressedData":[
           -727,-2147483648,1,2098,-10,2099,1,2100,-35,-2147483648,2,2098,2348,-10,2222,2,2347,2100,-33,-2147483648,

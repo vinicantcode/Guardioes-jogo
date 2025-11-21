@@ -8,8 +8,8 @@
   "name":"Obj_Botao_Save",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Guardioes",
+    "path":"Guardioes.yyp",
   },
   "parentObjectId":null,
   "persistent":false,

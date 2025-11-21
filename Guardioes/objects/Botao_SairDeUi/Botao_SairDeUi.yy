@@ -10,8 +10,8 @@
   "name":"Botao_SairDeUi",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Guardioes",
+    "path":"Guardioes.yyp",
   },
   "parentObjectId":null,
   "persistent":false,

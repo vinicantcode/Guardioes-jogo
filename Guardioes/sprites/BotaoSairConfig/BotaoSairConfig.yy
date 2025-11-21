@@ -44,8 +44,8 @@
   },
   "origin":0,
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Guardioes",
+    "path":"Guardioes.yyp",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
