@@ -14,4 +14,4 @@ draw_self()
 	//draw_set_valign(fa_middle);	
 
 
-	draw_text_ext_transformed(round(texto_x), round(texto_y), texto, altura, sprite_width - padding * 2, 0.50, 0.50, 0);
+	draw_text_ext_transformed(round(texto_x), round(texto_y), texto, altura, sprite_width - padding * 2, 1, 1, 0);

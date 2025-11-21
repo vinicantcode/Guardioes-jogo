@@ -8,8 +8,8 @@
   "name":"Obj_Informacao_opcoes",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"persistente",
+    "path":"folders/Objects/controladores/persistente.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -9,8 +9,8 @@
   "name":"Obj_controladorescuro",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"persistente",
+    "path":"folders/Objects/controladores/persistente.yy",
   },
   "parentObjectId":null,
   "persistent":false,
