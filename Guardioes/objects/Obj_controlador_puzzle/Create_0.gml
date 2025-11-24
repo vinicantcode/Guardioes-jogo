@@ -5,17 +5,21 @@ puzzle_atualizar_instancias = function(){
 	var _puzzle_objetos_instacias = [];
 	var _id = noone;
 	for(var i = 0; i < array_length(puzzle_objetos); i++){
-		with(puzzle_objetos[i]){
-			_id = (puzzle_id != -1)? id : noone;
+		for(var j = 0; j < instance_number(puzzle_objetos[i]); j++){
+			_id = instance_find(puzzle_objetos[i], j).id;
+			if(_id != noone and _id.puzzle_id == puzzle_id){
+				array_push(_puzzle_objetos_instacias, _id);
+				if(obj_interagivel_puzzle == object_get_parent(_id.object_index)){
+					_id.atualizar_puzzle();
+				}
+			}
 		}
-		if(_id != noone){
-			array_push(_puzzle_objetos_instacias, _id);
-		}
+
 	}
 	puzzle_objetos_instacias = _puzzle_objetos_instacias;
 }
 
-puzzle_condicao = function(objeto_instancia){
+var puzzle_condicao = function(objeto_instancia){
 	show_error("metodo abstrato sem declaração utilizado", true);
 }
 
@@ -33,4 +37,3 @@ puzzle_checar_condicao = function(){
 	}
 	puzzle_vitoria();
 }
-

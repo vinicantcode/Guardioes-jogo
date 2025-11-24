@@ -10,8 +10,8 @@
     "path":"folders/Objects/items_objetos.yy",
   },
   "parentObjectId":{
-    "name":"O_Solido",
-    "path":"objects/O_Solido/O_Solido.yy",
+    "name":"obj_solido_desativavel",
+    "path":"objects/obj_solido_desativavel/obj_solido_desativavel.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

@@ -1,9 +1,7 @@
 {
   "$GMObject":"",
   "%Name":"o_parede_desativavel",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "eventList":[],
   "managed":true,
   "name":"o_parede_desativavel",
   "overriddenProperties":[],
@@ -12,8 +10,8 @@
     "path":"folders/Objects/items_objetos.yy",
   },
   "parentObjectId":{
-    "name":"O_Solido",
-    "path":"objects/O_Solido/O_Solido.yy",
+    "name":"obj_solido_desativavel",
+    "path":"objects/obj_solido_desativavel/obj_solido_desativavel.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

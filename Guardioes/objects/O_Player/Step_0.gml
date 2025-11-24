@@ -10,12 +10,11 @@ player_prox_dir = {
 	fvmove : vmove*1.5 + y
 }
 
-var fburaco = instance_position(player_prox_dir.fhmove, player_prox_dir.fvmove, o_buraco);
+var _solido_desativavel = instance_position(player_prox_dir.fhmove, player_prox_dir.fvmove,obj_solido_desativavel);
 
 
-if(fburaco == noone || fburaco.is_preenchido){
+if(_solido_desativavel == noone || !_solido_desativavel.ativado){
 	var objetos_colididos = move_and_collide(hmove, vmove, [O_Solido, tile_id]);
-	show_debug_message(objetos_colididos);
 	// percorre todos os objetos colididos
 	for (var i = 0; i < array_length(objetos_colididos); i++) {
 	    var inst = objetos_colididos[i];
@@ -31,6 +30,8 @@ if(fburaco == noone || fburaco.is_preenchido){
 	        inst.direita = direita;
 	    }
 	}
+} else if(_solido_desativavel != noone || _solido_desativavel.ativado){
+	show_debug_message(_solido_desativavel);
 }
 
 if (keyboard_check(ord("D")) or keyboard_check(ord("A")) or keyboard_check(ord("W")) or keyboard_check(ord("S"))) {

@@ -1,21 +1,47 @@
+event_inherited();
+
 ativada = false;
 clicked = false;
-obj_linkado = o_parede_desativavel_lateral;
 
-function checar_vitoria(destroyed_obj) {
-    var todas_ativadas = true;
-    
+pressionar = function() {
+	var _puzzle_id = puzzle_id;
+
     with (o_alavanca) {
-        if (!ativada) {
-            todas_ativadas = false;
-			
-        }
 		
-		if (todas_ativadas) {
-			with(destroyed_obj) {
-                instance_destroy(self);
-			}
+		if(_puzzle_id == puzzle_id){
+			
+	        /*switch (other.id_alavanca) {
+		        case 1: 
+					if (id_alavanca == 2 || id_alavanca == 3){
+						ativada = !ativada;
+					};
+					 break;
+		        case 2: 
+					if (id_alavanca == 3 || id_alavanca == 4){
+						ativada = !ativada;
+					};
+					 break;
+				case 3: 
+					if (id_alavanca == 4 || id_alavanca == 5){
+						ativada = !ativada; break;
+					}
+					 break;
+		        case 4: 
+					if (id_alavanca == 5 || id_alavanca == 1){
+						ativada = !ativada;
+					}
+					 break;
+		        case 5:
+					if (id_alavanca == 1 || id_alavanca == 2){
+						ativada = !ativada;
+					}
+					 break;
+	        }*/
 		}
+	
+		
     }
+	
+  
+  checar_vitoria();
 }
-
