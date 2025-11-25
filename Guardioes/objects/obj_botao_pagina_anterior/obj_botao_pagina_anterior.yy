@@ -1,12 +1,11 @@
 {
   "$GMObject":"",
-  "%Name":"o_jornal_controlador",
+  "%Name":"obj_botao_pagina_anterior",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"o_jornal_controlador",
+  "name":"obj_botao_pagina_anterior",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -30,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_botao_pagina_avancar",
+    "path":"sprites/spr_botao_pagina_avancar/spr_botao_pagina_avancar.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

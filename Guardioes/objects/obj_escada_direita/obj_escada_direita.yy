@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_escada",
-    "path":"sprites/spr_escada/spr_escada.yy",
+    "name":"spr_escada_direita",
+    "path":"sprites/spr_escada_direita/spr_escada_direita.yy",
   },
   "spriteMaskId":null,
   "visible":true,

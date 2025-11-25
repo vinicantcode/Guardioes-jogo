@@ -20,7 +20,7 @@ function limpar(){
 	}
 
 	for(var i = 0; i <= array_length(instancias_objetos); i++){
-		instance_destroy(array_pop(instancias_objetos));
+		instance_destroy(array_pop(instancias_objetos), true);
 	}
 
 	padding = 0;
