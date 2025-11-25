@@ -3,14 +3,17 @@ if(global.pause){
 exit;	
 }
 script_execute(resetar_movimento);
+
+var _solido_desativavel = instance_position(player_prox_dir.fhmove, player_prox_dir.fvmove,obj_solido_desativavel);
+
 script_execute(receber_entrada);
-script_execute(calc_movimento);
+calc_movimento();
 player_prox_dir = {
 	fhmove : hmove*1.5 + x,
 	fvmove : vmove*1.5 + y
 }
 
-var _solido_desativavel = instance_position(player_prox_dir.fhmove, player_prox_dir.fvmove,obj_solido_desativavel);
+
 
 
 if(_solido_desativavel == noone || !_solido_desativavel.ativado){

@@ -1,11 +1,11 @@
 {
   "$GMSprite":"v2",
   "%Name":"s_player_idle_direita",
-  "bboxMode":0,
+  "bboxMode":2,
   "bbox_bottom":63,
   "bbox_left":8,
   "bbox_right":23,
-  "bbox_top":0,
+  "bbox_top":40,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,

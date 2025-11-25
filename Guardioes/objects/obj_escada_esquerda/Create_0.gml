@@ -1,0 +1,1 @@
+escada_sentido = -1;
