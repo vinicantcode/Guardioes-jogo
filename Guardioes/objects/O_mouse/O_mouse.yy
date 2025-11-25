@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"S_Mouse",
-    "path":"sprites/S_Mouse/S_Mouse.yy",
+    "name":"spr_mouse",
+    "path":"sprites/spr_mouse/spr_mouse.yy",
   },
   "spriteMaskId":null,
   "visible":true,

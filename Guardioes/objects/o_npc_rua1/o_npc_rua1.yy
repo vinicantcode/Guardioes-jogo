@@ -4,10 +4,12 @@
   "eventList":[],
   "managed":true,
   "name":"o_npc_rua1",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"o_npc_pai","path":"objects/o_npc_pai/o_npc_pai.yy",},"propertyId":{"name":"texto","path":"objects/o_npc_pai/o_npc_pai.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"\"algo está acontecendo em São Luís\"",},
+  ],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"npcs",
+    "path":"folders/Objects/npcs.yy",
   },
   "parentObjectId":{
     "name":"o_npc_pai",
@@ -26,9 +28,7 @@
   "physicsShape":1,
   "physicsShapePoints":[],
   "physicsStartAwake":true,
-  "properties":[
-    {"$GMObjectProperty":"v2","%Name":"texto","filters":[],"listItems":[],"multiselect":false,"name":"texto","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"algo está acontecendo em São Luís\"","varType":2,},
-  ],
+  "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,

@@ -1,7 +1,7 @@
 {
   "$GMSprite":"v2",
   "%Name":"s_parede_desativavel_lateral",
-  "bboxMode":0,
+  "bboxMode":2,
   "bbox_bottom":31,
   "bbox_left":15,
   "bbox_right":18,

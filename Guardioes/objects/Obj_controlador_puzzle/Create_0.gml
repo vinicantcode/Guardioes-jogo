@@ -7,6 +7,10 @@ puzzle_atualizar_instancias = function(){
 	for(var i = 0; i < array_length(puzzle_objetos); i++){
 		for(var j = 0; j < instance_number(puzzle_objetos[i]); j++){
 			_id = instance_find(puzzle_objetos[i], j).id;
+			if(_id != noone and !variable_instance_exists(_id, "puzzle_id")){
+				_id.alarm[0] = 10;
+				break;
+			}
 			if(_id != noone and _id.puzzle_id == puzzle_id){
 				array_push(_puzzle_objetos_instacias, _id);
 				if(obj_interagivel_puzzle == object_get_parent(_id.object_index)){

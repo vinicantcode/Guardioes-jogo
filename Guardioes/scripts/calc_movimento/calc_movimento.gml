@@ -5,8 +5,8 @@ function calc_movimento()
 		ultima_direcao_horizontal = sign(hmove);
 	}
 	vmove = baixo - cima;
-	if(hmove != 0 and place_meeting(x, y, obj_escada_esquerda)){
-		var _objeto_sob_o_player = instance_place(x,y, obj_escada_esquerda);
+	if(hmove != 0 and place_meeting(x, y, obj_escada_pai)){
+		var _objeto_sob_o_player = instance_place(x,y, obj_escada_pai);
 		vmove = 1 * hmove * _objeto_sob_o_player.escada_sentido;
 	}
 

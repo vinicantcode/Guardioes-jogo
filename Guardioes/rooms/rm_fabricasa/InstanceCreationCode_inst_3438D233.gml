@@ -1,4 +1,4 @@
-puzzle_objetos = [o_alavanca, o_alavanca, o_alavanca, o_alavanca, o_alavanca, o_parede_desativavel_lateral, o_parede_desativavel]
+puzzle_objetos = [o_alavanca, o_alavanca, o_alavanca, o_alavanca, o_alavanca, o_parede_desativavel_lateral]
 puzzle_atualizar_instancias();
 
 puzzle_condicao = function(objeto_instancia){
@@ -18,4 +18,3 @@ puzzle_vitoria = function(){
 		}
 	}
 }
-

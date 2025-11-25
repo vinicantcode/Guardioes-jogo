@@ -24,8 +24,8 @@
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
   "spriteId":{
-    "name":"s_tileset_cidade",
-    "path":"sprites/s_tileset_cidade/s_tileset_cidade.yy",
+    "name":"spr_tileset_cidade",
+    "path":"sprites/spr_tileset_cidade/spr_tileset_cidade.yy",
   },
   "spriteNoExport":false,
   "textureGroupId":{
