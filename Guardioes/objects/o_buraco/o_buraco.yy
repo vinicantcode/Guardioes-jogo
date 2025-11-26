@@ -1,7 +1,9 @@
 {
   "$GMObject":"",
   "%Name":"o_buraco",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"o_caixa_de_madeira","path":"objects/o_caixa_de_madeira/o_caixa_de_madeira.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"o_buraco",
   "overriddenProperties":[],

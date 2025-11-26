@@ -23,7 +23,7 @@
   ],
   "name":"s_player_idle_baixo",
   "nineSlice":null,
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"player_sprites",
     "path":"folders/Sprites/player_sprites.yy",
@@ -78,7 +78,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":4,
-    "yorigin":8,
+    "yorigin":13,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

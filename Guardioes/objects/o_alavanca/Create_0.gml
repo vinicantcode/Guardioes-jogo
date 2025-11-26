@@ -10,7 +10,7 @@ pressionar = function() {
 		
 		if(_puzzle_id == puzzle_id){
 			
-	        /*switch (other.id_alavanca) {
+	        switch (other.id_alavanca) {
 		        case 1: 
 					if (id_alavanca == 2 || id_alavanca == 3){
 						ativada = !ativada;
@@ -36,7 +36,7 @@ pressionar = function() {
 						ativada = !ativada;
 					}
 					 break;
-	        }*/
+	        }
 		}
 	
 		

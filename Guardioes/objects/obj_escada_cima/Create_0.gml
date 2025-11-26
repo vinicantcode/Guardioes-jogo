@@ -1,3 +1,3 @@
 // Inherit the parent event
 event_inherited();
-escada_sentido = 1;
+escada_fator_ingreme = 0.60;

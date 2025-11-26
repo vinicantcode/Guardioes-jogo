@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_escada_esquerda",
-    "path":"sprites/spr_escada_esquerda/spr_escada_esquerda.yy",
+    "name":"spr_escada_cima",
+    "path":"sprites/spr_escada_cima/spr_escada_cima.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -31,7 +31,7 @@ for(var i = 0; i < array_length(objetos); i++){
 
 if(array_length(instancias_objetos) > array_length(objetos)){
 	for(var i = array_length(objetos); i < array_length(instancias_objetos); i++){
-		instance_destroy(array_pop(instancias_objetos), true);
+	instance_destroy(array_pop(instancias_objetos), true);
 	}
 }
 

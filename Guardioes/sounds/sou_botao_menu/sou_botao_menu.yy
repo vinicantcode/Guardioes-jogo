@@ -10,7 +10,7 @@
   "compression":2,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.49632654,
+  "duration":0.14650793,
   "exportDir":"",
   "name":"sou_botao_menu",
   "parent":{
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"sou_botao_menu.mp3",
+  "soundFile":"sou_botao_menu.wav",
   "volume":1.0,
 }

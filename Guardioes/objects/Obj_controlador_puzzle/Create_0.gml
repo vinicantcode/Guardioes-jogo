@@ -4,12 +4,14 @@ puzzle_objetos_instacias = [];
 puzzle_atualizar_instancias = function(){
 	var _puzzle_objetos_instacias = [];
 	var _id = noone;
-	for(var i = 0; i < array_length(puzzle_objetos); i++){
-		for(var j = 0; j < instance_number(puzzle_objetos[i]); j++){
+	var _num_puzzle_instances = array_length(puzzle_objetos); 
+	for(var i = 0; i < _num_puzzle_instances; i++){
+		var _num_puzzle_object_instances = instance_number(puzzle_objetos[i]);
+		for(var j = 0; j < _num_puzzle_object_instances; j++){
 			_id = instance_find(puzzle_objetos[i], j).id;
 			if(_id != noone and !variable_instance_exists(_id, "puzzle_id")){
-				_id.alarm[0] = 10;
-				break;
+				_id.alarm[0] = 5;
+				continue;
 			}
 			if(_id != noone and _id.puzzle_id == puzzle_id){
 				array_push(_puzzle_objetos_instacias, _id);

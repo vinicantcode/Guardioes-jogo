@@ -25,7 +25,7 @@
   ],
   "name":"s_player_walk_cima",
   "nineSlice":null,
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"player_sprites",
     "path":"folders/Sprites/player_sprites.yy",
@@ -86,7 +86,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":16,
-    "yorigin":32,
+    "yorigin":52,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

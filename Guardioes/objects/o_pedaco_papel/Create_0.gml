@@ -1,2 +1,2 @@
-item = global.lista_item.pedaco_papel1;
+item = new papel("Pedaco de papel", s_pedaco_papel, "Jogaço", s_back_folha_direita)
 item.texto = texto;

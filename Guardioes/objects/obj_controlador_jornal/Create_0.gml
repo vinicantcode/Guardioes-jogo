@@ -6,7 +6,7 @@ is_desenhando_sprite_especial = false;
 double_click_flag = false;
 
 function aparecer(){
-	if(sprite_especial = -1){
+	if(sprite_especial == -1){
 		exit;
 	}
 	num_paginas = array_length(paginas);
@@ -35,7 +35,7 @@ if(array_length(paginas) > pagina_indice){
 	);
 }
 
-if(array_length(paginas) > pagina_indice+1){
+if(array_length(paginas) >= pagina_indice+1){
 	/*var texto2 = {
 		texto:   paginas[0].texto,
 		texto_x: pos_x + padding*3,
@@ -63,6 +63,9 @@ if(array_length(paginas) > pagina_indice+1){
 	o_conteiner_papel.padding = padding;
 	is_desenhando_sprite_especial = true;
 	global.paused = true;
+	for(var i = 0; i < array_length(folhas_mandadas); i++){
+		show_debug_message(folhas_mandadas[i].objeto_variaveis.texto);
+	}
 }
 
 function desaparecer(){
@@ -73,14 +76,14 @@ function desaparecer(){
 }
 
 function atualizar(){
-	if(sprite_especial = -1){
+	if(sprite_especial == -1){
 		exit;
 	}
 	if(o_conteiner_papel.sprite_index != -1){
-		o_conteiner_papel.sprite_index = -1;
 		o_conteiner_papel.limpar();
 	}
 	num_paginas = array_length(paginas);
+	o_conteiner_papel.sprite_index = sprite_especial
 	var folhas_mandadas = [];
 	var padding = 4;
 	var pos_x = o_conteiner_papel.x;
@@ -106,16 +109,6 @@ function atualizar(){
 	}
 
 	if(array_length(paginas) > pagina_indice+1){
-		/*var texto2 = {
-			texto:   paginas[0].texto,
-			texto_x: pos_x + padding*3,
-			texto_y: pos_y - sprite_get_height(sprite_especial)/2
-		};
-		*/
-	
-		//var origem_x = x - sprite_width/2;
-		
-		
 		array_push(folhas_mandadas, {
 			objeto:  obj_papel_close_up,
 			objeto_x: pos_x + sprite_get_width(sprite_especial)/4,
@@ -123,8 +116,7 @@ function atualizar(){
 			objeto_variaveis: {
 					texto: paginas[pagina_indice+1].texto,
 					padding: 4,
-					sprite_index: s_back_folha_direita,
-					is_direita: true
+					sprite_index: s_back_folha_direita
 				}
 			}
 		);
@@ -134,4 +126,7 @@ function atualizar(){
 	o_conteiner_papel.padding = padding;
 	is_desenhando_sprite_especial = true;
 	global.paused = true;
+	for(var i = 0; i < array_length(folhas_mandadas); i++){
+		show_debug_message(folhas_mandadas[i].objeto_variaveis.texto);
+	}
 }

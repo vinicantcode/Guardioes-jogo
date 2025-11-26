@@ -23,7 +23,7 @@ var texto_scale_y = (total_height > area_texto_y)
         : 1;
 
 var texto_scale_x = 1//min(1, largura_max / string_width(texto));
-var texto_x = origem_x + padding * 3;
+var texto_x = origem_x + padding * 4;
 var texto_y = origem_y + padding * 2;
 
 //draw_set_valign(fa_bottom)

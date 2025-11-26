@@ -1,5 +1,5 @@
 global.paused=false;
-layer_name="Menu1";
+layer_name="Menu";
 update_pause=function(){
 	if (global.paused){
 		instance_deactivate_all(true);
