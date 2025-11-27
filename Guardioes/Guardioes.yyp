@@ -2,7 +2,7 @@
   "$GMProject":"v1",
   "%Name":"Guardioes",
   "AudioGroups":[
-    {"$GMAudioGroup":"","%Name":"audiogroup_default","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
   ],
   "configs":{
     "children":[],
@@ -40,7 +40,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.1.210",
+    "IDEVersion":"2024.14.0.207",
   },
   "name":"Guardioes",
   "resources":[
@@ -93,6 +93,7 @@
     {"id":{"name":"obj_controlador_camera","path":"objects/obj_controlador_camera/obj_controlador_camera.yy",},},
     {"id":{"name":"obj_controlador_jornal","path":"objects/obj_controlador_jornal/obj_controlador_jornal.yy",},},
     {"id":{"name":"Obj_controlador_puzzle","path":"objects/Obj_controlador_puzzle/Obj_controlador_puzzle.yy",},},
+    {"id":{"name":"obj_controlador_sombra_entidade","path":"objects/obj_controlador_sombra_entidade/obj_controlador_sombra_entidade.yy",},},
     {"id":{"name":"Obj_controladorbrilho","path":"objects/Obj_controladorbrilho/Obj_controladorbrilho.yy",},},
     {"id":{"name":"Obj_controladorescuro","path":"objects/Obj_controladorescuro/Obj_controladorescuro.yy",},},
     {"id":{"name":"Obj_engrenagem","path":"objects/Obj_engrenagem/Obj_engrenagem.yy",},},

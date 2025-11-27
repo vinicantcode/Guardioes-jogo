@@ -10,6 +10,7 @@
     {"name":"inst_3488266B","path":"rooms/rm_cidade/rm_cidade.yy",},
     {"name":"inst_40D77632","path":"rooms/rm_cidade/rm_cidade.yy",},
     {"name":"inst_178CEEC1","path":"rooms/rm_cidade/rm_cidade.yy",},
+    {"name":"inst_725F90A2","path":"rooms/rm_cidade/rm_cidade.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -75,7 +76,10 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"o_npc_pai","path":"objects/o_npc_pai/o_npc_pai.yy",},"propertyId":{"name":"texto","path":"objects/o_npc_pai/o_npc_pai.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Onde estou? Que linda terra é essa que eu estou vendo? Nova Iorque?",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.5,"scaleY":0.375,"x":169.0,"y":1265.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRTileLayer":"","%Name":"chao_areia","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"chao_areia","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":86,"SerialiseWidth":48,"TileCompressedData":[
+    {"$GMRInstanceLayer":"","%Name":"sombras_entidades","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
+        {"$GMRInstance":"v4","%Name":"inst_725F90A2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_725F90A2","objectId":{"name":"obj_controlador_sombra_entidade","path":"objects/obj_controlador_sombra_entidade/obj_controlador_sombra_entidade.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":96.0,"y":1051.0,},
+      ],"layers":[],"name":"sombras_entidades","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
+    {"$GMRTileLayer":"","%Name":"chao_areia","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"chao_areia","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":86,"SerialiseWidth":48,"TileCompressedData":[
           -727,-2147483648,1,2098,-10,2099,1,2100,-35,-2147483648,2,2098,2348,-10,2222,2,2347,2100,-33,-2147483648,
           5,2098,2348,2222,2222,2224,-5,2345,1,2225,-3,2222,3,2347,2099,2100,-30,-2147483648,6,2098,2348,2222,
           2224,2345,2346,-5,-2147483648,3,2344,2345,2225,-3,2222,2,2347,2100,-27,-2147483648,6,2098,2099,2348,
@@ -86,7 +90,7 @@
           2222,2223,-17,-2147483648,3,2221,2222,2223,-25,-2147483648,3,2344,2345,2346,-17,-2147483648,3,2344,2345,
           2346,-2903,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_cidade","path":"tilesets/ts_cidade/ts_cidade.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"chao_tiles2","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"chao_tiles2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":86,"SerialiseWidth":48,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"chao_tiles2","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"chao_tiles2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":86,"SerialiseWidth":48,"TileCompressedData":[
           -536,-2147483648,-5,0,-43,-2147483648,-5,0,-4,-2147483648,-7,0,-31,-2147483648,-6,0,-2,-2147483648,-9,
           0,-30,-2147483648,-18,0,-28,-2147483648,-3,0,1,2113,-10,2356,1,2114,-5,0,-28,-2147483648,-2,0,2,2113,
           2357,-10,0,2,2355,2114,-4,0,-28,-2147483648,3,0,2113,2357,-12,0,5,2355,2356,2114,0,0,-26,-2147483648,
@@ -104,7 +108,7 @@
           -2147483648,1,2219,-47,-2147483648,1,2219,-47,-2147483648,1,2219,-47,-2147483648,1,2096,-4,2095,1,2217,
           -6,-2147483648,-4,2095,1,2094,-36,-2147483648,1,2096,-5,2095,1,2094,-647,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_cidade","path":"tilesets/ts_cidade/ts_cidade.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"floor_tiles","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"floor_tiles","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":86,"SerialiseWidth":48,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"floor_tiles","depth":600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"floor_tiles","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":86,"SerialiseWidth":48,"TileCompressedData":[
           -776,-2147483648,-10,2228,-37,-2147483648,-12,2228,-35,-2147483648,-15,2228,-32,-2147483648,-17,2228,
           -29,-2147483648,-21,2228,-27,-2147483648,-21,2228,-27,-2147483648,-21,2228,-27,-2147483648,-21,2228,
           -27,-2147483648,-21,2228,-27,-2147483648,-21,2228,-27,-2147483648,1,627,-9,623,1,746,-9,0,-28,-2147483648,
@@ -162,7 +166,7 @@
           249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,
           248,249,-145,0,-7,-2147483648,-33,0,-15,-2147483648,-27,0,-21,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_cidade","path":"tilesets/ts_cidade/ts_cidade.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"tile_limite","depth":600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"tile_limite","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":86,"SerialiseWidth":48,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"tile_limite","depth":700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"tile_limite","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":86,"SerialiseWidth":48,"TileCompressedData":[
           -727,-2147483648,-12,2584,-35,-2147483648,-2,2584,-10,-2147483648,-2,2584,-33,-2147483648,-2,2584,-12,
           -2147483648,-3,2584,-30,-2147483648,-2,2584,-15,-2147483648,-2,2584,-27,-2147483648,-3,2584,-17,-2147483648,
           -3,2584,-25,-2147483648,1,2584,-21,-2147483648,1,2584,-25,-2147483648,1,2584,-21,-2147483648,1,2584,
@@ -208,7 +212,7 @@
           -5,-2147483648,3,2584,-2147483648,2584,-10,-2147483648,1,2584,-36,-2147483648,1,2584,-10,-2147483648,
           -38,2584,-199,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_cidade","path":"tilesets/ts_cidade/ts_cidade.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":700,"effectEnabled":true,"effectType":null,"gridX":16,"gridY":16,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
+    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":800,"effectEnabled":true,"effectType":null,"gridX":16,"gridY":16,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"rm_cidade",
   "parent":{
