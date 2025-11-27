@@ -1,1 +1,1 @@
-escada_sentido = 0;
+escada_sentido =  0;

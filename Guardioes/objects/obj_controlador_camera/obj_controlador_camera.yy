@@ -1,21 +1,19 @@
 {
   "$GMObject":"",
-  "%Name":"obj_escada_baixo",
+  "%Name":"obj_controlador_camera",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_escada_baixo",
+  "name":"obj_controlador_camera",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"persistente",
+    "path":"folders/Objects/controladores/persistente.yy",
   },
-  "parentObjectId":{
-    "name":"obj_escada_pai",
-    "path":"objects/obj_escada_pai/obj_escada_pai.yy",
-  },
-  "persistent":false,
+  "parentObjectId":null,
+  "persistent":true,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
   "physicsFriction":0.2,
@@ -32,10 +30,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"spr_escada_esquerda",
-    "path":"sprites/spr_escada_esquerda/spr_escada_esquerda.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }
