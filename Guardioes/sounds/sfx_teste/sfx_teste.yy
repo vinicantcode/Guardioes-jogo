@@ -7,10 +7,10 @@
   },
   "bitDepth":1,
   "channelFormat":0,
-  "compression":0,
+  "compression":2,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":69.17156,
+  "duration":99.92,
   "exportDir":"",
   "name":"sfx_teste",
   "parent":{
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"sfx_teste.mp3",
+  "soundFile":"sfx_teste.wav",
   "volume":1.0,
 }

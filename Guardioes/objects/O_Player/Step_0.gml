@@ -4,7 +4,7 @@ exit;
 }
 script_execute(resetar_movimento);
 
-var _solido_desativavel = instance_position(player_prox_dir.fhmove, player_prox_dir.fvmove,obj_solido_desativavel);
+var _solido_desativavel = instance_position(player_prox_dir.fhmove, player_prox_dir.fvmove, obj_solido_desativavel);
 
 script_execute(receber_entrada);
 calc_movimento();
