@@ -1,5 +1,5 @@
 function array_equals_deep(_items_array1, _items_array2){
-	var iguais;
+	var iguais = true;
 	if(array_length(_items_array1) != array_length(_items_array2)){
 		return false;
 	}
