@@ -1,3 +1,4 @@
+objeto_seguido = noone;
 look = 64;
 camera = view_camera[0];
 camera_x = camera_get_view_x(camera);

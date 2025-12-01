@@ -1,0 +1,1 @@
+obj_controlador_camera.objeto_seguido = id;

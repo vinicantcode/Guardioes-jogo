@@ -1,0 +1,1 @@
+item = global.lista_item.franca_bandeira_rasgada_esquerda;
