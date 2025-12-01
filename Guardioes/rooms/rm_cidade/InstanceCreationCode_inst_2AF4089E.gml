@@ -1,0 +1,1 @@
+room_proximo = rm_fonte_das_pedras

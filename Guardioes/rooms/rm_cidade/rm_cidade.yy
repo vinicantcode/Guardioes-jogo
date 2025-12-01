@@ -11,6 +11,7 @@
     {"name":"inst_40D77632","path":"rooms/rm_cidade/rm_cidade.yy",},
     {"name":"inst_178CEEC1","path":"rooms/rm_cidade/rm_cidade.yy",},
     {"name":"inst_725F90A2","path":"rooms/rm_cidade/rm_cidade.yy",},
+    {"name":"inst_2AF4089E","path":"rooms/rm_cidade/rm_cidade.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -78,6 +79,7 @@
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"sombras_entidades","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_725F90A2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_725F90A2","objectId":{"name":"obj_controlador_sombra_entidade","path":"objects/obj_controlador_sombra_entidade/obj_controlador_sombra_entidade.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":96.0,"y":1051.0,},
+        {"$GMRInstance":"v4","%Name":"inst_2AF4089E","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2AF4089E","objectId":{"name":"o_porta","path":"objects/o_porta/o_porta.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":356.0,"y":784.0,},
       ],"layers":[],"name":"sombras_entidades","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"chao_areia","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"chao_areia","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":86,"SerialiseWidth":48,"TileCompressedData":[
           -727,-2147483648,1,2098,-10,2099,1,2100,-35,-2147483648,2,2098,2348,-10,2222,2,2347,2100,-33,-2147483648,
