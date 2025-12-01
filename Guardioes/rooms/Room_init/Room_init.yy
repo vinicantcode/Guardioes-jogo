@@ -8,8 +8,9 @@
   "instanceCreationOrder":[
     {"name":"inst_A2D38BB","path":"rooms/Room_init/Room_init.yy",},
     {"name":"inst_77D21D7A","path":"rooms/Room_init/Room_init.yy",},
-    {"name":"inst_59E921FD","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_275997","path":"rooms/Room_init/Room_init.yy",},
+    {"name":"inst_1456A935","path":"rooms/Room_init/Room_init.yy",},
+    {"name":"inst_59E921FD","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_74764F0F","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_2423717D","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_6B3C4C60","path":"roomui/RoomUI/RoomUI.yy",},
@@ -22,7 +23,6 @@
     {"name":"inst_74D613CD","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_620D5FCB","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_4DB0FC77","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_1456A935","path":"rooms/Room_init/Room_init.yy",},
     {"name":"inst_715D77CD","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_442B2014","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_4B1F08FE","path":"roomui/RoomUI/RoomUI.yy",},

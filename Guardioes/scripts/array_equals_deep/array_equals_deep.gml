@@ -14,6 +14,5 @@ function array_equals_deep(_items_array1, _items_array2){
 			}
 		}
 	}
-
 	return iguais;
 }
