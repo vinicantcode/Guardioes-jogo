@@ -55,7 +55,3 @@ for(var i = 0; i < array_length(texto); i++){
 draw_set_halign(fa_left);
 draw_set_valign(fa_top);
 draw_set_colour(c_white);
-
-show_debug_message("--COMECO--")
-show_debug_message(objetos);
-show_debug_message(instancias_objetos);

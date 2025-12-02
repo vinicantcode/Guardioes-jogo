@@ -42,7 +42,7 @@ function Receita() : Inventario() constructor{
 		}
 	}
 	
-		receita_restaurar_generico = function(){
+	receita_restaurar_generico = function(){
 		var ingredientes = primeiro_vazio();
 		for(var i  = 0; i < array_length(_receitas); i++){
 			if(array_equals_deep(_receitas[i].requisitos, ingredientes)){

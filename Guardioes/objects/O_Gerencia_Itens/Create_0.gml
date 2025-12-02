@@ -12,7 +12,8 @@ global.lista_item = {
 	pedaco_papel1 : new papel("Pedaco de papel", s_pedaco_papel, "Jogaço", s_back_folha_direita),
 	franca_bandeira_rasgada_direita: new Item("Pedaco de pano azul", spr_franca_bandeira_rasgada_direita),
 	franca_bandeira_rasgada_esquerda: new Item("Pedaco de pano vermelho", spr_franca_bandeira_rasgada_esquerda),
-	franca_bandeira: new Item("bandeira_do_passado", spr_franca_bandeira)
+	franca_bandeira: new Item("Bandeira da Franca", spr_franca_bandeira),
+	chave_vermelha: new Item("Chave Vermelha", spr_chave)
 }
 
 global.mapa_item_objeto = ds_map_create()
@@ -29,16 +30,20 @@ inventario.adicionar_receita("Caixa de madeira",
 	global.lista_item.caixa_de_madeira,
 	S_Caixa
 	);
-inventario.adicionar_receita("Bandeira_franca1",
-	[global.lista_item.franca_bandeira_rasgada_direita,
-	global.lista_item.franca_bandeira_rasgada_esquerda],
-	global.lista_item.franca_bandeira,
-	spr_franca_bandeira
-	)
 	
-inventario.adicionar_receita("Bandeira_franca2",
+inventario.adicionar_receita("Bandeira da Franca",
 	[global.lista_item.franca_bandeira_rasgada_esquerda,
 	global.lista_item.franca_bandeira_rasgada_direita],
 	global.lista_item.franca_bandeira,
 	spr_franca_bandeira
 	)
+
+
+/*
+inventario.adicionar_receita("Bandeira da Franca",
+	[global.lista_item.franca_bandeira_rasgada_direita,
+	global.lista_item.franca_bandeira_rasgada_esquerda],
+	global.lista_item.franca_bandeira,
+	spr_franca_bandeira
+	)
+*/

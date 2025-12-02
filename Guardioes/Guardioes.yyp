@@ -40,7 +40,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.1.210",
+    "IDEVersion":"2024.14.0.207",
   },
   "name":"Guardioes",
   "resources":[
@@ -89,6 +89,7 @@
     {"id":{"name":"obj_botao_pagina","path":"objects/obj_botao_pagina/obj_botao_pagina.yy",},},
     {"id":{"name":"Obj_Botao_Save","path":"objects/Obj_Botao_Save/Obj_Botao_Save.yy",},},
     {"id":{"name":"obj_chave","path":"objects/obj_chave/obj_chave.yy",},},
+    {"id":{"name":"obj_check_inventario","path":"objects/obj_check_inventario/obj_check_inventario.yy",},},
     {"id":{"name":"Obj_config_GB","path":"objects/Obj_config_GB/Obj_config_GB.yy",},},
     {"id":{"name":"obj_controlador_camera","path":"objects/obj_controlador_camera/obj_controlador_camera.yy",},},
     {"id":{"name":"obj_controlador_jornal","path":"objects/obj_controlador_jornal/obj_controlador_jornal.yy",},},

@@ -29,11 +29,8 @@ function Inventario() constructor{
 				iniciou = true;
 			}
 			
-			if(iniciou){
+			if(iniciou and variable_instance_exists(items_inventario[i], "nome")){
 				primeiro_vazio[i] = items_inventario[i];
-				if(!variable_instance_exists(items_inventario[i], "nome") ){
-					break;
-				}
 			}
 		}
 		return primeiro_vazio;

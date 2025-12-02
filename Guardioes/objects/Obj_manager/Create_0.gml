@@ -1,5 +1,5 @@
 if (!instance_exists(O_Player)) {
-    global.player = instance_create_layer(0, 0, "Instances", O_Player);
+    //global.player = instance_create_layer(0, 0, "Instances", O_Player);
 }
 global.pause=false;
 global.current_gain = audio_get_master_gain(0);

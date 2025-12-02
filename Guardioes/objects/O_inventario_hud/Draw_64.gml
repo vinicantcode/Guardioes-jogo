@@ -14,27 +14,4 @@ if(instance_exists(O_Player)){
 	}
 }
 
-if(is_aberto){
-		for(var i = 0; i < array_length(O_Gerencia_Itens.inventario.items_inventario); i++){
-			if(O_Gerencia_Itens.inventario.items_inventario[i] != 0){
-				if(slots[i].is_arrastado){
-					slot_arrastado = slots[i];
-					_pos_items_x = O_mouse.x;
-					_pos_item_y = O_mouse.y;
-				} else{
-					_pos_items_x = slots[i].x;
-					_pos_item_y = slots[i].y
-				}
-				draw_sprite(
-					O_Gerencia_Itens.inventario.items_inventario[i].sprite,
-					0,
-					_pos_items_x,
-					_pos_item_y
-				);
-			}
-		}
-}
-
-
-
 tempo_animacao++;
