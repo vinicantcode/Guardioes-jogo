@@ -1,4 +1,4 @@
 draw_self();
-if( obj != undefined){
-	draw_sprite(x, y, 0, sprite);
+if( sprite != noone){
+	draw_sprite(sprite, 0, x, y);
 }
