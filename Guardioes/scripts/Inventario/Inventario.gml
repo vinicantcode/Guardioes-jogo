@@ -56,18 +56,18 @@ adicionar_item = function (item) {
 
     if (pos <= TAMANHO_MAXIMO_INVENTARIO - 1) {
         items_inventario[pos] = item;
-        return pos; // ✅ retorna o índice onde adicionou o item
+        return pos; // retorna o índice onde adicionou o item
     }
 
     // Se o inventário estiver cheio
     if (array_length(items_inventario) == TAMANHO_MAXIMO_INVENTARIO) {
-        return -1; // ✅ indica falha
+        return -1; // indica falha
     }
 
     // Caso o item seja novo e o inventário ainda tenha espaço
     var indice = encontrar_item(item);
     array_push(items_inventario, item);
-    return array_length(items_inventario) - 1; // ✅ retorna a posição do item novo
+    return array_length(items_inventario) - 1; // retorna a posição do item novo
 }
 
 	

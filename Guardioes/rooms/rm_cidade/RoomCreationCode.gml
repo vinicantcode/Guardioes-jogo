@@ -1,6 +1,9 @@
 //window_set_size(640,360);
 //display_set_gui_size(320,180);
 obj_controlador_camera.objeto_seguido = O_Player;
-surface_resize(application_surface, 320, 180);
+if(instance_exists(obj_controlador_jornal)){
+	obj_controlador_jornal.limpar();
+}
+//surface_resize(application_surface, 320, 180);
 show_debug_message(surface_get_height(application_surface))
 show_debug_message(surface_get_width(application_surface))

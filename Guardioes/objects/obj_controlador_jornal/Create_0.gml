@@ -117,3 +117,14 @@ function atualizar(){
 	is_desenhando_sprite_especial = true;
 	global.paused = true;
 }
+
+limpar = function(){
+	paginas = [];
+	num_paginas = 0;
+	pagina_indice = 0;
+}
+
+ordenar_paginas = function(){
+	array_sort(paginas, sort_paginas);
+}
+

@@ -1,6 +1,5 @@
-
 if(global.pause){
-exit;	
+	exit;	
 }
 script_execute(resetar_movimento);
 
@@ -9,15 +8,15 @@ var _solido_desativavel = instance_position(player_prox_dir.fhmove, player_prox_
 script_execute(receber_entrada);
 calc_movimento();
 player_prox_dir = {
-	fhmove : hmove*1.5 + x,
-	fvmove : vmove*1.5 + y
+	fhmove : hmove*vel_move + x,
+	fvmove : vmove*vel_move + y
 }
 
 
 
 
 if(_solido_desativavel == noone || !_solido_desativavel.ativado){
-	var objetos_colididos = move_and_collide(hmove, vmove, [O_Solido, tile_id]);
+	var objetos_colididos = move_and_collide(round(hmove),round(vmove), [O_Solido, tile_id]);
 	// percorre todos os objetos colididos
 	for (var i = 0; i < array_length(objetos_colididos); i++) {
 	    var inst = objetos_colididos[i];
