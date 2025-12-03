@@ -40,7 +40,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.0.207",
+    "IDEVersion":"2024.14.1.210",
   },
   "name":"Guardioes",
   "resources":[
@@ -217,6 +217,7 @@
     {"id":{"name":"S_Solido","path":"sprites/S_Solido/S_Solido.yy",},},
     {"id":{"name":"S_Solido3","path":"sprites/S_Solido3/S_Solido3.yy",},},
     {"id":{"name":"spr_Aumentar","path":"sprites/spr_Aumentar/spr_Aumentar.yy",},},
+    {"id":{"name":"spr_bolha_dialogo","path":"sprites/spr_bolha_dialogo/spr_bolha_dialogo.yy",},},
     {"id":{"name":"Spr_Botao_Carrega","path":"sprites/Spr_Botao_Carrega/Spr_Botao_Carrega.yy",},},
     {"id":{"name":"spr_botao_pagina_anterior","path":"sprites/spr_botao_pagina_anterior/spr_botao_pagina_anterior.yy",},},
     {"id":{"name":"spr_botao_pagina_avancar","path":"sprites/spr_botao_pagina_avancar/spr_botao_pagina_avancar.yy",},},

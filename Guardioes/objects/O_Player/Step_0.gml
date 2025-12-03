@@ -47,26 +47,26 @@ if (keyboard_check(ord("D")) or keyboard_check(ord("A")) or keyboard_check(ord("
 
 // --- Animação de passos (usando WASD) ---
 
-if (keyboard_check(ord("W"))) {
+if (cima > 0) {
     sprite_index = s_player_walk_cima;
     image_speed = 0.25; // velocidade da animação
 }
-else if (keyboard_check(ord("S"))) {
+else if (baixo > 0) {
     sprite_index = s_player_walk_baixo;
     image_speed = 0.25;
 }
-else if (keyboard_check(ord("A"))) {
+else if (esquerda > 0) {
     sprite_index = s_player_walk_esquerda;
     image_speed = 0.25;
 }
-else if (keyboard_check(ord("D"))) {
+else if (direita > 0) {
     sprite_index = s_player_walk_direita;
     image_speed = 0.25;
 }
 else {
     // Parado — volta pro primeiro frame e pausa
     image_speed = 0;
-    image_index = 0;
+    image_index = -1;
 }
 
 // Ajusta o tamanho do personagem

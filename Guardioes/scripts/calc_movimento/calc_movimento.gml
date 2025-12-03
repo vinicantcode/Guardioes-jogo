@@ -18,7 +18,7 @@ function calc_movimento()
 
 	if((hmove != 0) or (vmove != 0)){
 	var _dire = point_direction(0, 0, hmove, vmove);
-	
+		
 		hmove = lengthdir_x(vel_move, _dire);
 	
 		vmove = lengthdir_y(vel_move_y, _dire);

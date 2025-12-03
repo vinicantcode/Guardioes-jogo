@@ -5,6 +5,7 @@ camada_tileset = layer_get_id("tile_limite");
 tile_id = layer_tilemap_get_id(camada_tileset);
 pontos_restauracao = 4;
 vel_move = 2;
+//vel_max = 2;
 cima = 0;
 baixo = 0;
 esquerda = 0;
