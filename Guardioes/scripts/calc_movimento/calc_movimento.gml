@@ -21,9 +21,14 @@ function calc_movimento()
 	}
 
 	if((hmove_final != 0) or (vmove_final != 0)){
-		var _dire = point_direction(0, 0, hmove_final, vmove_final);
-		hmove_final = lengthdir_x(vel_move, _dire);
-		vmove_final = lengthdir_y(vel_move_y, _dire);
+		if((hmove_final != 0) and (vmove_final != 0)){
+			hmove_final = hmove_final*vel_move;
+			vmove_final = vmove_final*vel_move;
+		} else{
+			var _dire = point_direction(0, 0, hmove_final, vmove_final);
+			hmove_final = lengthdir_x(vel_move, _dire);
+			vmove_final = lengthdir_y(vel_move_y, _dire);
+		}
 	}
 	hmove = lerp(hmove, hmove_final, 0.25);
 	vmove = lerp(vmove, vmove_final, 0.25);

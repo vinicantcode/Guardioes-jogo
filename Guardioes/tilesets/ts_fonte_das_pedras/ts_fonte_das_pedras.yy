@@ -3,6 +3,7 @@
   "%Name":"ts_fonte_das_pedras",
   "autoTileSets":[
     {"$GMAutoTileSet":"","%Name":"autotile_1","closed_edge":false,"name":"autotile_1","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[97,98,99,100,101,102,103,104,129,130,131,132,133,134,135,136,],},
+    {"$GMAutoTileSet":"","%Name":"autotile_2","closed_edge":false,"name":"autotile_2","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[105,106,107,108,109,110,111,112,137,138,139,140,141,142,143,144,],},
   ],
   "macroPageTiles":{
     "SerialiseHeight":9,
