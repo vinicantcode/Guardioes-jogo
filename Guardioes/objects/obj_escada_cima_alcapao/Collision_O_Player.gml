@@ -1,1 +1,1 @@
-room_goto(rm_fonte_labirinto);
+transition_start(rm_fonte_labirinto, sqc_transition_fade_out, sqc_transition_fade_in);

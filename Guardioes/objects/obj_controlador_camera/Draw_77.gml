@@ -13,5 +13,9 @@ draw_surface_ext(
 	0,
 	c_white,
 	1
-)
+);
+
+
+
 gpu_set_blendenable(true);
+
