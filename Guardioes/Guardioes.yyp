@@ -40,7 +40,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.1.210",
+    "IDEVersion":"2024.14.0.207",
   },
   "name":"Guardioes",
   "resources":[
@@ -162,6 +162,9 @@
     {"id":{"name":"slots_destruir","path":"scripts/slots_destruir/slots_destruir.yy",},},
     {"id":{"name":"slots_existem","path":"scripts/slots_existem/slots_existem.yy",},},
     {"id":{"name":"sort_paginas","path":"scripts/sort_paginas/sort_paginas.yy",},},
+    {"id":{"name":"transitions","path":"scripts/transitions/transitions.yy",},},
+    {"id":{"name":"sqc_transition_fade_in","path":"sequences/sqc_transition_fade_in/sqc_transition_fade_in.yy",},},
+    {"id":{"name":"sqc_transition_fade_out","path":"sequences/sqc_transition_fade_out/sqc_transition_fade_out.yy",},},
     {"id":{"name":"sh_lay","path":"shaders/sh_lay/sh_lay.yy",},},
     {"id":{"name":"Passos_teste1","path":"sounds/Passos_teste1/Passos_teste1.yy",},},
     {"id":{"name":"sfx_teste","path":"sounds/sfx_teste/sfx_teste.yy",},},
@@ -257,6 +260,7 @@
     {"id":{"name":"spr_npc_rua1","path":"sprites/spr_npc_rua1/spr_npc_rua1.yy",},},
     {"id":{"name":"spr_painel_default","path":"sprites/spr_painel_default/spr_painel_default.yy",},},
     {"id":{"name":"spr_pedaco_azulejo1","path":"sprites/spr_pedaco_azulejo1/spr_pedaco_azulejo1.yy",},},
+    {"id":{"name":"spr_pixel","path":"sprites/spr_pixel/spr_pixel.yy",},},
     {"id":{"name":"spr_placa","path":"sprites/spr_placa/spr_placa.yy",},},
     {"id":{"name":"spr_polvora","path":"sprites/spr_polvora/spr_polvora.yy",},},
     {"id":{"name":"spr_projeteis","path":"sprites/spr_projeteis/spr_projeteis.yy",},},

@@ -1,1 +1,1 @@
-room_goto(room_proximo);
+transition_start(room_proximo, sqc_transition_fade_out, sqc_transition_fade_in);
