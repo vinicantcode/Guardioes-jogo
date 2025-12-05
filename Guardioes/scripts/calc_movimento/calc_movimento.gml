@@ -30,6 +30,6 @@ function calc_movimento()
 			vmove_final = lengthdir_y(vel_move_y, _dire);
 		}
 	}
-	hmove = lerp(hmove, hmove_final, 0.25);
-	vmove = lerp(vmove, vmove_final, 0.25);
+	hmove = lerp(hmove, hmove_final, 0.2);
+	vmove = lerp(vmove, vmove_final, 0.2);
 }

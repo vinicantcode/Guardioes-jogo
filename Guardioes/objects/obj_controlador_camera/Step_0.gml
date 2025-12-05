@@ -17,4 +17,4 @@ if(objeto_seguido != noone){
 	camera_y = floor(clamp(camera_y, 0, room_height - camera_h));
 }
 
-camera_set_view_pos(camera,  floor(camera_x), floor(camera_y));
+camera_set_view_pos(camera,  round(camera_x), round(camera_y));
