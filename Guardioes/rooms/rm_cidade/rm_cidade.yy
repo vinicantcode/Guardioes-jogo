@@ -10,11 +10,19 @@
     {"name":"inst_3488266B","path":"rooms/rm_cidade/rm_cidade.yy",},
     {"name":"inst_40D77632","path":"rooms/rm_cidade/rm_cidade.yy",},
     {"name":"inst_178CEEC1","path":"rooms/rm_cidade/rm_cidade.yy",},
+    {"name":"inst_43F59FF0","path":"rooms/rm_cidade/rm_cidade.yy",},
+    {"name":"inst_7AFBA494","path":"rooms/rm_cidade/rm_cidade.yy",},
+    {"name":"inst_590B7D04","path":"rooms/rm_cidade/rm_cidade.yy",},
+    {"name":"inst_4FC7A9DB","path":"rooms/rm_cidade/rm_cidade.yy",},
   ],
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"controladores","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_178CEEC1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_178CEEC1","objectId":{"name":"obj_controlador_camera","path":"objects/obj_controlador_camera/obj_controlador_camera.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":96.0,"y":1120.0,},
+        {"$GMRInstance":"v4","%Name":"inst_43F59FF0","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_43F59FF0","objectId":{"name":"Obj_porta","path":"objects/Obj_porta/Obj_porta.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":96.0,"y":1216.0,},
+        {"$GMRInstance":"v4","%Name":"inst_7AFBA494","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7AFBA494","objectId":{"name":"Obj_BarrilMadeira","path":"objects/Obj_BarrilMadeira/Obj_BarrilMadeira.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":224.0,"y":1184.0,},
+        {"$GMRInstance":"v4","%Name":"inst_590B7D04","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_590B7D04","objectId":{"name":"o_pedaco_caixa","path":"objects/o_pedaco_caixa/o_pedaco_caixa.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":192.0,"y":1184.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4FC7A9DB","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4FC7A9DB","objectId":{"name":"o_pedaco_caixa","path":"objects/o_pedaco_caixa/o_pedaco_caixa.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":160.0,"y":1152.0,},
       ],"layers":[],"name":"controladores","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"misc","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"misc","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":86,"SerialiseWidth":48,"TileCompressedData":[
           -1249,-2147483648,-2,131,1,254,-9,-2147483648,2,8,131,-34,-2147483648,-2,131,3,254,-2147483648,14,-6,

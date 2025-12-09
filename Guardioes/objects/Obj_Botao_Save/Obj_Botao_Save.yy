@@ -31,10 +31,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"spr_Botao_Save",
-    "path":"sprites/spr_Botao_Save/spr_Botao_Save.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

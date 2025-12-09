@@ -1,0 +1,1 @@
+Material=global.lista_item.Tecido;

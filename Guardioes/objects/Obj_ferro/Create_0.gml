@@ -1,0 +1,1 @@
+item=global.lista_item.Ferro;

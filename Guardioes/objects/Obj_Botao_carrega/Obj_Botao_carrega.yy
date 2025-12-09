@@ -31,10 +31,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"Spr_Botao_Carrega",
-    "path":"sprites/Spr_Botao_Carrega/Spr_Botao_Carrega.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

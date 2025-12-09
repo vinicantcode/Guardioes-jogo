@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"TileSolido",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"TileSolido",
+  "parent":{
+    "name":"items_objetos",
+    "path":"folders/Objects/items_objetos.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

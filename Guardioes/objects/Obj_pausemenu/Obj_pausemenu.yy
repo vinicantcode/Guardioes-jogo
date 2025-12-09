@@ -15,7 +15,7 @@
     "path":"folders/Objects/items_objetos.yy",
   },
   "parentObjectId":null,
-  "persistent":false,
+  "persistent":true,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
   "physicsFriction":0.2,
@@ -34,10 +34,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"botao_pause",
-    "path":"sprites/botao_pause/botao_pause.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

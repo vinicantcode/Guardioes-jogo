@@ -1,0 +1,1 @@
+draw_sprite(b,image_index,x,y);

@@ -1,11 +1,16 @@
-/*
-show_debug_message(other.cima);
-show_debug_message(other.baixo);
-show_debug_message(other.esquerda);
-show_debug_message(other.direita);
-*/
-script_execute(calc_movimento);
+event_inherited();
 
-var colisores = move_and_collide(hmove, vmove, [O_Solido, tile_id]);
+if (TileSolido(x, y)) {
 
-script_execute(resetar_movimento);
+    var p = instance_nearest(x, y, O_Player);
+
+    if (instance_exists(p)) {
+        // faz o player continuar carregando
+        global.carregado = true;
+
+        // NÃO altera o obj_close do player!
+        // Ele continua com o mesmo obj_tipo_carregado, sprcl e imgcl
+    }
+
+    instance_destroy();
+}
