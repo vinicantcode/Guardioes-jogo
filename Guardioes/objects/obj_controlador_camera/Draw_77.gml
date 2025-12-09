@@ -6,8 +6,8 @@ var frac_y = frac(camera_y);
 frac_y = floor(frac_y * 1000) / 1000;
 draw_surface_ext(
 	application_surface,
-	0 - (frac_x*_scale),
-	0 - (frac_y*_scale),
+	-(frac_x*_scale),
+	-(frac_y*_scale),
 	_scale,
 	_scale,
 	0,

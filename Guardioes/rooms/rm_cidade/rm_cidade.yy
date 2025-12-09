@@ -18,7 +18,7 @@
     {"$GMRInstanceLayer":"","%Name":"controladores","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_178CEEC1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_178CEEC1","objectId":{"name":"obj_controlador_camera","path":"objects/obj_controlador_camera/obj_controlador_camera.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":96.0,"y":1120.0,},
       ],"layers":[],"name":"controladores","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRTileLayer":"","%Name":"misc","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"misc","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":86,"SerialiseWidth":48,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"misc","depth":100,"effectEnabled":true,"effectType":"none","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"misc","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":86,"SerialiseWidth":48,"TileCompressedData":[
           -1249,-2147483648,-2,131,1,254,-9,-2147483648,2,8,131,-34,-2147483648,-2,131,3,254,-2147483648,14,-6,
           -2147483648,3,14,8,131,-34,-2147483648,-2,131,3,254,-2147483648,137,-6,-2147483648,3,137,8,131,-35,-2147483648,
           -2,131,2,254,260,-6,-2147483648,3,260,8,131,-35,-2147483648,-2,131,1,254,-8,-2147483648,2,8,131,-23,
@@ -61,14 +61,16 @@
           131,-9,-2147483648,-2,131,2,254,14,-6,-2147483648,2,137,0,-3,-2147483648,3,261,262,2215,-4,-2147483648,
           3,2215,261,262,-4,-2147483648,1,137,-7,-2147483648,2,129,131,-9,-2147483648,-2,131,2,254,137,-6,-2147483648,
           1,260,-4,-2147483648,2,384,385,-6,-2147483648,2,384,385,-4,-2147483648,1,260,-6,-2147483648,3,14,129,
-          131,-9,-2147483648,-2,131,2,254,260,-32,-2147483648,3,137,129,131,-9,-2147483648,-2,131,1,254,-33,-2147483648,
-          3,260,129,131,-9,-2147483648,-2,131,1,254,-34,-2147483648,2,129,131,-9,-2147483648,-2,131,1,254,-34,
-          -2147483648,2,129,131,-9,-2147483648,-2,131,2,254,14,-8,-2147483648,1,14,-8,-2147483648,1,14,-8,-2147483648,
-          1,14,-5,-2147483648,3,14,129,131,-9,-2147483648,-2,131,2,254,137,-8,-2147483648,1,137,-8,-2147483648,
-          1,137,-8,-2147483648,1,137,-5,-2147483648,3,137,129,131,-9,-2147483648,-2,131,2,254,260,-8,-2147483648,
-          1,260,-8,-2147483648,1,260,-8,-2147483648,1,260,-5,-2147483648,3,260,129,131,-9,-2147483648,-2,131,1,
-          254,-34,-2147483648,2,129,131,-9,-2147483648,-2,131,-36,7,1,130,-9,-2147483648,1,131,-38,130,-10,-2147483648,
-          -38,252,-10,-2147483648,-38,9,-55,-2147483648,
+          131,-9,-2147483648,-2,131,2,254,260,-19,-2147483648,-2,0,-11,-2147483648,3,137,129,131,-9,-2147483648,
+          -2,131,1,254,-9,-2147483648,-14,0,-10,-2147483648,3,260,129,131,-9,-2147483648,-2,131,1,254,-10,-2147483648,
+          3,0,-2147483648,3075,-9,0,-12,-2147483648,2,129,131,-9,-2147483648,-2,131,1,254,-10,-2147483648,-2,0,
+          5,-2147483648,3075,3075,-2147483648,-2147483648,-3,0,-14,-2147483648,2,129,131,-9,-2147483648,-2,131,
+          2,254,14,-8,-2147483648,2,14,-2147483648,-4,0,4,-2147483648,0,0,14,-8,-2147483648,1,14,-5,-2147483648,
+          3,14,129,131,-9,-2147483648,-2,131,2,254,137,-8,-2147483648,1,137,-8,-2147483648,1,137,-8,-2147483648,
+          1,137,-5,-2147483648,3,137,129,131,-9,-2147483648,-2,131,2,254,260,-8,-2147483648,1,260,-8,-2147483648,
+          1,260,-8,-2147483648,1,260,-5,-2147483648,3,260,129,131,-9,-2147483648,-2,131,1,254,-34,-2147483648,
+          2,129,131,-9,-2147483648,-2,131,-36,7,1,130,-9,-2147483648,1,131,-38,130,-10,-2147483648,-38,252,-10,
+          -2147483648,-38,9,-55,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_cidade","path":"tilesets/ts_cidade/ts_cidade.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":200,"effectEnabled":true,"effectType":null,"gridX":16,"gridY":20,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_3488266B","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3488266B","objectId":{"name":"o_porta","path":"objects/o_porta/o_porta.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0625,"scaleY":1.35,"x":352.5,"y":1139.0,},

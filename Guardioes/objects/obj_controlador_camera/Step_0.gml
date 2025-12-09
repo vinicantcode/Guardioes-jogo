@@ -9,7 +9,7 @@ if(window_h != window_get_height() or window_w != window_get_width() or window_g
 	//camera_set_view_size(camera,window_w, window_h)
 }
 
-if(objeto_seguido != noone){
+if(instance_exists(objeto_seguido) and objeto_seguido != noone){
 	camera_y = lerp(camera_y, objeto_seguido.y-camera_h/2, 0.05)
 	camera_x = lerp(camera_x, objeto_seguido.x- camera_w/2, 0.05);
 	//+ lengthdir_x(look, O_Player.direction)
@@ -17,4 +17,4 @@ if(objeto_seguido != noone){
 	camera_y = floor(clamp(camera_y, 0, room_height - camera_h));
 }
 
-camera_set_view_pos(camera,  round(camera_x), round(camera_y));
+camera_set_view_pos(camera,  camera_x, camera_y);

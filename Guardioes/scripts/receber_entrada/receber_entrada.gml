@@ -20,5 +20,8 @@ function receber_entrada() {
 		if (is_baixo){
 			baixo = 1;
 		}
+		is_andando = true;
+	} else{
+		is_andando = false;
 	}
 }

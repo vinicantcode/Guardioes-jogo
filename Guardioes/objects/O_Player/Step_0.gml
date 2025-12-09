@@ -16,7 +16,7 @@ player_prox_dir = {
 
 
 if(_solido_desativavel == noone || !_solido_desativavel.ativado){
-	var objetos_colididos = move_and_collide(round(hmove), round(vmove), [O_Solido, tile_id]);
+	var objetos_colididos = move_and_collide(hmove, vmove, [O_Solido, tile_id]);
 	// percorre todos os objetos colididos
 	for (var i = 0; i < array_length(objetos_colididos); i++) {
 	    var inst = objetos_colididos[i];

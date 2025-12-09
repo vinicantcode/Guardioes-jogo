@@ -5,7 +5,7 @@ function calc_movimento()
 	
 	hmove_final = direita - esquerda;
 	
-	if(hmove != 0){
+	if(sign(hmove_final) != 0){
 		ultima_direcao_horizontal = sign(hmove_final);
 	}
 	
@@ -21,15 +21,15 @@ function calc_movimento()
 	}
 
 	if((hmove_final != 0) or (vmove_final != 0)){
-		if((hmove_final != 0) and (vmove_final != 0)){
-			hmove_final = hmove_final*vel_move;
-			vmove_final = vmove_final*vel_move;
-		} else{
+		//if((hmove_final != 0) and (vmove_final != 0)){
+		//	hmove_final = hmove_final*vel_move;
+		//	vmove_final = vmove_final*vel_move;
+		//} else{
 			var _dire = point_direction(0, 0, hmove_final, vmove_final);
 			hmove_final = lengthdir_x(vel_move, _dire);
 			vmove_final = lengthdir_y(vel_move_y, _dire);
-		}
+		//}
 	}
-	hmove = lerp(hmove, hmove_final, 0.2);
-	vmove = lerp(vmove, vmove_final, 0.2);
+	hmove = lerp(hmove, hmove_final, 0.15);
+	vmove = lerp(vmove, vmove_final, 0.15);
 }

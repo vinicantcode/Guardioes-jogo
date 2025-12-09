@@ -91,17 +91,19 @@ adicionar_item = function (item) {
 	
 	//retira uma array de itens em ua lapada só
 	retirar_item_array = function(_array_items_retirados){
+		if(!is_array(_array_items_retirados)){
+		 _array_items_retirados = [_array_items_retirados];
+		}
+		var indice = 0;
 		var iniciou = false;
 		for(var i = 0; i < array_length(items_inventario); i++){
-			if(variable_instance_exists(items_inventario[i], "nome")){
-				iniciou = true;
+			if(variable_instance_exists(items_inventario[i], "nome") and items_inventario[i].nome == _array_items_retirados[indice].nome){
+				items_inventario[i] = 0;
+				indice++;
 			}
 			
-			if(iniciou){
-				if(!variable_instance_exists(items_inventario[i], "nome") ){
-					break;
-				}
-				items_inventario[i] = 0;
+			if(indice == array_length(_array_items_retirados)){
+				break;
 			}
 		}
 	}

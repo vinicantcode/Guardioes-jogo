@@ -43,11 +43,19 @@ function Receita() : Inventario() constructor{
 	}
 	
 	receita_restaurar_generico = function(){
-		var ingredientes = primeiro_vazio();
+		var ingredientes = 0;
+		var requisitos = 0;
 		for(var i  = 0; i < array_length(_receitas); i++){
-			if(array_equals_deep(_receitas[i].requisitos, ingredientes)){
-				retirar_item_array(ingredientes);
-				adicionar_item(_receitas[i].produto);
+			for(var j = 0; j < array_length(items_inventario); j++){
+				requisitos = _receitas[i].requisitos;
+				ingredientes = array_get_subarray(j, array_length(requisitos)+j, items_inventario);
+				if(ingredientes == -1){
+					break;
+				}
+				if(array_equals_deep(requisitos, ingredientes)){
+					retirar_item_array(ingredientes);
+					adicionar_item(_receitas[i].produto);
+				}
 			}
 		}
 	}
