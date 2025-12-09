@@ -18,7 +18,13 @@ global.lista_item = {
 	cascalho: new Item("Cascalho", spr_cascalho),
 	santinho: new Item("Santinha de Nossa Senhora da vitória", spr_santinha_nossa_senhora),
 	polvora: new Item("Pólvora", spr_polvora),
-	projeteis: new Item("Projéteis", spr_projeteis)
+	projeteis: new Item("Projéteis", spr_projeteis),
+	mastro_vela: new Item("Mastro com vela",Sprite97),
+	Tecido: new Item("Tecido",Sprite104),
+	Ferro: new Item("Ferro", Sprite105),
+	Canhao: new Item("Canhao",Sprite101),
+	Remo: new Item("Remo", Sprite102),
+	Bandeira: new Item("Bandeira", Sprite99)
 }
 
 global.mapa_item_objeto = ds_map_create()

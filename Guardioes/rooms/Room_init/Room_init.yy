@@ -27,6 +27,10 @@
     {"name":"inst_3C41CD94","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_63A77436","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_2AED35F3","path":"rooms/Room_init/Room_init.yy",},
+    {"name":"inst_61A077CD","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_19555202","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_B451B07","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_4F0F421F","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[
