@@ -1,4 +1,3 @@
-
 if (global.pause){
 	exit;
 }
@@ -6,7 +5,7 @@ if((instance_find(Obj_Barco,0)==noone and room==Barco))instance_destroy();
 
 
 script_execute(resetar_movimento);
-var _solido_desativavel = instance_position(player_prox_dir.fhmove, player_prox_dir.fvmove,obj_solido_desativavel);
+var _solido_desativavel = instance_position(player_prox_dir.fhmove, player_prox_dir.fvmove, obj_solido_desativavel);
 if(room==Barco){
 script_execute(receber_entrada, Barco);
 }else{
@@ -15,8 +14,8 @@ script_execute(receber_entrada, Barco);
 }
 calc_movimento();
 player_prox_dir = {
-	fhmove : hmove*1.5 + x,
-	fvmove : vmove*1.5 + y
+	fhmove : hmove*vel_move + x,
+	fvmove : vmove*vel_move + y
 }
 
 
@@ -54,26 +53,26 @@ if (keyboard_check(ord("D")) or keyboard_check(ord("A")) or keyboard_check(ord("
 }
 
 if(room!=Barco){ 
-if (keyboard_check(ord("W"))) {
-    sprite_index = s_player_walk_cima;
-    image_speed = 0.25;
-}
-else if (keyboard_check(ord("S"))) {
-    sprite_index = s_player_walk_baixo;
-    image_speed = 0.25;
-}
-else if (keyboard_check(ord("A"))) {
-    sprite_index = s_player_walk_esquerda;
-    image_speed = 0.25;
-}
-else if (keyboard_check(ord("D"))) {
-    sprite_index = s_player_walk_direita;
-    image_speed = 0.25;
-}
-else {
-    image_speed = 0;
-    image_index = 0;
-}
+    if (cima > 0) {
+        sprite_index = s_player_walk_cima;
+        image_speed = 0.25;
+    }
+    else if (baixo > 0) {
+        sprite_index = s_player_walk_baixo;
+        image_speed = 0.25;
+    }
+    else if (esquerda > 0) {
+        sprite_index = s_player_walk_esquerda;
+        image_speed = 0.25;
+    }
+    else if (direita > 0) {
+        sprite_index = s_player_walk_direita;
+        image_speed = 0.25;
+    }
+    else {
+        image_speed = 0;
+        image_index = -1;
+    }
 }
 // Ajusta o tamanho do personagem
 image_xscale = 0.5; // diminui largura (0.5 = metade)

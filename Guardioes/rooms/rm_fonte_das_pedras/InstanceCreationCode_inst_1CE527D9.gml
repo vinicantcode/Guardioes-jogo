@@ -1,0 +1,1 @@
+obj_linkado = o_parede_quebravel_botao;

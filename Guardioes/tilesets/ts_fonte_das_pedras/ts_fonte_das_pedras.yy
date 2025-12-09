@@ -1,0 +1,42 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"ts_fonte_das_pedras",
+  "autoTileSets":[
+    {"$GMAutoTileSet":"","%Name":"autotile_1","closed_edge":false,"name":"autotile_1","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[97,98,99,100,101,102,103,104,129,130,131,132,133,134,135,136,],},
+    {"$GMAutoTileSet":"","%Name":"autotile_2","closed_edge":false,"name":"autotile_2","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[105,106,107,108,109,110,111,112,137,138,139,140,141,142,143,144,],},
+  ],
+  "macroPageTiles":{
+    "SerialiseHeight":9,
+    "SerialiseWidth":13,
+    "TileCompressedData":[-75,0,-2,1,-10,0,-2,1,2,0,1,-10,0,-3,1,-9,0,-2,1,-2,0,],
+    "TileDataFormat":1,
+  },
+  "name":"ts_fonte_das_pedras",
+  "out_columns":32,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"Tile Sets",
+    "path":"folders/Tile Sets.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"spr_tileset_fonte_das_pedras",
+    "path":"sprites/spr_tileset_fonte_das_pedras/spr_tileset_fonte_das_pedras.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":16,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":16,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":1024,
+}

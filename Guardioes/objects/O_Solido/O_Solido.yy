@@ -27,7 +27,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"S_Solido",
+    "path":"sprites/S_Solido/S_Solido.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

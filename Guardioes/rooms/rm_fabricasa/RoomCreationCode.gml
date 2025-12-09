@@ -11,5 +11,10 @@
 
 //display_set_gui_size(-1, -1);
 
+show_debug_message("SUPERFICIE	:");
 show_debug_message(surface_get_width(application_surface))
 show_debug_message(surface_get_height(application_surface))
+
+show_debug_message("DISPLAY:");
+show_debug_message(display_get_gui_width())
+show_debug_message(display_get_gui_height())

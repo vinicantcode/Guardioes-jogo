@@ -1,39 +1,20 @@
-// Atualiza tamanho do visor se estiver na sala Barco
-if (room == Barco)
-{
-    var cam = camera;
-
-    var room_h = room_height;
-    var cam_w = camera_get_view_width(cam);
-
-    // garante que o visor permanece igual à sala
-    camera_set_view_size(cam, cam_w, room_h);
+//camera_x = lerp(camera_x, O_Player.x, 0.1);
+if(window_h != window_get_height() or window_w != window_get_width() or window_get_fullscreen()){
+	window_w = window_get_width();
+	window_h = window_get_height();
+	surface_resize(application_surface, camera_w+1, camera_h+1);
+	O_inventario_hud.gui_w = camera_get_view_width(camera);
+	O_inventario_hud.gui_h = camera_get_view_height(camera);
+	//surface_resize(application_surface, window_w, window_h);
+	//camera_set_view_size(camera,window_w, window_h)
 }
 
-// Atualiza posição atual da câmera
-camera_x = camera_get_view_x(camera);
-camera_y = camera_get_view_y(camera);
-camera_w = camera_get_view_width(camera);
-camera_h = camera_get_view_height(camera);
-
-/// ---- CÂMERA SEGUINDO PLAYER ----
-/// Substitua PLAYER pelo nome do objeto do player
-
-if (instance_exists(O_Player))
-{
-    // Calcula posição desejada
-    var alvo_x = O_Player.x - camera_w * 0.5;
-    var alvo_y = O_Player.y - camera_h * 0.5;
-
-    // Suavização (lerp)
-    camera_x = lerp(camera_x, alvo_x, 0.05);
-    camera_y = lerp(camera_y, alvo_y, 0.05);
-
-    // Impede câmera de sair da sala
-    camera_x = clamp(camera_x, 0, room_width  - camera_w);
-    camera_y = clamp(camera_y, 0, room_height - camera_h);
-
-    // Aplica posição final
-    camera_set_view_pos(camera, camera_x, camera_y);
+if(instance_exists(objeto_seguido) and objeto_seguido != noone){
+	camera_y = lerp(camera_y, objeto_seguido.y-camera_h/2, 0.05)
+	camera_x = lerp(camera_x, objeto_seguido.x- camera_w/2, 0.05);
+	//+ lengthdir_x(look, O_Player.direction)
+	camera_x = floor(clamp(camera_x, 0, room_width  - camera_w));
+	camera_y = floor(clamp(camera_y, 0, room_height - camera_h));
 }
 
+camera_set_view_pos(camera,  camera_x, camera_y);

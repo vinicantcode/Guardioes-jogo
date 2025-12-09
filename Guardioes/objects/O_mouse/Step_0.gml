@@ -1,5 +1,5 @@
-x = device_mouse_x_to_gui(0);
-y = device_mouse_y_to_gui(0);
+x = window_mouse_get_x() / window_get_width() * display_get_gui_width();
+y = window_mouse_get_y() / window_get_height() * display_get_gui_height();
 
 
 if(mouse_check_button_pressed(mb_left)){

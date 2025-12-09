@@ -11,8 +11,8 @@ if (is_aberto and !is_transicao and !draw_sprite_especial_flag){
 		gui_h - gui_y, 
 		camada_de_instancia,
 		o_inventario
-
 	);
+	show_debug_message(gui_y);
 	
 	slots = slots_criar(
 		S_Slot_Inventario,
