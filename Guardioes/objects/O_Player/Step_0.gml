@@ -1,3 +1,4 @@
+
 if (global.pause){
 	exit;
 }
@@ -9,7 +10,6 @@ var _solido_desativavel = instance_position(player_prox_dir.fhmove, player_prox_
 if(room==Barco){
 script_execute(receber_entrada, Barco);
 }else{
-	
 	script_execute(receber_entrada, rm_cidade);
 }
 calc_movimento();
@@ -17,11 +17,6 @@ player_prox_dir = {
 	fhmove : hmove*vel_move + x,
 	fvmove : vmove*vel_move + y
 }
-
-
-
-
-
 
 
 

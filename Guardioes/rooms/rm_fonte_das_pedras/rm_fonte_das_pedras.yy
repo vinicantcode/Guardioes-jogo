@@ -45,7 +45,7 @@
   "isDnd":false,
   "layers":[
     {"$GMREffectLayer":"","%Name":"filtro_ensolarado","depth":0,"effectEnabled":true,"effectType":"_filter_tintfilter","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"filtro_ensolarado","properties":[
-        {"name":"g_TintCol","type":1,"value":"#FFC6F8EC",},
+        {"name":"g_TintCol","type":1,"value":"#FFCCFAFF",},
       ],"resourceType":"GMREffectLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"npcs","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[],"layers":[],"name":"npcs","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"misc","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"misc","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":58,"SerialiseWidth":58,"TileCompressedData":[-2146,0,-1218,-2147483648,],"TileDataFormat":1,},"tilesetId":{"name":"ts_cidade","path":"tilesets/ts_cidade/ts_cidade.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
