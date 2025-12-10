@@ -9,3 +9,5 @@ if layer_exists(camada_id){
 	layer_script_begin(lay_id, layer_set_alpha);
 	layer_script_end(lay_id, layer_reset_alpha);
 }
+
+alarm[0] = 4;
