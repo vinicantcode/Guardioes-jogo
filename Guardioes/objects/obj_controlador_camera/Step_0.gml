@@ -18,3 +18,8 @@ if(instance_exists(objeto_seguido) and objeto_seguido != noone){
 }
 
 camera_set_view_pos(camera,  camera_x, camera_y);
+
+camera_bboxleft = -camera_w/2;
+camera_bboxtop = -camera_h/2;
+camera_bboxright = camera_w/2;
+camera_bboxbottom = camera_h/2;
