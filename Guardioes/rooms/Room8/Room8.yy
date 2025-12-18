@@ -20,10 +20,9 @@
   "isDnd":false,
   "layers":[
     {"$GMRTileLayer":"","%Name":"tile_limite","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"tile_limite","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":40,"SerialiseWidth":40,"TileCompressedData":[
-          -63,-2147483648,4,253,-2147483648,-2147483648,253,-36,-2147483648,4,253,-2147483648,-2147483648,253,
-          -36,-2147483648,4,253,-2147483648,-2147483648,253,-36,-2147483648,4,253,-2147483648,-2147483648,253,
-          -36,-2147483648,4,253,-2147483648,-2147483648,253,-36,-2147483648,4,253,-2147483648,-2147483648,253,
-          -36,-2147483648,-4,253,-219,-2147483648,1,253,-1073,-2147483648,
+          -63,-2147483648,-4,0,-35,-2147483648,-2,0,-2,-2147483648,1,0,-35,-2147483648,-2,0,-2,-2147483648,1,0,
+          -35,-2147483648,-2,0,-2,-2147483648,1,0,-35,-2147483648,-2,0,-2,-2147483648,1,0,-35,-2147483648,-2,0,
+          -2,-2147483648,1,0,-35,-2147483648,-5,0,-39,-2147483648,1,0,-179,-2147483648,1,253,-1073,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_cidade","path":"tilesets/ts_cidade/ts_cidade.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_71C17C1A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_71C17C1A","objectId":{"name":"O_Player","path":"objects/O_Player/O_Player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":160.0,"y":162.0,},

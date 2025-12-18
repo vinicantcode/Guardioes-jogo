@@ -2,7 +2,7 @@
   "$GMProject":"v1",
   "%Name":"Guardioes",
   "AudioGroups":[
-    {"$GMAudioGroup":"","%Name":"audiogroup_default","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
   ],
   "configs":{
     "children":[],
@@ -207,6 +207,7 @@
     {"id":{"name":"Tela_Derrota","path":"objects/Tela_Derrota/Tela_Derrota.yy",},},
     {"id":{"name":"andar","path":"particles/andar/andar.yy",},},
     {"id":{"name":"Barco","path":"rooms/Barco/Barco.yy",},},
+    {"id":{"name":"rm_barco_interior","path":"rooms/rm_barco_interior/rm_barco_interior.yy",},},
     {"id":{"name":"rm_cidade","path":"rooms/rm_cidade/rm_cidade.yy",},},
     {"id":{"name":"rm_fabricasa","path":"rooms/rm_fabricasa/rm_fabricasa.yy",},},
     {"id":{"name":"rm_fonte_das_pedras","path":"rooms/rm_fonte_das_pedras/rm_fonte_das_pedras.yy",},},
@@ -562,7 +563,9 @@
     {"id":{"name":"spr_tear_vermelho","path":"sprites/spr_tear_vermelho/spr_tear_vermelho.yy",},},
     {"id":{"name":"spr_tela_carrega","path":"sprites/spr_tela_carrega/spr_tela_carrega.yy",},},
     {"id":{"name":"spr_TelaDosave","path":"sprites/spr_TelaDosave/spr_TelaDosave.yy",},},
+    {"id":{"name":"spr_tileset_barco","path":"sprites/spr_tileset_barco/spr_tileset_barco.yy",},},
     {"id":{"name":"spr_tileset_cidade","path":"sprites/spr_tileset_cidade/spr_tileset_cidade.yy",},},
+    {"id":{"name":"spr_tileset_doca","path":"sprites/spr_tileset_doca/spr_tileset_doca.yy",},},
     {"id":{"name":"spr_tileset_fonte_das_pedras","path":"sprites/spr_tileset_fonte_das_pedras/spr_tileset_fonte_das_pedras.yy",},},
     {"id":{"name":"spr_triangle","path":"sprites/spr_triangle/spr_triangle.yy",},},
     {"id":{"name":"spr_wall","path":"sprites/spr_wall/spr_wall.yy",},},
@@ -592,6 +595,7 @@
     {"id":{"name":"Sprite97","path":"sprites/Sprite97/Sprite97.yy",},},
     {"id":{"name":"Sprite98","path":"sprites/Sprite98/Sprite98.yy",},},
     {"id":{"name":"Sprite99","path":"sprites/Sprite99/Sprite99.yy",},},
+    {"id":{"name":"ts_barco","path":"tilesets/ts_barco/ts_barco.yy",},},
     {"id":{"name":"ts_cidade","path":"tilesets/ts_cidade/ts_cidade.yy",},},
     {"id":{"name":"ts_fonte_das_pedras","path":"tilesets/ts_fonte_das_pedras/ts_fonte_das_pedras.yy",},},
   ],
@@ -609,6 +613,7 @@
     {"roomId":{"name":"rm_fonte_labirinto","path":"rooms/rm_fonte_labirinto/rm_fonte_labirinto.yy",},},
     {"roomId":{"name":"Barco","path":"rooms/Barco/Barco.yy",},},
     {"roomId":{"name":"Room8","path":"rooms/Room8/Room8.yy",},},
+    {"roomId":{"name":"rm_barco_interior","path":"rooms/rm_barco_interior/rm_barco_interior.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
