@@ -1,5 +1,5 @@
 function layer_reset_alpha() {
-    if (event_number == ev_draw) {
+    if (event_number == 0) {
         shader_reset();
     }
 }
