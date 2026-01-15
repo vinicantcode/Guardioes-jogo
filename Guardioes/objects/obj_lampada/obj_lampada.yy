@@ -10,8 +10,8 @@
   "name":"obj_lampada",
   "overriddenProperties":[],
   "parent":{
-    "name":"luz_objetos",
-    "path":"folders/Objects/luz_objetos.yy",
+    "name":"props",
+    "path":"folders/Sounds/Objects/props.yy",
   },
   "parentObjectId":null,
   "persistent":false,

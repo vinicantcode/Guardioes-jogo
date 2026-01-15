@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"persistente",
-    "path":"folders/Objects/controladores/persistente.yy",
+    "path":"folders/Sounds/Objects/controladores/persistente.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -6,9 +6,6 @@ is_desenhando_sprite_especial = false;
 double_click_flag = false;
 
 
-// ===============================
-// FUNÇÃO APARECER
-// ===============================
 function aparecer() {
 
 	if (sprite_especial == -1) exit;

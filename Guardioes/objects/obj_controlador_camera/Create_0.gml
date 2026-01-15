@@ -6,6 +6,9 @@ look = 64;
 camera = view_camera[0];
 
 // Pega posição e tamanho iniciais do visor
+dimensoes = {
+	box_bottom : 2
+}
 camera_x = camera_get_view_x(camera);
 camera_y = camera_get_view_y(camera);
 camera_w = camera_get_view_width(camera)-1;

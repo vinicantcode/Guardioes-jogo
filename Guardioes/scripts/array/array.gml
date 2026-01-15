@@ -17,3 +17,14 @@ function array_get_subarray(_inicio, _fim, _array){
 	
 	return _array_retorno;
 }
+
+function array_check(_array, value){
+	size = array_length(_array);
+	for(var i = 0; i < size; i++){
+		if(array[i] == value){
+			return true;
+		}
+	}
+	
+	return false;
+} 

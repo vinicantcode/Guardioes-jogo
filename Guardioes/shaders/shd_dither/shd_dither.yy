@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_dither",
+  "name":"shd_dither",
+  "parent":{
+    "name":"dither",
+    "path":"folders/Shaders/dither.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

@@ -14,7 +14,7 @@
   ],
   "parent":{
     "name":"Objects",
-    "path":"folders/Objects.yy",
+    "path":"folders/Sounds/Objects.yy",
   },
   "parentObjectId":{
     "name":"obj_interagivel_puzzle",

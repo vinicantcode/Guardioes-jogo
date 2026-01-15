@@ -11,7 +11,7 @@
   ],
   "parent":{
     "name":"menu",
-    "path":"folders/Objects/menu.yy",
+    "path":"folders/Sounds/Objects/menu.yy",
   },
   "parentObjectId":{
     "name":"o_botao_pai",

@@ -26,7 +26,7 @@
   "origin":4,
   "parent":{
     "name":"Objects",
-    "path":"folders/Objects.yy",
+    "path":"folders/Sounds/Objects.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

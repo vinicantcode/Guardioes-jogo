@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_tileset_cidade",
   "bboxMode":0,
-  "bbox_bottom":423,
+  "bbox_bottom":383,
   "bbox_left":0,
   "bbox_right":415,
   "bbox_top":0,

@@ -1,6 +1,8 @@
 draw_self();
-if(point_in_rectangle(O_Player.x, O_Player.y, dialogue_bbox_left, dialogue_bbox_top, dialogue_bbox_right, dialogue_bbox_bottom)){
-	criar_caixa_dialogo(origem_x, origem_y, 80, 80, texto_scribble, padding, typist);
+offset_y = floor(sin((current_time/10000)*offset_y_speed)*offset_y_magnetude);
+if(player_no_raio){
+	draw_sprite_ext(sprite, 0, origem_x, origem_y+offset_y, escala, escala,  0, c_white, 1);
+	texto_scribble.draw(texto_x, texto_y+offset_y, typist);
 	ativado = true;
 } else if(ativado){
 	typist.reset();

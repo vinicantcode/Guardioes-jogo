@@ -12,7 +12,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"items_objetos",
-    "path":"folders/Objects/items_objetos.yy",
+    "path":"folders/Sounds/Objects/items_objetos.yy",
   },
   "parentObjectId":{
     "name":"O_Solido",

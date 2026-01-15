@@ -1,6 +1,8 @@
 // Inherit the parent event
 event_inherited();
 
+
+
 if (global.carregado && sprcl != -1) {
     draw_sprite(sprcl, imgcl, x, y - 25);
 }
@@ -11,3 +13,4 @@ if(is_andando){
 } else{
 	draw_sprite_ext(sprite_index, -1, round(x), round(y), 0.5, 0.5, 0, c_white, 1);
 }
+

@@ -48,3 +48,4 @@ perto = false;
 sprcl = -1;
 imgcl = -1;
 obj_tipo_carregado = noone;
+
