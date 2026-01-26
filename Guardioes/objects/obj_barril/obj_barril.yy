@@ -27,7 +27,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_barril",
+    "path":"sprites/spr_barril/spr_barril.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
