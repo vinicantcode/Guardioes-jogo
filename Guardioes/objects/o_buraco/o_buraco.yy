@@ -9,7 +9,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"items_objetos",
-    "path":"folders/Sounds/Objects/items_objetos.yy",
+    "path":"folders/Objects/items_objetos.yy",
   },
   "parentObjectId":{
     "name":"obj_solido_desativavel",

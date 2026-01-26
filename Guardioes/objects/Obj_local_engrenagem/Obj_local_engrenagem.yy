@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
-    "path":"folders/Sounds/Objects.yy",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":{
     "name":"obj_interagivel_puzzle",

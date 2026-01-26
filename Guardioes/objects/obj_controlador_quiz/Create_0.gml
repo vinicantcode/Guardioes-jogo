@@ -15,14 +15,16 @@ text_height = sprite_get_height(moldura)-padding*2;
 alternativas_instance = [];
 espacamento_opcoes = 5;
 alternativa_pos_y = pos_y + sprite_get_height(moldura)/2-padding;
-moldura_alternativas = s_botao;
+moldura_alternativas = s_botao_alternativas;
+qtd_alternativas = array_length(alternativas);
 
-for(var i = 0; i < array_length(alternativas); i++){
-	espacamento_opcoes += espacamento_opcoes*sprite_get_width(moldura_alternativas)*i;
+for(var i = 0; i < qtd_alternativas; i++){
+	//var slot_x = _comeco_x + i * (slot_w + _espaco_entre_slots);
+	var alternativa_x = (text_x +sprite_get_width(moldura_alternativas)/2)+ i*(sprite_get_width(moldura_alternativas)+espacamento_opcoes);
 	array_push(
 				alternativas_instance,
 				instance_create_layer(
-										text_x+espacamento_opcoes,
+										alternativa_x,
 										alternativa_pos_y,
 										"pop_ups",
 										obj_alternativa_quiz,
@@ -33,11 +35,13 @@ for(var i = 0; i < array_length(alternativas); i++){
 										}
 									 )
 			  );
+	
 }
 
 
 vitoria = function(){
-	obj_block_casarao.progredir(azulejos.fabricasa);
+	//qtd_alternativas = array_length(alternativas_instance);
+	alarm[0] = 1;
 }
 
 checar_resposta = function(opc){

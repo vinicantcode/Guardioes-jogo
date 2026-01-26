@@ -3,13 +3,15 @@
   "%Name":"obj_npc_fantasma",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":1,"eventType":2,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"obj_npc_fantasma",
   "overriddenProperties":[],
   "parent":{
     "name":"npcs",
-    "path":"folders/Sounds/Objects/npcs.yy",
+    "path":"folders/Objects/npcs.yy",
   },
   "parentObjectId":{
     "name":"o_npc_pai",

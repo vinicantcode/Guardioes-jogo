@@ -1,0 +1,1 @@
+room_proximo = rm_barco_interior;

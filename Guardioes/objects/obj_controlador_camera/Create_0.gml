@@ -5,6 +5,8 @@ look = 64;
 // Pega a câmera do view 0
 camera = view_camera[0];
 
+
+
 // Pega posição e tamanho iniciais do visor
 dimensoes = {
 	box_bottom : 2

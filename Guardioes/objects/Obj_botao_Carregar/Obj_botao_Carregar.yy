@@ -11,7 +11,7 @@
   ],
   "parent":{
     "name":"Objects",
-    "path":"folders/Sounds/Objects.yy",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":{
     "name":"o_botao_pai",
@@ -34,10 +34,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"s_botao",
-    "path":"sprites/s_botao/s_botao.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

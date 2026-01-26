@@ -11,7 +11,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"inventario",
-    "path":"folders/Sounds/Objects/inventario.yy",
+    "path":"folders/Objects/inventario.yy",
   },
   "parentObjectId":null,
   "persistent":false,

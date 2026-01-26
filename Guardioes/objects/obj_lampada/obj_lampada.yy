@@ -11,7 +11,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"props",
-    "path":"folders/Sounds/Objects/props.yy",
+    "path":"folders/Objects/props.yy",
   },
   "parentObjectId":null,
   "persistent":false,

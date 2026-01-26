@@ -9,9 +9,12 @@
   "overriddenProperties":[],
   "parent":{
     "name":"progressao",
-    "path":"folders/Sounds/Objects/progressao.yy",
+    "path":"folders/Objects/progressao.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"O_Solido",
+    "path":"objects/O_Solido/O_Solido.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -26,7 +29,7 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v2","%Name":"id_azulejo","filters":[],"listItems":[],"multiselect":false,"name":"id_azulejo","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"-1","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"id_azulejo","filters":[],"listItems":[],"multiselect":false,"name":"id_azulejo","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":1,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

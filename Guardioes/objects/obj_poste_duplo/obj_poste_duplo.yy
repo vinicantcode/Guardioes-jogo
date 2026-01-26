@@ -7,7 +7,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"props",
-    "path":"folders/Sounds/Objects/props.yy",
+    "path":"folders/Objects/props.yy",
   },
   "parentObjectId":{
     "name":"obj_entidade_pai",

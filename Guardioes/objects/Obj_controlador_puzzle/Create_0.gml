@@ -33,11 +33,18 @@ puzzle_vitoria = function(){
 	show_error("metodo abstrato sem declaração utilizado", true);
 }
 
+puzzle_restart = function(){
+	show_error("metodo abstrato sem declaração utilizado", true)
+}
+
 puzzle_checar_condicao = function(){
 	var condicao_atingida = false;
 	for(var i = 0; i < array_length(puzzle_objetos_instacias); i++){
 		if(!puzzle_condicao(puzzle_objetos_instacias[i])){
 			condicao_atingida = false;
+			if(has_restart){
+				puzzle_restart();
+			}
 			exit;
 		}
 	}

@@ -3,7 +3,7 @@ function get_dialogo_scrible(texto, largura, altura, padding, escala = 1, cor = 
 	var altura_total = altura - round(padding*2*escala);
 
 	return scribble(texto)
-			.starting_format("f_basica", cor)
+			.starting_format("f_dialogo", cor)
 			.wrap(largura_max, altura_total);
 }
 

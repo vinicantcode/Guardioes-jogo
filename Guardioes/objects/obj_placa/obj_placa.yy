@@ -9,7 +9,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"npcs",
-    "path":"folders/Sounds/Objects/npcs.yy",
+    "path":"folders/Objects/npcs.yy",
   },
   "parentObjectId":{
     "name":"o_npc_pai",

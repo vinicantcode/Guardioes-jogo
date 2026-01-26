@@ -13,7 +13,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"room",
-    "path":"folders/Sounds/Objects/controladores/room.yy",
+    "path":"folders/Objects/controladores/room.yy",
   },
   "parentObjectId":null,
   "persistent":false,
