@@ -70,7 +70,6 @@
     {"name":"inst_56BE065D","path":"rooms/rm_fabricasa/rm_fabricasa.yy",},
     {"name":"inst_7AA8A2EC","path":"rooms/rm_fabricasa/rm_fabricasa.yy",},
     {"name":"inst_2712AEAF","path":"rooms/rm_fabricasa/rm_fabricasa.yy",},
-    {"name":"inst_4A2FBF7E","path":"rooms/rm_fabricasa/rm_fabricasa.yy",},
     {"name":"inst_258DCD94","path":"rooms/rm_fabricasa/rm_fabricasa.yy",},
     {"name":"inst_1034AE35","path":"rooms/rm_fabricasa/rm_fabricasa.yy",},
     {"name":"inst_336A2B82","path":"rooms/rm_fabricasa/rm_fabricasa.yy",},
@@ -133,7 +132,6 @@
         {"$GMRInstance":"v4","%Name":"inst_6729E570","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6729E570","objectId":{"name":"obj_placa","path":"objects/obj_placa/obj_placa.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"o_npc_pai","path":"objects/o_npc_pai/o_npc_pai.yy",},"propertyId":{"name":"texto","path":"objects/o_npc_pai/o_npc_pai.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Abra o jornal clicando no livro ao topo da tela",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":98.0,"y":413.5,},
-        {"$GMRInstance":"v4","%Name":"inst_4A2FBF7E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4A2FBF7E","objectId":{"name":"o_caixa_de_madeira","path":"objects/o_caixa_de_madeira/o_caixa_de_madeira.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":448.0,"y":512.0,},
       ],"layers":[],"name":"npcs","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"props_parede","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"props_parede","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":37,"SerialiseWidth":58,"TileCompressedData":[
           -4,-2147483648,3,2829,2830,2831,-3,-2147483648,3,2829,2830,2831,-3,-2147483648,3,2829,2830,2831,-22,

@@ -3,5 +3,5 @@
 	}
 	obj_npc_fantasma.quiz_end();
 	if(instance_exists(obj_block_casarao)){
-		obj_block_casarao.progredir(azulejos.fabricasa);
+		obj_block_casarao.progredir(azulejo);
 	}
