@@ -1,5 +1,6 @@
 puzzle_objetos = [];
 puzzle_objetos_instacias = [];
+is_finished = false;
 
 puzzle_atualizar_instancias = function(){
 	var _puzzle_objetos_instacias = [];

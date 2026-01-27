@@ -21,6 +21,10 @@
     {"name":"inst_33F0243F","path":"rooms/rm_barco_interior/rm_barco_interior.yy",},
     {"name":"inst_3083FDD3","path":"rooms/rm_barco_interior/rm_barco_interior.yy",},
     {"name":"inst_936D00C","path":"rooms/rm_barco_interior/rm_barco_interior.yy",},
+    {"name":"inst_6E15E82","path":"rooms/rm_barco_interior/rm_barco_interior.yy",},
+    {"name":"inst_5E918CCC","path":"rooms/rm_barco_interior/rm_barco_interior.yy",},
+    {"name":"inst_5EC57C4D","path":"rooms/rm_barco_interior/rm_barco_interior.yy",},
+    {"name":"inst_5CF00950","path":"rooms/rm_barco_interior/rm_barco_interior.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -68,6 +72,10 @@
         {"$GMRInstance":"v4","%Name":"inst_936D00C","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_936D00C","objectId":{"name":"obj_placa_pressao","path":"objects/obj_placa_pressao/obj_placa_pressao.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_interagivel_puzzle","path":"objects/obj_interagivel_puzzle/obj_interagivel_puzzle.yy",},"propertyId":{"name":"puzzle_id","path":"objects/obj_interagivel_puzzle/obj_interagivel_puzzle.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"1",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":367.0,"y":227.0,},
+        {"$GMRInstance":"v4","%Name":"inst_6E15E82","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6E15E82","objectId":{"name":"o_pedaco_caixa","path":"objects/o_pedaco_caixa/o_pedaco_caixa.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":576.0,"y":288.0,},
+        {"$GMRInstance":"v4","%Name":"inst_5E918CCC","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5E918CCC","objectId":{"name":"o_pedaco_caixa","path":"objects/o_pedaco_caixa/o_pedaco_caixa.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":576.0,"y":192.0,},
+        {"$GMRInstance":"v4","%Name":"inst_5EC57C4D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5EC57C4D","objectId":{"name":"o_pedaco_caixa","path":"objects/o_pedaco_caixa/o_pedaco_caixa.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":320.0,"y":192.0,},
+        {"$GMRInstance":"v4","%Name":"inst_5CF00950","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5CF00950","objectId":{"name":"o_pedaco_caixa","path":"objects/o_pedaco_caixa/o_pedaco_caixa.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":320.0,"y":320.0,},
       ],"layers":[],"name":"interagiveis","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"items","depth":600,"effectEnabled":true,"effectType":null,"gridX":16,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[],"layers":[],"name":"items","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"sombras_entidades","depth":700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
