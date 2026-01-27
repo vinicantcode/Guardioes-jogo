@@ -1,1 +1,1 @@
-room_goto(Barco)
+room_goto(rm_barco_interior)
