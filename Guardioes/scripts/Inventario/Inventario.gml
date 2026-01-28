@@ -125,7 +125,7 @@ adicionar_item = function (item) {
                 ds_map_find_value(global.mapa_item_objeto, items_inventario[i])
                 );
             items_inventario[i] = 0;
-            _objeto_que_dropa.pontos_restauracao--;
+            //_objeto_que_dropa.pontos_restauracao--;
             return _objeto_dropado;
             }
         }

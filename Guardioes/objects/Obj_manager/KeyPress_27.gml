@@ -1,2 +1,4 @@
-paused = !paused;
-update_pause();
+if(!global.is_cutscene){
+	paused = !paused;
+	update_pause();
+}

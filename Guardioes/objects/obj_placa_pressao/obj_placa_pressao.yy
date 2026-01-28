@@ -7,7 +7,9 @@
   ],
   "managed":true,
   "name":"obj_placa_pressao",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_interagivel_puzzle","path":"objects/obj_interagivel_puzzle/obj_interagivel_puzzle.yy",},"propertyId":{"name":"puzzle_id","path":"objects/obj_interagivel_puzzle/obj_interagivel_puzzle.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"1",},
+  ],
   "parent":{
     "name":"Objects",
     "path":"folders/Objects.yy",

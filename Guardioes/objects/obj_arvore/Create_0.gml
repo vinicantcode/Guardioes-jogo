@@ -1,0 +1,9 @@
+copa_y = y - sprite_height/2;
+copa_bbox_left = x - sprite_get_width(spr_copa)/2;
+copa_bbox_top = copa_y - sprite_get_height(spr_copa)/2;
+copa_bbox_right = x + sprite_get_width(spr_copa)/2;
+copa_bbox_bottom = copa_y + sprite_get_height(spr_copa)/2;
+target_alpha = 1;
+current_alpha = 1;
+ativado = false;
+alarm[0] = 4;

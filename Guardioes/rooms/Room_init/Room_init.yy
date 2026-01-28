@@ -20,7 +20,6 @@
     {"name":"inst_24640C33","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_74D613CD","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_620D5FCB","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_4DB0FC77","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_715D77CD","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_442B2014","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_4B1F08FE","path":"roomui/RoomUI/RoomUI.yy",},

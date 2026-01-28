@@ -1,0 +1,1 @@
+current_alpha = lerp(current_alpha, target_alpha, 0.1);

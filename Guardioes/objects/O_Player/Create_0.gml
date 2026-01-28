@@ -49,3 +49,6 @@ sprcl = -1;
 imgcl = -1;
 obj_tipo_carregado = noone;
 
+part_system_depth(andarConcreto, depth + 1);
+
+

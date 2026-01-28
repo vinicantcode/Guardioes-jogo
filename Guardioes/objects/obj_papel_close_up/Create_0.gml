@@ -10,4 +10,4 @@ var origem_y = y - sprite_height/2;
 var altura = string_height(texto);
 texto_x = origem_x + padding * 2;
 texto_y = origem_y + padding * 2;
-texto_scribble = scribble(texto).starting_format("f_bonita", c_black).line_spacing("60%").wrap( sprite_width - padding * 2,-1, false)
+texto_scribble = scribble(texto).starting_format("f_basica", c_black).line_spacing("60%").wrap( sprite_width - padding * 2,-1, false)

@@ -36,8 +36,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_chao_trigger",
-    "path":"sprites/spr_chao_trigger/spr_chao_trigger.yy",
+    "name":"spr_trigger",
+    "path":"sprites/spr_trigger/spr_trigger.yy",
   },
   "spriteMaskId":null,
   "visible":true,

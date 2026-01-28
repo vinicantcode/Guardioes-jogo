@@ -15,9 +15,7 @@ escala = 1;
 offset_y = 0;
 offset_y_speed = 40;
 offset_y_magnetude = 2;
-var escala_x = width/sprite_get_width(sprite);
-var escala_y = height/sprite_get_height(sprite);
-var altura_real = string_height_ext(texto, -1, width - padding * 2);
+
 
 
 texto_scribble = get_dialogo_scrible(
@@ -36,12 +34,12 @@ if(texto_scribble.get_page_count() > 1){
 	
 	while(i < quantidade_de_paginas){
 		texto_extra = texto_scribble.allow_text_getter().get_text(i);
-		largura_extra += string_width_ext(texto_extra, -1, width);
-		altura_extra  += string_height_ext(texto_extra, -1, width);	
+		largura_extra += string_width_ext(texto_extra, 0, width)/i;
+		altura_extra  += string_height_ext(texto_extra, 0, width)/i;	
 		i++;
 	}
 
-	escala  = (width + min(largura_extra, altura_extra)) / width
+	escala  = 3*(min(largura_extra, altura_extra))/(width);
 	width  *= escala;
 	height *= escala;
 
@@ -57,7 +55,7 @@ if(texto_scribble.get_page_count() > 1){
 
 //texto_scribble.origin(padding*escala, padding*escala);
 
-texto_x = origem_x + (padding*escala);
+texto_x = origem_x + 3 + (padding*escala);
 texto_y = origem_y - height + (padding*escala);
 
 

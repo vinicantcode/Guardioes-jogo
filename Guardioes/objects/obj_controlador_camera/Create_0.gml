@@ -6,7 +6,6 @@ look = 64;
 camera = view_camera[0];
 
 
-
 // Pega posição e tamanho iniciais do visor
 dimensoes = {
 	box_bottom : 2
@@ -18,6 +17,10 @@ camera_h = camera_get_view_height(camera)-1;
 window_h = window_get_height();
 window_w = window_get_width();
 
+var camera_left   = camera_x - camera_w / 2;
+var camera_right  = camera_x + camera_w / 2;
+var camera_top    = camera_y - camera_h / 2;
+var camera_bottom = camera_y + camera_h / 2;
 show_debug_message(window_w)
 show_debug_message(window_h)
 //camera_set_view_size(camera, camera_w+1, camera_h+1);

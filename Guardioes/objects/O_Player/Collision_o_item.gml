@@ -3,3 +3,4 @@ if (instance_exists(O_Gerencia_Itens)) {
         instance_destroy(other);
     }
 }
+

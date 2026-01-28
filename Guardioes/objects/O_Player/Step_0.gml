@@ -69,30 +69,8 @@ if(room!=Barco){
         image_index = -1;
     }
 }
-// Ajusta o tamanho do personagem
-image_xscale = 0.5; // diminui largura (0.5 = metade)
-image_yscale = 0.5 // diminui altura
-if (keyboard_check(ord("W")) 
-or keyboard_check(ord("A")) 
-or keyboard_check(ord("S")) 
-or keyboard_check(ord("D"))) {
 
-    // 1. mover o emissor para o player
-    part_emitter_region(
-        andarConcreto,
-        emissorC,
-        x, x,   // posição X
-        y+2, y+2,   // posição Y
-        ps_shape_rectangle,
-        ps_distr_linear
-    );
 
-    // 2. emitir partículas
-    part_emitter_burst(andarConcreto, emissorC,0, 1);
-}
-// achar o objeto carregável mais próximo
-
-    // já estamos carregando → NÃO procurar objetos
 
 
 

@@ -1,3 +1,4 @@
+global.is_cutscene = true;
 texto_scribble = undefined;
 texto_x =  padding;
 texto_y =   padding;
