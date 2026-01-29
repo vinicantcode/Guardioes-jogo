@@ -6,7 +6,9 @@
   ],
   "managed":true,
   "name":"obj_barco_entrada",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"o_porta","path":"objects/o_porta/o_porta.yy",},"propertyId":{"name":"room_proximo","path":"objects/o_porta/o_porta.yy",},"resource":{"name":"rm_cutscene_barco","path":"rooms/rm_cutscene_barco/rm_cutscene_barco.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"rm_cutscene_barco",},
+  ],
   "parent":{
     "name":"Guardioes",
     "path":"Guardioes.yyp",

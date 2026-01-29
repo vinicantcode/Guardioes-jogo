@@ -30,5 +30,6 @@ velocidade_de_trasicao = 3;
 camada_de_instancia = "Inventario";
 draw_sprite_especial_flag = false;
 tempo_animacao = 0;
+id_player = noone;
 
 // o tamanho é 32x32, então não precisa saber o comprimento e largura separadamente

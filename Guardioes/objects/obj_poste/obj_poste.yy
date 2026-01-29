@@ -10,8 +10,8 @@
     "path":"folders/Objects/props.yy",
   },
   "parentObjectId":{
-    "name":"obj_entidade_pai",
-    "path":"objects/obj_entidade_pai/obj_entidade_pai.yy",
+    "name":"O_Solido",
+    "path":"objects/O_Solido/O_Solido.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

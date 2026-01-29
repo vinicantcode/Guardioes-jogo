@@ -109,9 +109,10 @@ adicionar_item = function (item) {
 	}
 	
 	dropar_item = function(_objeto_que_dropa,_direcao_horizontal ,_slots){
-        if(_objeto_que_dropa.pontos_restauracao <= 0){
-            return
-        }
+		if(!instance_exists(_objeto_que_dropa)){
+			return -1;
+		}
+
         for(var i = 0; i < array_length(items_inventario); i++){
             var item = items_inventario[i];
             if (item != 0 and instance_exists(_slots[i]) and _slots[i].is_selecionado){

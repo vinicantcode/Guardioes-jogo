@@ -13,6 +13,8 @@ if (global.carregado) {
     return;
 }
 
+
+
 // SE NÃO ESTÁ CARREGANDO → tentar pegar
 if (obj_close != noone && instance_exists(obj_close)) {
 

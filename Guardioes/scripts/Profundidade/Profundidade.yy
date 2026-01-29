@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Profundidade",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Profundidade",
+  "parent":{
+    "name":"persistente",
+    "path":"folders/Objects/controladores/persistente.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

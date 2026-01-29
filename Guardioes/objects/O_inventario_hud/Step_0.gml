@@ -52,8 +52,13 @@ if(instance_exists(o_inventario)){
 }
 
 if(slot_arrastado != -1 and mouse_check_button_released(mb_left)){
-		if(!point_in_rectangle(O_mouse.x, O_mouse.y, inventario.bbox_left, inventario.bbox_top, inventario.bbox_right, inventario.bbox_bottom) and !point_in_rectangle(O_mouse.x, O_mouse.y, o_conteiner_papel.bbox_left, o_conteiner_papel.bbox_top, o_conteiner_papel.bbox_right, o_conteiner_papel.bbox_bottom)){
-			O_Gerencia_Itens.inventario.dropar_item(O_Player,O_Player.ultima_direcao_horizontal, slots);
+		if(instance_exists(O_Player) and !point_in_rectangle(O_mouse.x, O_mouse.y, inventario.bbox_left, inventario.bbox_top, inventario.bbox_right, inventario.bbox_bottom) and !point_in_rectangle(O_mouse.x, O_mouse.y, o_conteiner_papel.bbox_left, o_conteiner_papel.bbox_top, o_conteiner_papel.bbox_right, o_conteiner_papel.bbox_bottom)){
+			var is_zone_free_colisions = !TileSolido(O_Player.x + O_Player.sprite_width * O_Player.ultima_direcao_horizontal*1.5,
+						  O_Player.y) and 
+						  place_empty(O_Player.x + O_Player.sprite_width * O_Player.ultima_direcao_horizontal*1.5, O_Player.y, O_Solido)
+			if(is_zone_free_colisions){
+								O_Gerencia_Itens.inventario.dropar_item(O_Player,O_Player.ultima_direcao_horizontal, slots);
+			}
 		}
 	
 		for(var i = 0; i < array_length(O_Gerencia_Itens.inventario.items_inventario); i++){

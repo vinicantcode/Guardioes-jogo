@@ -1,12 +1,12 @@
 {
   "$GMRoom":"v1",
-  "%Name":"rm_cutscene_fabricasa_1",
-  "creationCodeFile":"rooms/rm_cutscene_fabricasa_1/RoomCreationCode.gml",
+  "%Name":"rm_cutscene_final",
+  "creationCodeFile":"rooms/rm_cutscene_final/RoomCreationCode.gml",
   "inheritCode":false,
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
-    {"name":"inst_3396C9DC1","path":"rooms/rm_cutscene_fabricasa_1/rm_cutscene_fabricasa_1.yy",},
+    {"name":"inst_3396C9DC1","path":"rooms/rm_cutscene_final/rm_cutscene_final.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -14,11 +14,12 @@
     {"$GMRInstanceLayer":"","%Name":"controladores","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_3396C9DC1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3396C9DC1","objectId":{"name":"obj_cutscene","path":"objects/obj_cutscene/obj_cutscene.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_cutscene","path":"objects/obj_cutscene/obj_cutscene.yy",},"propertyId":{"name":"texto","path":"objects/obj_cutscene/obj_cutscene.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Obrigado por jogar o nosso jogo!",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_cutscene","path":"objects/obj_cutscene/obj_cutscene.yy",},"propertyId":{"name":"room_proximo","path":"objects/obj_cutscene/obj_cutscene.yy",},"resource":{"name":"rm_start_menu","path":"rooms/rm_start_menu/rm_start_menu.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"rm_start_menu",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":480.0,"y":256.0,},
       ],"layers":[],"name":"controladores","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"spr_pixel","path":"sprites/spr_pixel/spr_pixel.yy",},"stretch":true,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
-  "name":"rm_cutscene_fabricasa_1",
+  "name":"rm_cutscene_final",
   "parent":{
     "name":"Rooms",
     "path":"folders/Rooms.yy",

@@ -1,4 +1,4 @@
-radio_index = 50;
+radio_index = 24;
 dialogue_bbox_left = bbox_left - radio_index;
 dialogue_bbox_right = bbox_right + radio_index;
 dialogue_bbox_top = bbox_top - radio_index;

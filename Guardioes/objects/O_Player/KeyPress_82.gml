@@ -1,1 +1,1 @@
-room_goto(rm_fonte_das_pedras)
+room_goto(rm_barco_interior)

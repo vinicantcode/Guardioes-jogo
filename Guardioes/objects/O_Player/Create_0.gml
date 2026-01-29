@@ -11,6 +11,7 @@ direction=0
 
 camada_tileset = layer_get_id("tile_limite");
 tile_id = layer_tilemap_get_id(camada_tileset);
+global.tile_limite = tile_id;
 pontos_restauracao = 4;
 vel_move = 1.5;
 cima = 0;
@@ -52,3 +53,4 @@ obj_tipo_carregado = noone;
 part_system_depth(andarConcreto, depth + 1);
 
 
+O_inventario_hud.id_player = id;

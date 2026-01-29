@@ -1,4 +1,4 @@
-if(is_aberto){
+if(is_aberto and instance_exists(O_Player)){
 		for(var i = 0; i < array_length(O_Gerencia_Itens.inventario.items_inventario); i++){
 			if(slots[i].is_selecionado and O_Gerencia_Itens.inventario.items_inventario[i] != 0){
 				draw_sprite(
