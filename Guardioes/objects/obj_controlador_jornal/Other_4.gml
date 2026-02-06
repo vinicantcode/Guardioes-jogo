@@ -1,3 +1,3 @@
-if(room == rm_cidade){
-	limpar();
-}
+//if(room == rm_cidade){
+//	limpar();
+//}

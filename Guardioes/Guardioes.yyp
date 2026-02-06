@@ -2,7 +2,7 @@
   "$GMProject":"v1",
   "%Name":"Guardioes",
   "AudioGroups":[
-    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+    {"$GMAudioGroup":"","%Name":"audiogroup_default","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
   ],
   "configs":{
     "children":[],
@@ -180,6 +180,7 @@
     {"id":{"name":"obj_display_item","path":"objects/obj_display_item/obj_display_item.yy",},},
     {"id":{"name":"Obj_engrenagem","path":"objects/Obj_engrenagem/Obj_engrenagem.yy",},},
     {"id":{"name":"obj_entidade_pai","path":"objects/obj_entidade_pai/obj_entidade_pai.yy",},},
+    {"id":{"name":"obj_entidade_pai1","path":"objects/obj_entidade_pai1/obj_entidade_pai1.yy",},},
     {"id":{"name":"obj_escada_cima_alcapao","path":"objects/obj_escada_cima_alcapao/obj_escada_cima_alcapao.yy",},},
     {"id":{"name":"obj_escada_cima","path":"objects/obj_escada_cima/obj_escada_cima.yy",},},
     {"id":{"name":"obj_escada_direita","path":"objects/obj_escada_direita/obj_escada_direita.yy",},},

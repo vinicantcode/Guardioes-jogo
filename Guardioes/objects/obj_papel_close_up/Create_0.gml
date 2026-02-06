@@ -6,8 +6,7 @@ if(sprite_index == s_back_folha_direita){
 
 var origem_x = x - sprite_width/2;
 var origem_y = y - sprite_height/2;
-	//var borda = 2;
 var altura = string_height(texto);
 texto_x = origem_x + padding * 2;
 texto_y = origem_y + padding * 2;
-texto_scribble = scribble(texto).starting_format("f_basica", c_black).line_spacing("75%").wrap( sprite_width - padding * 2,-1, false)
+texto_scribble = scribble(texto).starting_format("f_basica", c_black).line_spacing("40%").wrap( sprite_width - padding * 2,-1, false)

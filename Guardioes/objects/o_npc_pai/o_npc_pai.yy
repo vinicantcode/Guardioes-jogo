@@ -15,8 +15,8 @@
     "path":"folders/Objects/npcs.yy",
   },
   "parentObjectId":{
-    "name":"obj_entidade_pai",
-    "path":"objects/obj_entidade_pai/obj_entidade_pai.yy",
+    "name":"obj_entidade_pai1",
+    "path":"objects/obj_entidade_pai1/obj_entidade_pai1.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

@@ -1,1 +1,1 @@
-room_goto(rm_barco_interior)
+room_goto(rm_cutscene_final)

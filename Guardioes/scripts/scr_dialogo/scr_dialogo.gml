@@ -4,6 +4,7 @@ function get_dialogo_scrible(texto, largura, altura, padding, escala = 1, cor = 
 
 	return scribble(texto)
 			.starting_format("f_dialogo", cor)
+			.line_spacing("50%")
 			.wrap(largura_max, altura_total);
 }
 
