@@ -3,7 +3,7 @@ global.room_target = -1;
 global.transition_type_in = -1;
 
 function transition_place_sequence(_type){
-	if(layer_exists("transition")) {
+	if(sequence_exists(_type) and layer_exists("transition")) {
 		layer_sequence_create("transition", 0, 0, _type);
 	}	
 }

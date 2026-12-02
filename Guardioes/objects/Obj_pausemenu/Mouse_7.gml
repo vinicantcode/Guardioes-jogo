@@ -1,5 +1,4 @@
 switch (id_botao){
-	
 	case 1:
 	Obj_manager.paused = false;
 	Obj_manager.update_pause();

@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"s_botao_sair_normal",
   "bboxMode":0,
-  "bbox_bottom":10,
+  "bbox_bottom":17,
   "bbox_left":1,
-  "bbox_right":25,
+  "bbox_right":38,
   "bbox_top":1,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"928d1857-799c-4a86-b3f4-f733745e0369","name":"928d1857-799c-4a86-b3f4-f733745e0369","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"d5bb968d-2269-4cb9-a051-320d1fd4f8c8","name":"d5bb968d-2269-4cb9-a051-320d1fd4f8c8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":12,
+  "height":19,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"8043d4d5-8b12-4fb9-aecc-ba35b65eb9e0","blendMode":0,"displayName":"default","isLocked":false,"name":"8043d4d5-8b12-4fb9-aecc-ba35b65eb9e0","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"9548e05f-04ba-4bdc-8919-7a5ce32906ce","blendMode":0,"displayName":"default","isLocked":false,"name":"9548e05f-04ba-4bdc-8919-7a5ce32906ce","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"s_botao_sair_normal",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"928d1857-799c-4a86-b3f4-f733745e0369","path":"sprites/s_botao_sair_normal/s_botao_sair_normal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"31698311-2b35-4938-842a-642f4551d000","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d5bb968d-2269-4cb9-a051-320d1fd4f8c8","path":"sprites/s_botao_sair_normal/s_botao_sair_normal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d1bc7dc4-a93a-4b97-9382-bc5bbbf249dd","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":27,
+  "width":40,
 }

@@ -1,4 +1,5 @@
-sprite_index = s_botao_jogo;
-image_speed = 2;
+if(global.is_mobile){
+	return
+}
 
-checar_vitoria();
+interagir()

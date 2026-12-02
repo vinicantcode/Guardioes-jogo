@@ -1,0 +1,1 @@
+//azulejos_pegos = array_create(qtde_azulejos, false);

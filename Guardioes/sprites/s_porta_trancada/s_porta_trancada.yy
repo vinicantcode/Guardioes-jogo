@@ -12,14 +12,23 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"88945e15-ad7a-45f2-8cb8-928f68290673","name":"88945e15-ad7a-45f2-8cb8-928f68290673","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e52c331f-d006-43f9-9196-94bf57227bf3","name":"e52c331f-d006-43f9-9196-94bf57227bf3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"a3eeb34d-be50-4466-a973-e2621139f6b0","name":"a3eeb34d-be50-4466-a973-e2621139f6b0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f29e25fe-6e1c-4a5d-9f9b-8c2c3691f28c","name":"f29e25fe-6e1c-4a5d-9f9b-8c2c3691f28c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e82d9daf-6f5b-4420-b60f-d63a9403af4b","name":"e82d9daf-6f5b-4420-b60f-d63a9403af4b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"0f79ea22-d15d-4744-a275-929154f5d6b4","name":"0f79ea22-d15d-4744-a275-929154f5d6b4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"91bd39f3-5c3f-4746-988d-4d0c04284861","name":"91bd39f3-5c3f-4746-988d-4d0c04284861","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"56f10fb2-4427-45d8-b380-906ba82f145c","name":"56f10fb2-4427-45d8-b380-906ba82f145c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1688d0e9-4034-4b76-bee1-a11844a7dfb0","name":"1688d0e9-4034-4b76-bee1-a11844a7dfb0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1d5239b7-f507-4b55-8f32-011b7fbe7616","name":"1d5239b7-f507-4b55-8f32-011b7fbe7616","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"3320a810-ef80-4237-9d6d-afaadaa3af75","name":"3320a810-ef80-4237-9d6d-afaadaa3af75","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":20,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"f85589a7-9d7e-4819-9b61-81099cba344a","blendMode":0,"displayName":"default","isLocked":false,"name":"f85589a7-9d7e-4819-9b61-81099cba344a","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"cad03b71-333c-4954-a1e3-8d533925c23e","blendMode":0,"displayName":"default","isLocked":false,"name":"cad03b71-333c-4954-a1e3-8d533925c23e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"s_porta_trancada",
   "nineSlice":null,
@@ -49,7 +58,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":10.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -71,8 +80,35 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"88945e15-ad7a-45f2-8cb8-928f68290673","path":"sprites/s_porta_trancada/s_porta_trancada.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"3a47a2a2-6b0b-4e55-a788-a465d64bf591","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e52c331f-d006-43f9-9196-94bf57227bf3","path":"sprites/s_porta_trancada/s_porta_trancada.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"5a489d43-8b63-4006-b549-80a2d2e6ec12","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a3eeb34d-be50-4466-a973-e2621139f6b0","path":"sprites/s_porta_trancada/s_porta_trancada.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"da55726d-54dd-4e25-ad3a-d3cfe3d39208","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f29e25fe-6e1c-4a5d-9f9b-8c2c3691f28c","path":"sprites/s_porta_trancada/s_porta_trancada.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"ed39c5a4-8b5c-408a-8d4b-5ccdaa275895","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e82d9daf-6f5b-4420-b60f-d63a9403af4b","path":"sprites/s_porta_trancada/s_porta_trancada.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"313fe306-4255-4a66-9a08-f7f80a94aaf4","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0f79ea22-d15d-4744-a275-929154f5d6b4","path":"sprites/s_porta_trancada/s_porta_trancada.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"9ec87e49-5d8a-4794-9a6f-90d7634710a9","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"91bd39f3-5c3f-4746-988d-4d0c04284861","path":"sprites/s_porta_trancada/s_porta_trancada.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"647dfa8f-c313-4f07-a58d-96cb8cb9298f","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"56f10fb2-4427-45d8-b380-906ba82f145c","path":"sprites/s_porta_trancada/s_porta_trancada.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"3b470862-16f0-4471-b895-4d4b07ed0a03","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1688d0e9-4034-4b76-bee1-a11844a7dfb0","path":"sprites/s_porta_trancada/s_porta_trancada.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"0f275016-ded7-43e5-bc2d-5475a2a4be56","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1d5239b7-f507-4b55-8f32-011b7fbe7616","path":"sprites/s_porta_trancada/s_porta_trancada.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"52ed257e-9f4d-49a1-9586-9c9b1b37cc2f","IsCreationKey":false,"Key":8.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"3320a810-ef80-4237-9d6d-afaadaa3af75","path":"sprites/s_porta_trancada/s_porta_trancada.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"709fca2c-31e3-4b3b-a65f-8f13079dd760","IsCreationKey":false,"Key":9.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

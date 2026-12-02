@@ -1,1 +1,1 @@
-transition_start(rm_fonte_labirinto, sqc_transition_fade_out, sqc_transition_fade_in);
+transition_start(rm_cutscene_labirinto, sqc_transition_fade_out, sqc_transition_fade_in);

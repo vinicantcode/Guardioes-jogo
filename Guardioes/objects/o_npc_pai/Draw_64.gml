@@ -1,0 +1,1 @@
+//draw_text(0, 0, "instances of: " + string(instance_number(obj_temp_dialogo)))

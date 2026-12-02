@@ -15,7 +15,7 @@ escala = 1;
 offset_y = 0;
 offset_y_speed = 40;
 offset_y_magnetude = 2;
-
+temp_dialog_id  = noone
 
 
 texto_scribble = get_dialogo_scrible(

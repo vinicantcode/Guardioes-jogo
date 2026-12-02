@@ -1,0 +1,1 @@
+active_sprite = sprite_index

@@ -1,2 +1,2 @@
 instance_destroy(other, false);
-o_jornal_UI.ativar();
+obj_jornal_UI.ativar();

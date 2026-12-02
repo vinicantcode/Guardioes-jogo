@@ -1,11 +1,11 @@
 {
   "$GMSprite":"v2",
   "%Name":"spr_npc_Jeronimo",
-  "bboxMode":0,
+  "bboxMode":2,
   "bbox_bottom":17,
   "bbox_left":1,
   "bbox_right":16,
-  "bbox_top":0,
+  "bbox_top":15,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,

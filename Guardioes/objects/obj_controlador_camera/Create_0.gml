@@ -26,7 +26,13 @@ show_debug_message(window_h)
 //camera_set_view_size(camera, camera_w+1, camera_h+1);
 surface_resize(application_surface, camera_w+1, camera_h+1);
 application_surface_draw_enable(false);
+display_set_gui_size(camera_w, camera_h);
+pixel_scale = 3;
+is_desktop = (os_type == os_windows || os_type == os_macosx || os_type == os_linux);
 
+if (!is_desktop) {
+    window_set_size(camera_w * pixel_scale, camera_h * pixel_scale);
+}
 focar_ponto_temp = function(id_foco, id_retorno, tempo) {
 	objeto_seguido = id_foco;
 	objeto_retorno = id_retorno;

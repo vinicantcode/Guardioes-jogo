@@ -9,12 +9,12 @@
   "name":"obj_pedaco_azulejo3",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"azulejos",
+    "path":"folders/Objects/azulejos.yy",
   },
   "parentObjectId":{
-    "name":"obj_entidade_pai",
-    "path":"objects/obj_entidade_pai/obj_entidade_pai.yy",
+    "name":"azulejo_pai",
+    "path":"objects/azulejo_pai/azulejo_pai.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
@@ -34,8 +34,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_pedaco_azulejo1",
-    "path":"sprites/spr_pedaco_azulejo1/spr_pedaco_azulejo1.yy",
+    "name":"spr_pedaco_azulejo3",
+    "path":"sprites/spr_pedaco_azulejo3/spr_pedaco_azulejo3.yy",
   },
   "spriteMaskId":null,
   "visible":true,

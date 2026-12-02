@@ -8,7 +8,7 @@ if((instance_find(Obj_Barco,0)==noone and room==Barco))instance_destroy();
 script_execute(resetar_movimento);
 var _solido_desativavel = instance_position(player_prox_dir.fhmove, player_prox_dir.fvmove, obj_solido_desativavel);
 if(room==Barco){
-script_execute(receber_entrada, Barco);
+	script_execute(receber_entrada, Barco);
 }else{
 	script_execute(receber_entrada, rm_cidade);
 }

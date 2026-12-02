@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"s_botao_opcoes_normal",
   "bboxMode":0,
-  "bbox_bottom":13,
+  "bbox_bottom":19,
   "bbox_left":1,
-  "bbox_right":40,
+  "bbox_right":61,
   "bbox_top":1,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"a380765b-93df-437d-a020-c698abea3f76","name":"a380765b-93df-437d-a020-c698abea3f76","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"fd407aec-5ea4-4385-9f97-0554bf6e4f60","name":"fd407aec-5ea4-4385-9f97-0554bf6e4f60","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":15,
+  "height":22,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"376ee713-b0f5-4a0d-a5e4-ca0541fe5509","blendMode":0,"displayName":"default","isLocked":false,"name":"376ee713-b0f5-4a0d-a5e4-ca0541fe5509","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"0a5263c5-afb5-4ce3-8080-f2ea1fc262a9","blendMode":0,"displayName":"default","isLocked":false,"name":"0a5263c5-afb5-4ce3-8080-f2ea1fc262a9","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"s_botao_opcoes_normal",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a380765b-93df-437d-a020-c698abea3f76","path":"sprites/s_botao_opcoes_normal/s_botao_opcoes_normal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"557e4238-8656-4a7f-b03a-2e695ce6ad56","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"fd407aec-5ea4-4385-9f97-0554bf6e4f60","path":"sprites/s_botao_opcoes_normal/s_botao_opcoes_normal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"bc9e37da-5dc3-45bd-a79a-f0efb0dadf4a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":42,
+  "width":63,
 }

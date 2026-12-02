@@ -6,3 +6,5 @@ progredir = function(_id_azulejo){
 		instance_destroy(self, true);
 	}
 }
+
+depth = 750;

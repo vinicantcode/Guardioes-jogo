@@ -8,7 +8,7 @@ for(var i = 0; i < array_length(O_Gerencia_Itens.inventario.items_inventario); i
 			if(O_inventario_hud.slots[i].is_arrastado){
 				O_inventario_hud.slot_arrastado = O_inventario_hud.slots[i];
 				_pos_items_x = O_mouse.x;
-				_pos_item_y = O_mouse.y;
+				_pos_item_y = _my;
 			} else{
 				_pos_items_x = O_inventario_hud.slots[i].x;
 				_pos_item_y = O_inventario_hud.slots[i].y

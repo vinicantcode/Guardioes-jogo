@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"wave_funcs",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"wave_funcs",
+  "parent":{
+    "name":"utils",
+    "path":"folders/Scripts/utils.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

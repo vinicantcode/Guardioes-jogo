@@ -10,6 +10,10 @@ function calc_movimento()
 	}
 	
 	vmove_final = baixo - cima;
+	if(sign(vmove_final) != 0){
+		ultima_direcao_vertical = sign(vmove_final);
+	}
+	
 	
 	if((hmove_final != 0 or vmove_final != 0) and place_meeting(x, y, obj_escada_pai)){
 		var _objeto_sob_o_player = instance_place(x,y, obj_escada_pai);
@@ -30,6 +34,6 @@ function calc_movimento()
 			vmove_final = lengthdir_y(vel_move_y, _dire);
 		//}
 	}
-	hmove = lerp(hmove, hmove_final, 0.15);
-	vmove = lerp(vmove, vmove_final, 0.15);
+	hmove = lerp(hmove, hmove_final, 0.25);
+	vmove = lerp(vmove, vmove_final, 0.25);
 }

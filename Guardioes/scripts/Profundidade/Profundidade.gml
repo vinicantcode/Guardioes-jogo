@@ -10,8 +10,8 @@ function Profundidade(){
 		if(object_index == O_Solido){
 			depth = +1111100;
 		}
-		if(object_is_ancestor(object_index, o_npc_pai) ){
-			depth = -1111100;
-		}
+		//if(object_is_ancestor(object_index, o_npc_pai) ){
+		//	depth = -1111100;
+		//}
 	}
 }

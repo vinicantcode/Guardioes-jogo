@@ -1,0 +1,1 @@
+global.num_papeis_room = instance_number(o_pedaco_papel)

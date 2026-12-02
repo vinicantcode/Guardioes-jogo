@@ -1,3 +1,6 @@
+if(image_index >= image_number-1){
+	image_speed = 0
+}
 draw_self();
 if(ativado and point_in_rectangle(O_Player.x, O_Player.y, bbox_left-30, bbox_top-30, bbox_right+30, bbox_bottom+30)){
 	var x_desenho = bbox_right;

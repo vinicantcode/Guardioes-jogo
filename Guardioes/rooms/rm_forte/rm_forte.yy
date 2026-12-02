@@ -52,6 +52,8 @@
     {"name":"inst_7CA749F0","path":"rooms/rm_forte/rm_forte.yy",},
     {"name":"inst_43A94894","path":"rooms/rm_forte/rm_forte.yy",},
     {"name":"inst_16417153","path":"rooms/rm_forte/rm_forte.yy",},
+    {"name":"inst_6637EE8A","path":"rooms/rm_forte/rm_forte.yy",},
+    {"name":"inst_37FB558E","path":"rooms/rm_forte/rm_forte.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -68,6 +70,14 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Obj_controlador_puzzle","path":"objects/Obj_controlador_puzzle/Obj_controlador_puzzle.yy",},"propertyId":{"name":"puzzle_id","path":"objects/Obj_controlador_puzzle/Obj_controlador_puzzle.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"3",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Obj_controlador_puzzle","path":"objects/Obj_controlador_puzzle/Obj_controlador_puzzle.yy",},"propertyId":{"name":"has_restart","path":"objects/Obj_controlador_puzzle/Obj_controlador_puzzle.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"False",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":320.0,"y":416.0,},
+        {"$GMRInstance":"v4","%Name":"inst_6637EE8A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6637EE8A","objectId":{"name":"obj_mesa_fotos","path":"objects/obj_mesa_fotos/obj_mesa_fotos.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_mesa_fotos","path":"objects/obj_mesa_fotos/obj_mesa_fotos.yy",},"propertyId":{"name":"spr_foto","path":"objects/obj_mesa_fotos/obj_mesa_fotos.yy",},"resource":{"name":"spr_foto_outeiro_antiga","path":"sprites/spr_foto_outeiro_antiga/spr_foto_outeiro_antiga.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"spr_foto_outeiro_antiga",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_mesa_fotos","path":"objects/obj_mesa_fotos/obj_mesa_fotos.yy",},"propertyId":{"name":"text_foto","path":"objects/obj_mesa_fotos/obj_mesa_fotos.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Outeiro da Cruz - 1642",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":486.0,"y":137.0,},
+        {"$GMRInstance":"v4","%Name":"inst_37FB558E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_37FB558E","objectId":{"name":"obj_mesa_fotos","path":"objects/obj_mesa_fotos/obj_mesa_fotos.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_mesa_fotos","path":"objects/obj_mesa_fotos/obj_mesa_fotos.yy",},"propertyId":{"name":"spr_foto","path":"objects/obj_mesa_fotos/obj_mesa_fotos.yy",},"resource":{"name":"spr_foto_outeiro_moderna","path":"sprites/spr_foto_outeiro_moderna/spr_foto_outeiro_moderna.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"spr_foto_outeiro_moderna",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_mesa_fotos","path":"objects/obj_mesa_fotos/obj_mesa_fotos.yy",},"propertyId":{"name":"text_foto","path":"objects/obj_mesa_fotos/obj_mesa_fotos.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Outeiro da Cruz- 2026",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":182.0,"y":141.0,},
       ],"layers":[],"name":"controladores","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"items","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_6891B021","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6891B021","objectId":{"name":"o_pedaco_caixa","path":"objects/o_pedaco_caixa/o_pedaco_caixa.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":448.0,"y":128.0,},

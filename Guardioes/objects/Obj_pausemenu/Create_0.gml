@@ -1,5 +1,5 @@
+
 switch (id_botao){
-	
 	case 1:
 	sprite_index = s_botao_continuar_normal;
 	break;

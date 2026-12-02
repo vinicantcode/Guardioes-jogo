@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_quizz_globals",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_quizz_globals",
+  "parent":{
+    "name":"quizz_scripts",
+    "path":"folders/Scripts/quizz_scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

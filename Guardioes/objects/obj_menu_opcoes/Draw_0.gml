@@ -1,0 +1,1 @@
+draw_sprite(active_sprite, 0, x, y)

@@ -10,8 +10,8 @@
     "path":"folders/Objects/props.yy",
   },
   "parentObjectId":{
-    "name":"O_Solido",
-    "path":"objects/O_Solido/O_Solido.yy",
+    "name":"obj_entidade_pai_col",
+    "path":"objects/obj_entidade_pai_col/obj_entidade_pai_col.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_poste",
-    "path":"sprites/spr_poste/spr_poste.yy",
+    "name":"spr_poste_apagado",
+    "path":"sprites/spr_poste_apagado/spr_poste_apagado.yy",
   },
   "spriteMaskId":null,
   "visible":true,

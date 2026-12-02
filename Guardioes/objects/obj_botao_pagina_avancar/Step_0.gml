@@ -1,4 +1,14 @@
-if(mouse_check_button(mb_left) and !click_cooldown and place_meeting(x, y, O_mouse)){
+var _mx = device_mouse_x_to_gui(0)
+var _my = device_mouse_y_to_gui(0)
+if(mouse_check_button(mb_left) and !click_cooldown and 
+	point_in_rectangle(
+		_mx,
+		_my,
+		bbox_left,
+		bbox_top,
+		bbox_right,
+		bbox_bottom
+	)){
 	with(obj_controlador_jornal){
 		if(pagina_indice+2 < num_paginas){
 			pagina_indice +=2;

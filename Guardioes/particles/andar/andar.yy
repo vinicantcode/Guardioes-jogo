@@ -9,12 +9,12 @@
   "backdropYOffset":0.0,
   "drawOrder":0,
   "emitters":[
-    {"$GMPSEmitter":"","%Name":"andar","additiveBlend":false,"directionIncrease":0.0,"directionMax":90.0,"directionMin":90.0,"directionWiggle":0.0,"distribution":0,"editorColour":1090519039,"editorDrawShape":true,"emitCount":1,"emitDelayMax":1.0,"emitDelayMin":1.0,"emitDelayUnits":0,"emitIntervalMax":6.0,"emitIntervalMin":2.0,"emitIntervalUnits":0,"enabled":true,"endColour":4278190080,"GMPresetName":null,"gravityDirection":270.0,"gravityForce":0.15,"headPosition":0.0,"lifetimeMax":15.0,"lifetimeMin":10.0,"linkedEmitter":null,"locked":false,"midColour":4283185724,"mode":0,"name":"andar","orientationIncrease":0.0,"orientationMax":0.0,"orientationMin":0.0,"orientationRelative":false,"orientationWiggle":0.0,"regionH":24.220215,"regionW":18.894104,"regionX":0.0,"regionY":0.0,"resourceType":"GMPSEmitter","resourceVersion":"2.0","scaleX":1.0,"scaleY":1.0,"shape":0,"sizeIncrease":0.0,"sizeMax":0.02,"sizeMin":0.02,"sizeWiggle":0.0,"spawnOnDeathCount":1,"spawnOnDeathGMPreset":null,"spawnOnDeathId":null,"spawnOnUpdateCount":1,"spawnOnUpdateGMPreset":null,"spawnOnUpdateId":null,"speedIncrease":0.0,"speedMax":1.4,"speedMin":1.2,"speedWiggle":0.0,"spriteAnimate":false,"spriteId":null,"spriteRandom":false,"spriteStretch":true,"startColour":4288240471,"texture":2,},
+    {"$GMPSEmitter":"","%Name":"andar","additiveBlend":false,"directionIncrease":0.0,"directionMax":90.0,"directionMin":90.0,"directionWiggle":0.0,"distribution":0,"editorColour":1090519039,"editorDrawShape":true,"emitCount":90,"emitDelayMax":3.0,"emitDelayMin":2.0,"emitDelayUnits":0,"emitIntervalMax":10.0,"emitIntervalMin":8.0,"emitIntervalUnits":0,"enabled":true,"endColour":4278190080,"GMPresetName":null,"gravityDirection":270.0,"gravityForce":0.15,"headPosition":0.0,"lifetimeMax":12.0,"lifetimeMin":7.0,"linkedEmitter":null,"locked":false,"midColour":4283185724,"mode":0,"name":"andar","orientationIncrease":0.0,"orientationMax":0.0,"orientationMin":0.0,"orientationRelative":false,"orientationWiggle":0.0,"regionH":24.220215,"regionW":18.894104,"regionX":0.0,"regionY":-2.0,"resourceType":"GMPSEmitter","resourceVersion":"2.0","scaleX":1.0,"scaleY":1.0,"shape":0,"sizeIncrease":0.0,"sizeMax":0.02,"sizeMin":0.02,"sizeWiggle":0.0,"spawnOnDeathCount":1,"spawnOnDeathGMPreset":null,"spawnOnDeathId":null,"spawnOnUpdateCount":1,"spawnOnUpdateGMPreset":null,"spawnOnUpdateId":null,"speedIncrease":0.0,"speedMax":1.4,"speedMin":1.2,"speedWiggle":0.0,"spriteAnimate":false,"spriteId":null,"spriteRandom":false,"spriteStretch":true,"startColour":4288240471,"texture":2,},
   ],
   "name":"andar",
   "parent":{
-    "name":"Guardioes",
-    "path":"Guardioes.yyp",
+    "name":"Particle Systems",
+    "path":"folders/Particle Systems.yy",
   },
   "resourceType":"GMParticleSystem",
   "resourceVersion":"2.0",

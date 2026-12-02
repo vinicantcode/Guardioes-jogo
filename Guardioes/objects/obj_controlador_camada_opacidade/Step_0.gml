@@ -16,4 +16,3 @@ a = clamp(a, 0, 1);
 
 // write back
 global.layer_alpha_map[? camada_id] = a;
-show_debug_message("Layer " + string(camada_id) + " alpha = " + string(global.layer_alpha_map[? camada_id]));

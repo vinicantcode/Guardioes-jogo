@@ -7,7 +7,11 @@ double_click_flag = false;
 
 
 function aparecer() {
-
+	if(instance_exists(obj_controlador_quiz)){
+		obj_controlador_quiz.fechar_quizz()
+	}
+	global.is_touch_control_enabled = false
+	obj_controlador_overlay_escuro.ativar();
 	if (sprite_especial == -1) exit;
 
 	num_paginas = array_length(paginas);
@@ -32,6 +36,7 @@ function aparecer() {
 			objeto_x: pos_x - sprite_get_width(sprite_especial)/4,
 			objeto_y: pos_y,
 			objeto_variaveis: {
+					indice: pagina_indice,
 					texto: paginas[pagina_indice].texto,
 					padding: 4
 				}
@@ -44,6 +49,7 @@ function aparecer() {
 				objeto_x: pos_x + sprite_get_width(sprite_especial)/4,
 				objeto_y: pos_y,
 				objeto_variaveis: {
+						indice: pagina_indice+1,
 						texto: paginas[pagina_indice+1].texto,
 						padding: 4,
 						sprite_index: s_back_folha_direita
@@ -59,14 +65,15 @@ function aparecer() {
 	is_desenhando_sprite_especial = true;
 	global.paused = true;
 }
+if(instance_number(obj_controlador_jornal) > 1){
+	instance_destroy(id)
+}
 
 
 
-// ===============================
-// FUNÇÃO DESAPARECER
-// ===============================
 function desaparecer() {
-
+	global.is_touch_control_enabled = true
+	obj_controlador_overlay_escuro.desativar();
 	o_conteiner_papel.sprite_index = -1;
 
 	o_conteiner_papel.limpar();
@@ -103,6 +110,7 @@ function atualizar(){
 			objeto_x: pos_x - sprite_get_width(sprite_especial)/4,
 			objeto_y: pos_y,
 			objeto_variaveis: {
+					indice: pagina_indice,
 					texto: paginas[pagina_indice].texto,
 					padding: 4
 				}
@@ -115,6 +123,7 @@ function atualizar(){
 				objeto_x: pos_x + sprite_get_width(sprite_especial)/4,
 				objeto_y: pos_y,
 				objeto_variaveis: {
+						indice: pagina_indice+1,
 						texto: paginas[pagina_indice+1].texto,
 						padding: 4,
 						sprite_index: s_back_folha_direita

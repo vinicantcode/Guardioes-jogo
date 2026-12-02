@@ -41,7 +41,13 @@ pressionar = function() {
 	
 		
     }
-	
-  
   checar_vitoria();
+}
+
+function interagir(){
+	if (!clicked) {
+	    clicked = true;
+	    ativada = !ativada;
+	    pressionar();
+	}
 }

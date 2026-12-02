@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"s_botao_sair_selecionado",
   "bboxMode":0,
-  "bbox_bottom":11,
+  "bbox_bottom":18,
   "bbox_left":0,
-  "bbox_right":26,
+  "bbox_right":39,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"48b5f3f3-bb7c-4f30-8769-a5f52e2b83df","name":"48b5f3f3-bb7c-4f30-8769-a5f52e2b83df","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"262e9a30-ec65-4a21-9321-f8236e191c1f","name":"262e9a30-ec65-4a21-9321-f8236e191c1f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":12,
+  "height":19,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"19ad5f74-6b0d-491a-87ba-9f8fd42d86ee","blendMode":0,"displayName":"default","isLocked":false,"name":"19ad5f74-6b0d-491a-87ba-9f8fd42d86ee","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"82a2f397-daa2-41e6-829d-52f59f0fd6c4","blendMode":0,"displayName":"default","isLocked":false,"name":"82a2f397-daa2-41e6-829d-52f59f0fd6c4","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"s_botao_sair_selecionado",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"48b5f3f3-bb7c-4f30-8769-a5f52e2b83df","path":"sprites/s_botao_sair_selecionado/s_botao_sair_selecionado.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"916fd7fb-896a-4d7f-ab42-93b2c962cd87","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"262e9a30-ec65-4a21-9321-f8236e191c1f","path":"sprites/s_botao_sair_selecionado/s_botao_sair_selecionado.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8842e998-c9ef-48e1-8f90-0033e50a9c34","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":27,
+  "width":40,
 }

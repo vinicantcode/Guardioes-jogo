@@ -46,6 +46,24 @@ function Receita() : Inventario() constructor{
 		}
 	}
 	
+	receita_disponivel = function(){
+		var ingredientes = 0;
+		var requisitos = 0;
+		for(var i  = 0; i < array_length(_receitas); i++){
+			for(var j = 0; j < array_length(items_inventario); j++){
+				requisitos = _receitas[i].requisitos;
+				ingredientes = array_get_subarray(j, array_length(requisitos)+j, items_inventario);
+				if(ingredientes == -1){
+					break;
+				}
+				if(array_equals_deep(requisitos, ingredientes)){
+					return true
+				}
+			}
+		}
+		return false
+	}
+	
 	receita_restaurar_generico = function(){
 		var ingredientes = 0;
 		var requisitos = 0;

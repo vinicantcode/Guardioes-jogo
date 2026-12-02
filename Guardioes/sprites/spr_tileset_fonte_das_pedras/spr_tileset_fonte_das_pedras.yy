@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"spr_tileset_fonte_das_pedras",
   "bboxMode":0,
-  "bbox_bottom":95,
+  "bbox_bottom":501,
   "bbox_left":16,
-  "bbox_right":143,
+  "bbox_right":511,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"b2e13628-0c9b-4e35-9b26-4d055b5efb6f","name":"b2e13628-0c9b-4e35-9b26-4d055b5efb6f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"494fb2bd-ba5a-45e8-8463-70aae36dab4e","name":"494fb2bd-ba5a-45e8-8463-70aae36dab4e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":512,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"e59f06e4-6721-4789-8f2f-3a51951b4219","blendMode":0,"displayName":"default","isLocked":false,"name":"e59f06e4-6721-4789-8f2f-3a51951b4219","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"8d26a488-3b53-4952-ab49-928fa1823ba2","blendMode":0,"displayName":"default","isLocked":false,"name":"8d26a488-3b53-4952-ab49-928fa1823ba2","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_tileset_fonte_das_pedras",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b2e13628-0c9b-4e35-9b26-4d055b5efb6f","path":"sprites/spr_tileset_fonte_das_pedras/spr_tileset_fonte_das_pedras.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"78ffdd20-ac13-4f67-a0a2-c25bc1136880","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"494fb2bd-ba5a-45e8-8463-70aae36dab4e","path":"sprites/spr_tileset_fonte_das_pedras/spr_tileset_fonte_das_pedras.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"eaf368fe-efbb-4cae-a55e-cc15020a10c9","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

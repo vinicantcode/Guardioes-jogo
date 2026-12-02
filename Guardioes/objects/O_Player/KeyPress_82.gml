@@ -1,1 +1,1 @@
-room_goto(rm_cutscene_final)
+//room_goto(rm_cutscene_final)

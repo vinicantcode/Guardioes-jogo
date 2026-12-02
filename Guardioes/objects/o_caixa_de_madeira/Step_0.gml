@@ -14,3 +14,5 @@ if (TileSolido(x, y)) {
 
     instance_destroy();
 }
+
+Profundidade()

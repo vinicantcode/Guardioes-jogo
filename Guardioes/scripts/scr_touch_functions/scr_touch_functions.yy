@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_touch_functions",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_touch_functions",
+  "parent":{
+    "name":"control_globals",
+    "path":"folders/Scripts/control_globals.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

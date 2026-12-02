@@ -119,12 +119,17 @@ adicionar_item = function (item) {
                 if(!layer_exists("items")){
                     layer_create(2, "items");
                 }
-                _objeto_dropado = instance_create_layer(
-                (_objeto_que_dropa.x + _objeto_que_dropa.sprite_width * _direcao_horizontal*1.5),
-                _objeto_que_dropa.y,
-                "items",
-                ds_map_find_value(global.mapa_item_objeto, items_inventario[i])
-                );
+				var _obj_dropado = ds_map_find_value(global.mapa_item_objeto, items_inventario[i])
+				var _is_undefined = is_undefined(_obj_dropado)
+				if(_is_undefined){
+	               return
+				}
+				_objeto_dropado = instance_create_layer(
+	                (_objeto_que_dropa.x + _objeto_que_dropa.sprite_width * _direcao_horizontal*1.5),
+	                _objeto_que_dropa.y,
+	                "items",
+	                _obj_dropado
+	                );
             items_inventario[i] = 0;
             //_objeto_que_dropa.pontos_restauracao--;
             return _objeto_dropado;

@@ -1,0 +1,1 @@
+global.is_touch_control_enabled = false

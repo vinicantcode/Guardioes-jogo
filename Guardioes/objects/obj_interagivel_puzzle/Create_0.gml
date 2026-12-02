@@ -1,3 +1,4 @@
+event_inherited()
 controlador_puzzle = noone;
 
 atualizar_puzzle = function(){

@@ -12,27 +12,27 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"0b2e3bde-ccad-4e7e-97cf-e5c28b3ced25","name":"0b2e3bde-ccad-4e7e-97cf-e5c28b3ced25","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"5145b1c0-10ff-4985-beb3-34d76c0a3d0c","name":"5145b1c0-10ff-4985-beb3-34d76c0a3d0c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":80,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"943562e6-abcc-419b-8773-dc1e6ed92a63","blendMode":0,"displayName":"default","isLocked":false,"name":"943562e6-abcc-419b-8773-dc1e6ed92a63","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"f4eea595-4500-4d6b-b9f8-fae896754e93","blendMode":0,"displayName":"default","isLocked":false,"name":"f4eea595-4500-4d6b-b9f8-fae896754e93","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"s_botao",
   "nineSlice":{
     "$GMNineSliceData":"",
-    "bottom":2,
+    "bottom":6,
     "enabled":false,
     "guideColour":[4294902015,4294902015,4294902015,4294902015,],
     "highlightColour":1728023040,
-    "highlightStyle":0,
-    "left":2,
+    "highlightStyle":1,
+    "left":35,
     "resourceType":"GMNineSliceData",
     "resourceVersion":"2.0",
-    "right":2,
+    "right":35,
     "tileMode":[
       0,
       0,
@@ -40,7 +40,7 @@
       0,
       0,
     ],
-    "top":2,
+    "top":6,
   },
   "origin":4,
   "parent":{
@@ -90,8 +90,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0b2e3bde-ccad-4e7e-97cf-e5c28b3ced25","path":"sprites/s_botao/s_botao.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"6312eaed-5e5b-44ed-80c8-ae27b1ea6dc8","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"5145b1c0-10ff-4985-beb3-34d76c0a3d0c","path":"sprites/s_botao/s_botao.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d018abec-1d18-4d8a-b755-e8bfcc4a6ec1","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

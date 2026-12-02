@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"platform_os",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"platform_os",
+  "parent":{
+    "name":"platform_globals",
+    "path":"folders/Scripts/platform_globals.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
